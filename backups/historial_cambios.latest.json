@@ -38896,5 +38896,191 @@
     "resumen": "florencia cambió de 15 a 17 (+2) para Perez, Melina en Mails Gestionados (día 4 de Diciembre)",
     "updated_by": "florencia",
     "created_at": "2026-12-04T21:58:40.544641+00:00"
+  },
+  {
+    "id": 6555,
+    "resumen": "Mateo Ocanto cambió de 42 a 153 (+111) en General › Ingresos del día (día 4 de Diciembre)",
+    "updated_by": "Mateo Ocanto",
+    "created_at": "2026-12-05T15:04:22.847512+00:00"
+  },
+  {
+    "id": 6556,
+    "resumen": "Mateo Ocanto cargó 23 en General › Derivaciones del día (día 4 de Diciembre)",
+    "updated_by": "Mateo Ocanto",
+    "created_at": "2026-12-05T15:04:26.509417+00:00"
+  },
+  {
+    "id": 6557,
+    "resumen": "Mateo Ocanto cambió de 40 a 42 (+2) en Farmacia › Ingresos del día (día 4 de Diciembre)",
+    "updated_by": "Mateo Ocanto",
+    "created_at": "2026-12-05T15:04:30.151698+00:00"
+  },
+  {
+    "id": 6558,
+    "resumen": "Mateo Ocanto cargó 1 en Farmacia › Derivaciones del día (día 4 de Diciembre)",
+    "updated_by": "Mateo Ocanto",
+    "created_at": "2026-12-05T15:04:32.130959+00:00"
+  },
+  {
+    "id": 6559,
+    "resumen": "Mateo Ocanto cambió de 37 a 203 (+166) en Prestadores › Ingresos del día (día 4 de Diciembre)",
+    "updated_by": "Mateo Ocanto",
+    "created_at": "2026-12-05T15:04:50.508725+00:00"
+  },
+  {
+    "id": 6560,
+    "resumen": "Mateo Ocanto cargó 676 en Prestadores › Derivaciones del día (día 4 de Diciembre)",
+    "updated_by": "Mateo Ocanto",
+    "created_at": "2026-12-05T15:04:55.351204+00:00"
+  },
+  {
+    "id": 6561,
+    "resumen": "Mateo Ocanto deshizo un cambio: volvió a 0 (estaba en 676) en Prestadores › Derivaciones del día (día 4 de Diciembre)",
+    "updated_by": "Mateo Ocanto",
+    "created_at": "2026-12-05T15:05:02.213152+00:00"
+  },
+  {
+    "id": 6562,
+    "resumen": "Mateo Ocanto deshizo un cambio: volvió a 37 (estaba en 203) en Prestadores › Ingresos del día (día 4 de Diciembre)",
+    "updated_by": "Mateo Ocanto",
+    "created_at": "2026-12-05T15:05:02.604404+00:00"
+  },
+  {
+    "id": 6563,
+    "resumen": "Mateo Ocanto cambió de 112 a 278 (+166) en Prestadores › Ingresos del día (día 3 de Diciembre)",
+    "updated_by": "Mateo Ocanto",
+    "created_at": "2026-12-05T15:05:13.165705+00:00"
+  },
+  {
+    "id": 6564,
+    "resumen": "Mateo Ocanto cambió de 37 a 87 (+50) en Prestadores › Ingresos del día (día 4 de Diciembre)",
+    "updated_by": "Mateo Ocanto",
+    "created_at": "2026-12-05T15:05:17.167327+00:00"
+  },
+  {
+    "id": 6565,
+    "resumen": "Mateo Ocanto cargó 25 en Prestadores › Ingresos del día (día 5 de Diciembre)",
+    "updated_by": "Mateo Ocanto",
+    "created_at": "2026-12-05T15:05:20.552156+00:00"
+  },
+  {
+    "id": 6566,
+    "resumen": "Mateo Ocanto cargó 676 en Prestadores › Derivaciones del día (día 4 de Diciembre)",
+    "updated_by": "Mateo Ocanto",
+    "created_at": "2026-12-05T15:05:25.885466+00:00"
+  },
+  {
+    "id": 6567,
+    "resumen": "Mateo Ocanto cambió de 4 a 18 (+14) en Reintegros › Ingresos del día (día 4 de Diciembre)",
+    "updated_by": "Mateo Ocanto",
+    "created_at": "2026-12-05T15:05:33.788148+00:00"
+  },
+  {
+    "id": 6568,
+    "resumen": "Mateo Ocanto cargó 4 en Reintegros › Derivaciones del día (día 4 de Diciembre)",
+    "updated_by": "Mateo Ocanto",
+    "created_at": "2026-12-05T15:05:37.26452+00:00"
+  },
+  {
+    "id": 6569,
+    "resumen": "Mateo Ocanto cambió de 58 a 70 (+12) en Ambulatorio › Ingresos del día (día 4 de Diciembre)",
+    "updated_by": "Mateo Ocanto",
+    "created_at": "2026-12-05T15:05:47.931942+00:00"
+  },
+  {
+    "id": 6570,
+    "resumen": "Mateo Ocanto cambió de 62 a 63 (+1) en Ambulatorio › Ingresos del día (día 3 de Diciembre)",
+    "updated_by": "Mateo Ocanto",
+    "created_at": "2026-12-05T15:05:54.587865+00:00"
+  },
+  {
+    "id": 6571,
+    "resumen": "Mateo Ocanto cargó 6 en Ambulatorio › Ingresos del día (día 5 de Diciembre)",
+    "updated_by": "Mateo Ocanto",
+    "created_at": "2026-12-05T15:05:57.961514+00:00"
+  },
+  {
+    "id": 6572,
+    "resumen": "Mateo Ocanto cargó 1 en Auditoría de Farmacia › Ingresos del día (día 5 de Diciembre)",
+    "updated_by": "Mateo Ocanto",
+    "created_at": "2026-12-05T15:06:04.57384+00:00"
+  },
+  {
+    "id": 6573,
+    "resumen": "Mateo Ocanto cambió de 101 a 113 (+12) en Internaciones › Ingresos del día (día 4 de Diciembre)",
+    "updated_by": "Mateo Ocanto",
+    "created_at": "2026-12-05T15:06:10.469222+00:00"
+  },
+  {
+    "id": 6574,
+    "resumen": "Mateo Ocanto cargó 16 en Internaciones › Ingresos del día (día 5 de Diciembre)",
+    "updated_by": "Mateo Ocanto",
+    "created_at": "2026-12-05T15:06:18.23383+00:00"
+  },
+  {
+    "id": 6575,
+    "resumen": "Mateo Ocanto cargó 14 para Zini, Ayelen en Carga de Solicitudes (día 5 de Diciembre)",
+    "updated_by": "Mateo Ocanto",
+    "created_at": "2026-12-05T15:06:44.528874+00:00"
+  },
+  {
+    "id": 6576,
+    "resumen": "Mateo Ocanto cargó 26 para Regazzoni, Bruno en Carga de Solicitudes (día 5 de Diciembre)",
+    "updated_by": "Mateo Ocanto",
+    "created_at": "2026-12-05T15:06:54.594259+00:00"
+  },
+  {
+    "id": 6577,
+    "resumen": "Mateo Ocanto cargó 13 para Sozio, Marco en Soporte Eventual (día 5 de Diciembre)",
+    "updated_by": "Mateo Ocanto",
+    "created_at": "2026-12-05T15:07:03.084174+00:00"
+  },
+  {
+    "id": 6578,
+    "resumen": "Mateo Ocanto cargó 36 para Alvado, Gisela en Línea 7075 (día 5 de Diciembre)",
+    "updated_by": "Mateo Ocanto",
+    "created_at": "2026-12-05T15:07:12.687091+00:00"
+  },
+  {
+    "id": 6579,
+    "resumen": "Mateo Ocanto cargó 28 para Rubiolo, Valentina en Soporte Eventual (día 5 de Diciembre)",
+    "updated_by": "Mateo Ocanto",
+    "created_at": "2026-12-05T15:07:23.524276+00:00"
+  },
+  {
+    "id": 6580,
+    "resumen": "Mateo Ocanto cargó 33 para Faccioli, Sofia en Soporte Eventual (día 5 de Diciembre)",
+    "updated_by": "Mateo Ocanto",
+    "created_at": "2026-12-05T15:07:30.718026+00:00"
+  },
+  {
+    "id": 6581,
+    "resumen": "Mateo Ocanto cargó 19 para Macaudiere, Rocio en Soporte Eventual (día 5 de Diciembre)",
+    "updated_by": "Mateo Ocanto",
+    "created_at": "2026-12-05T15:07:37.454759+00:00"
+  },
+  {
+    "id": 6582,
+    "resumen": "Mateo Ocanto cargó 9 para Cosimano, Ivana en Soporte Eventual (día 5 de Diciembre)",
+    "updated_by": "Mateo Ocanto",
+    "created_at": "2026-12-05T15:07:44.322285+00:00"
+  },
+  {
+    "id": 6583,
+    "resumen": "Mateo Ocanto cargó 16 para Jaure, Florencia en Soporte Eventual (día 5 de Diciembre)",
+    "updated_by": "Mateo Ocanto",
+    "created_at": "2026-12-05T15:07:50.752925+00:00"
+  },
+  {
+    "id": 6584,
+    "resumen": "Mateo Ocanto cargó 16 para Acosta, Maria Sol en Soporte Eventual (día 5 de Diciembre)",
+    "updated_by": "Mateo Ocanto",
+    "created_at": "2026-12-05T15:07:58.766683+00:00"
+  },
+  {
+    "id": 6585,
+    "resumen": "Mateo Ocanto cargó 5 para Viñas, Julieta Sofia en Soporte Eventual (día 5 de Diciembre)",
+    "updated_by": "Mateo Ocanto",
+    "created_at": "2026-12-05T15:08:08.988331+00:00"
   }
 ]

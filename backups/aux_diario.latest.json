@@ -144203,6 +144203,16 @@
     "year": 2026,
     "month": 11,
     "categoria": "brigadas",
+    "auxiliar": "Acosta, Maria Sol",
+    "day": 5,
+    "valor": 16,
+    "updated_by": "Mateo Ocanto",
+    "updated_at": "2026-12-05T15:07:58.566692+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "categoria": "brigadas",
     "auxiliar": "Antonini, Tatiana",
     "day": 4,
     "valor": 6,
@@ -144323,11 +144333,31 @@
     "year": 2026,
     "month": 11,
     "categoria": "brigadas",
+    "auxiliar": "Cosimano, Ivana",
+    "day": 5,
+    "valor": 9,
+    "updated_by": "Mateo Ocanto",
+    "updated_at": "2026-12-05T15:07:44.053023+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "categoria": "brigadas",
     "auxiliar": "Eguiazu, Agustina",
     "day": 1,
     "valor": 0,
     "updated_by": "florencia",
     "updated_at": "2026-12-02T21:19:11.221281+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "categoria": "brigadas",
+    "auxiliar": "Faccioli, Sofia",
+    "day": 5,
+    "valor": 33,
+    "updated_by": "Mateo Ocanto",
+    "updated_at": "2026-12-05T15:07:30.40619+00:00"
   },
   {
     "year": 2026,
@@ -144383,6 +144413,16 @@
     "year": 2026,
     "month": 11,
     "categoria": "brigadas",
+    "auxiliar": "Jaure, Florencia",
+    "day": 5,
+    "valor": 16,
+    "updated_by": "Mateo Ocanto",
+    "updated_at": "2026-12-05T15:07:50.491864+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "categoria": "brigadas",
     "auxiliar": "Ludueña, Rocio del Valle",
     "day": 3,
     "valor": 46,
@@ -144398,6 +144438,16 @@
     "valor": 1,
     "updated_by": "florencia",
     "updated_at": "2026-12-04T20:48:56.374389+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "categoria": "brigadas",
+    "auxiliar": "Macaudiere, Rocio",
+    "day": 5,
+    "valor": 19,
+    "updated_by": "Mateo Ocanto",
+    "updated_at": "2026-12-05T15:07:37.159935+00:00"
   },
   {
     "year": 2026,
@@ -144453,6 +144503,16 @@
     "year": 2026,
     "month": 11,
     "categoria": "brigadas",
+    "auxiliar": "Rubiolo, Valentina",
+    "day": 5,
+    "valor": 28,
+    "updated_by": "Mateo Ocanto",
+    "updated_at": "2026-12-05T15:07:23.203886+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "categoria": "brigadas",
     "auxiliar": "Sozio, Marco",
     "day": 1,
     "valor": 5,
@@ -144468,6 +144528,26 @@
     "valor": 6,
     "updated_by": "florencia",
     "updated_at": "2026-12-02T17:51:21.996496+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "categoria": "brigadas",
+    "auxiliar": "Sozio, Marco",
+    "day": 5,
+    "valor": 13,
+    "updated_by": "Mateo Ocanto",
+    "updated_at": "2026-12-05T15:07:02.889032+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "categoria": "brigadas",
+    "auxiliar": "Viñas, Julieta Sofia",
+    "day": 5,
+    "valor": 5,
+    "updated_by": "Mateo Ocanto",
+    "updated_at": "2026-12-05T15:08:08.788635+00:00"
   },
   {
     "year": 2026,
@@ -144603,6 +144683,16 @@
     "year": 2026,
     "month": 11,
     "categoria": "carga",
+    "auxiliar": "Regazzoni, Bruno",
+    "day": 5,
+    "valor": 26,
+    "updated_by": "Mateo Ocanto",
+    "updated_at": "2026-12-05T15:06:54.312019+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "categoria": "carga",
     "auxiliar": "Rodriguez, Valentina",
     "day": 1,
     "valor": 1,
@@ -144618,6 +144708,16 @@
     "valor": 37,
     "updated_by": "florencia",
     "updated_at": "2026-12-04T21:48:10.044448+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "categoria": "carga",
+    "auxiliar": "Zini, Ayelen",
+    "day": 5,
+    "valor": 14,
+    "updated_by": "Mateo Ocanto",
+    "updated_at": "2026-12-05T15:06:44.295956+00:00"
   },
   {
     "year": 2026,
@@ -144658,6 +144758,16 @@
     "valor": 25,
     "updated_by": "florencia",
     "updated_at": "2026-12-04T21:02:15.556601+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "categoria": "linea7075",
+    "auxiliar": "Alvado, Gisela",
+    "day": 5,
+    "valor": 36,
+    "updated_by": "Mateo Ocanto",
+    "updated_at": "2026-12-05T15:07:12.41621+00:00"
   },
   {
     "year": 2026,

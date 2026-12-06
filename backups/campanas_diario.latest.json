@@ -57458,6 +57458,15 @@
   {
     "year": 2026,
     "month": 11,
+    "row_key": "farmacia_der",
+    "day": 4,
+    "valor": 1,
+    "updated_by": "Mateo Ocanto",
+    "updated_at": "2026-12-05T15:04:31.941003+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 11,
     "row_key": "farmacia_ing",
     "day": 1,
     "valor": 53,
@@ -57487,9 +57496,9 @@
     "month": 11,
     "row_key": "farmacia_ing",
     "day": 4,
-    "valor": 40,
-    "updated_by": "florencia",
-    "updated_at": "2026-12-04T21:34:56.461698+00:00"
+    "valor": 42,
+    "updated_by": "Mateo Ocanto",
+    "updated_at": "2026-12-05T15:04:29.946211+00:00"
   },
   {
     "year": 2026,
@@ -57517,6 +57526,15 @@
     "valor": 18,
     "updated_by": "Mateo Ocanto",
     "updated_at": "2026-12-04T15:35:09.458393+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "row_key": "general_der",
+    "day": 4,
+    "valor": 23,
+    "updated_by": "Mateo Ocanto",
+    "updated_at": "2026-12-05T15:04:26.239576+00:00"
   },
   {
     "year": 2026,
@@ -57550,9 +57568,9 @@
     "month": 11,
     "row_key": "general_ing",
     "day": 4,
-    "valor": 42,
-    "updated_by": "florencia",
-    "updated_at": "2026-12-04T21:34:49.322699+00:00"
+    "valor": 153,
+    "updated_by": "Mateo Ocanto",
+    "updated_at": "2026-12-05T15:04:22.596952+00:00"
   },
   {
     "year": 2026,
@@ -57584,6 +57602,15 @@
   {
     "year": 2026,
     "month": 11,
+    "row_key": "prestadores_der",
+    "day": 4,
+    "valor": 676,
+    "updated_by": "Mateo Ocanto",
+    "updated_at": "2026-12-05T15:05:25.620651+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 11,
     "row_key": "prestadores_ing",
     "day": 1,
     "valor": 276,
@@ -57604,18 +57631,27 @@
     "month": 11,
     "row_key": "prestadores_ing",
     "day": 3,
-    "valor": 112,
+    "valor": 278,
     "updated_by": "Mateo Ocanto",
-    "updated_at": "2026-12-04T15:35:56.497328+00:00"
+    "updated_at": "2026-12-05T15:05:12.857259+00:00"
   },
   {
     "year": 2026,
     "month": 11,
     "row_key": "prestadores_ing",
     "day": 4,
-    "valor": 37,
-    "updated_by": "florencia",
-    "updated_at": "2026-12-04T21:35:13.048026+00:00"
+    "valor": 87,
+    "updated_by": "Mateo Ocanto",
+    "updated_at": "2026-12-05T15:05:16.956866+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "row_key": "prestadores_ing",
+    "day": 5,
+    "valor": 25,
+    "updated_by": "Mateo Ocanto",
+    "updated_at": "2026-12-05T15:05:20.364589+00:00"
   },
   {
     "year": 2026,
@@ -57643,6 +57679,15 @@
     "valor": 3,
     "updated_by": "Mateo Ocanto",
     "updated_at": "2026-12-04T15:36:09.443543+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "row_key": "reintegros_der",
+    "day": 4,
+    "valor": 4,
+    "updated_by": "Mateo Ocanto",
+    "updated_at": "2026-12-05T15:05:37.055122+00:00"
   },
   {
     "year": 2026,
@@ -57676,9 +57721,9 @@
     "month": 11,
     "row_key": "reintegros_ing",
     "day": 4,
-    "valor": 4,
-    "updated_by": "florencia",
-    "updated_at": "2026-12-04T21:35:04.401427+00:00"
+    "valor": 18,
+    "updated_by": "Mateo Ocanto",
+    "updated_at": "2026-12-05T15:05:33.595377+00:00"
   },
   {
     "year": 2026,
@@ -57703,18 +57748,27 @@
     "month": 11,
     "row_key": "wa_ambulatorio_ing",
     "day": 3,
-    "valor": 62,
-    "updated_by": "florencia",
-    "updated_at": "2026-12-04T21:27:06.012535+00:00"
+    "valor": 63,
+    "updated_by": "Mateo Ocanto",
+    "updated_at": "2026-12-05T15:05:54.373001+00:00"
   },
   {
     "year": 2026,
     "month": 11,
     "row_key": "wa_ambulatorio_ing",
     "day": 4,
-    "valor": 58,
-    "updated_by": "florencia",
-    "updated_at": "2026-12-04T21:35:38.209147+00:00"
+    "valor": 70,
+    "updated_by": "Mateo Ocanto",
+    "updated_at": "2026-12-05T15:05:47.737898+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "row_key": "wa_ambulatorio_ing",
+    "day": 5,
+    "valor": 6,
+    "updated_by": "Mateo Ocanto",
+    "updated_at": "2026-12-05T15:05:57.762587+00:00"
   },
   {
     "year": 2026,
@@ -57751,6 +57805,15 @@
     "valor": 6,
     "updated_by": "florencia",
     "updated_at": "2026-12-04T21:35:49.301302+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "row_key": "wa_auditoria_farmacia_ing",
+    "day": 5,
+    "valor": 1,
+    "updated_by": "Mateo Ocanto",
+    "updated_at": "2026-12-05T15:06:04.381313+00:00"
   },
   {
     "year": 2026,
@@ -57820,9 +57883,18 @@
     "month": 11,
     "row_key": "wa_internaciones_ing",
     "day": 4,
-    "valor": 101,
-    "updated_by": "florencia",
-    "updated_at": "2026-12-04T21:35:26.887509+00:00"
+    "valor": 113,
+    "updated_by": "Mateo Ocanto",
+    "updated_at": "2026-12-05T15:06:10.271337+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "row_key": "wa_internaciones_ing",
+    "day": 5,
+    "valor": 16,
+    "updated_by": "Mateo Ocanto",
+    "updated_at": "2026-12-05T15:06:18.046641+00:00"
   },
   {
     "year": 2026,

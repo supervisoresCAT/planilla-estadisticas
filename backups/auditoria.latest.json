@@ -30037,5 +30037,639 @@
       "updated_by": "florencia"
     },
     "hecho_por": "florencia"
+  },
+  {
+    "id": 1384,
+    "created_at": "2026-12-05T15:04:22.596952+00:00",
+    "tabla": "campanas_diario",
+    "operacion": "UPDATE",
+    "antes": {
+      "day": 4,
+      "year": 2026,
+      "month": 11,
+      "valor": 42,
+      "row_key": "general_ing",
+      "updated_at": "2026-12-04T21:34:49.322699+00:00",
+      "updated_by": "florencia"
+    },
+    "despues": {
+      "day": 4,
+      "year": 2026,
+      "month": 11,
+      "valor": 153,
+      "row_key": "general_ing",
+      "updated_at": "2026-12-05T15:04:22.596952+00:00",
+      "updated_by": "Mateo Ocanto"
+    },
+    "hecho_por": "Mateo Ocanto"
+  },
+  {
+    "id": 1385,
+    "created_at": "2026-12-05T15:04:26.239576+00:00",
+    "tabla": "campanas_diario",
+    "operacion": "INSERT",
+    "antes": null,
+    "despues": {
+      "day": 4,
+      "year": 2026,
+      "month": 11,
+      "valor": 23,
+      "row_key": "general_der",
+      "updated_at": "2026-12-05T15:04:26.239576+00:00",
+      "updated_by": "Mateo Ocanto"
+    },
+    "hecho_por": "Mateo Ocanto"
+  },
+  {
+    "id": 1386,
+    "created_at": "2026-12-05T15:04:29.946211+00:00",
+    "tabla": "campanas_diario",
+    "operacion": "UPDATE",
+    "antes": {
+      "day": 4,
+      "year": 2026,
+      "month": 11,
+      "valor": 40,
+      "row_key": "farmacia_ing",
+      "updated_at": "2026-12-04T21:34:56.461698+00:00",
+      "updated_by": "florencia"
+    },
+    "despues": {
+      "day": 4,
+      "year": 2026,
+      "month": 11,
+      "valor": 42,
+      "row_key": "farmacia_ing",
+      "updated_at": "2026-12-05T15:04:29.946211+00:00",
+      "updated_by": "Mateo Ocanto"
+    },
+    "hecho_por": "Mateo Ocanto"
+  },
+  {
+    "id": 1387,
+    "created_at": "2026-12-05T15:04:31.941003+00:00",
+    "tabla": "campanas_diario",
+    "operacion": "INSERT",
+    "antes": null,
+    "despues": {
+      "day": 4,
+      "year": 2026,
+      "month": 11,
+      "valor": 1,
+      "row_key": "farmacia_der",
+      "updated_at": "2026-12-05T15:04:31.941003+00:00",
+      "updated_by": "Mateo Ocanto"
+    },
+    "hecho_por": "Mateo Ocanto"
+  },
+  {
+    "id": 1388,
+    "created_at": "2026-12-05T15:04:50.217733+00:00",
+    "tabla": "campanas_diario",
+    "operacion": "UPDATE",
+    "antes": {
+      "day": 4,
+      "year": 2026,
+      "month": 11,
+      "valor": 37,
+      "row_key": "prestadores_ing",
+      "updated_at": "2026-12-04T21:35:13.048026+00:00",
+      "updated_by": "florencia"
+    },
+    "despues": {
+      "day": 4,
+      "year": 2026,
+      "month": 11,
+      "valor": 203,
+      "row_key": "prestadores_ing",
+      "updated_at": "2026-12-05T15:04:50.217733+00:00",
+      "updated_by": "Mateo Ocanto"
+    },
+    "hecho_por": "Mateo Ocanto"
+  },
+  {
+    "id": 1389,
+    "created_at": "2026-12-05T15:04:55.158948+00:00",
+    "tabla": "campanas_diario",
+    "operacion": "INSERT",
+    "antes": null,
+    "despues": {
+      "day": 4,
+      "year": 2026,
+      "month": 11,
+      "valor": 676,
+      "row_key": "prestadores_der",
+      "updated_at": "2026-12-05T15:04:55.158948+00:00",
+      "updated_by": "Mateo Ocanto"
+    },
+    "hecho_por": "Mateo Ocanto"
+  },
+  {
+    "id": 1390,
+    "created_at": "2026-12-05T15:05:01.917465+00:00",
+    "tabla": "campanas_diario",
+    "operacion": "UPDATE",
+    "antes": {
+      "day": 4,
+      "year": 2026,
+      "month": 11,
+      "valor": 676,
+      "row_key": "prestadores_der",
+      "updated_at": "2026-12-05T15:04:55.158948+00:00",
+      "updated_by": "Mateo Ocanto"
+    },
+    "despues": {
+      "day": 4,
+      "year": 2026,
+      "month": 11,
+      "valor": 0,
+      "row_key": "prestadores_der",
+      "updated_at": "2026-12-05T15:05:01.917465+00:00",
+      "updated_by": "Mateo Ocanto"
+    },
+    "hecho_por": "Mateo Ocanto"
+  },
+  {
+    "id": 1391,
+    "created_at": "2026-12-05T15:05:02.403711+00:00",
+    "tabla": "campanas_diario",
+    "operacion": "UPDATE",
+    "antes": {
+      "day": 4,
+      "year": 2026,
+      "month": 11,
+      "valor": 203,
+      "row_key": "prestadores_ing",
+      "updated_at": "2026-12-05T15:04:50.217733+00:00",
+      "updated_by": "Mateo Ocanto"
+    },
+    "despues": {
+      "day": 4,
+      "year": 2026,
+      "month": 11,
+      "valor": 37,
+      "row_key": "prestadores_ing",
+      "updated_at": "2026-12-05T15:05:02.403711+00:00",
+      "updated_by": "Mateo Ocanto"
+    },
+    "hecho_por": "Mateo Ocanto"
+  },
+  {
+    "id": 1392,
+    "created_at": "2026-12-05T15:05:12.857259+00:00",
+    "tabla": "campanas_diario",
+    "operacion": "UPDATE",
+    "antes": {
+      "day": 3,
+      "year": 2026,
+      "month": 11,
+      "valor": 112,
+      "row_key": "prestadores_ing",
+      "updated_at": "2026-12-04T15:35:56.497328+00:00",
+      "updated_by": "Mateo Ocanto"
+    },
+    "despues": {
+      "day": 3,
+      "year": 2026,
+      "month": 11,
+      "valor": 278,
+      "row_key": "prestadores_ing",
+      "updated_at": "2026-12-05T15:05:12.857259+00:00",
+      "updated_by": "Mateo Ocanto"
+    },
+    "hecho_por": "Mateo Ocanto"
+  },
+  {
+    "id": 1393,
+    "created_at": "2026-12-05T15:05:16.956866+00:00",
+    "tabla": "campanas_diario",
+    "operacion": "UPDATE",
+    "antes": {
+      "day": 4,
+      "year": 2026,
+      "month": 11,
+      "valor": 37,
+      "row_key": "prestadores_ing",
+      "updated_at": "2026-12-05T15:05:02.403711+00:00",
+      "updated_by": "Mateo Ocanto"
+    },
+    "despues": {
+      "day": 4,
+      "year": 2026,
+      "month": 11,
+      "valor": 87,
+      "row_key": "prestadores_ing",
+      "updated_at": "2026-12-05T15:05:16.956866+00:00",
+      "updated_by": "Mateo Ocanto"
+    },
+    "hecho_por": "Mateo Ocanto"
+  },
+  {
+    "id": 1394,
+    "created_at": "2026-12-05T15:05:20.364589+00:00",
+    "tabla": "campanas_diario",
+    "operacion": "INSERT",
+    "antes": null,
+    "despues": {
+      "day": 5,
+      "year": 2026,
+      "month": 11,
+      "valor": 25,
+      "row_key": "prestadores_ing",
+      "updated_at": "2026-12-05T15:05:20.364589+00:00",
+      "updated_by": "Mateo Ocanto"
+    },
+    "hecho_por": "Mateo Ocanto"
+  },
+  {
+    "id": 1395,
+    "created_at": "2026-12-05T15:05:25.620651+00:00",
+    "tabla": "campanas_diario",
+    "operacion": "UPDATE",
+    "antes": {
+      "day": 4,
+      "year": 2026,
+      "month": 11,
+      "valor": 0,
+      "row_key": "prestadores_der",
+      "updated_at": "2026-12-05T15:05:01.917465+00:00",
+      "updated_by": "Mateo Ocanto"
+    },
+    "despues": {
+      "day": 4,
+      "year": 2026,
+      "month": 11,
+      "valor": 676,
+      "row_key": "prestadores_der",
+      "updated_at": "2026-12-05T15:05:25.620651+00:00",
+      "updated_by": "Mateo Ocanto"
+    },
+    "hecho_por": "Mateo Ocanto"
+  },
+  {
+    "id": 1396,
+    "created_at": "2026-12-05T15:05:33.595377+00:00",
+    "tabla": "campanas_diario",
+    "operacion": "UPDATE",
+    "antes": {
+      "day": 4,
+      "year": 2026,
+      "month": 11,
+      "valor": 4,
+      "row_key": "reintegros_ing",
+      "updated_at": "2026-12-04T21:35:04.401427+00:00",
+      "updated_by": "florencia"
+    },
+    "despues": {
+      "day": 4,
+      "year": 2026,
+      "month": 11,
+      "valor": 18,
+      "row_key": "reintegros_ing",
+      "updated_at": "2026-12-05T15:05:33.595377+00:00",
+      "updated_by": "Mateo Ocanto"
+    },
+    "hecho_por": "Mateo Ocanto"
+  },
+  {
+    "id": 1397,
+    "created_at": "2026-12-05T15:05:37.055122+00:00",
+    "tabla": "campanas_diario",
+    "operacion": "INSERT",
+    "antes": null,
+    "despues": {
+      "day": 4,
+      "year": 2026,
+      "month": 11,
+      "valor": 4,
+      "row_key": "reintegros_der",
+      "updated_at": "2026-12-05T15:05:37.055122+00:00",
+      "updated_by": "Mateo Ocanto"
+    },
+    "hecho_por": "Mateo Ocanto"
+  },
+  {
+    "id": 1398,
+    "created_at": "2026-12-05T15:05:47.737898+00:00",
+    "tabla": "campanas_diario",
+    "operacion": "UPDATE",
+    "antes": {
+      "day": 4,
+      "year": 2026,
+      "month": 11,
+      "valor": 58,
+      "row_key": "wa_ambulatorio_ing",
+      "updated_at": "2026-12-04T21:35:38.209147+00:00",
+      "updated_by": "florencia"
+    },
+    "despues": {
+      "day": 4,
+      "year": 2026,
+      "month": 11,
+      "valor": 70,
+      "row_key": "wa_ambulatorio_ing",
+      "updated_at": "2026-12-05T15:05:47.737898+00:00",
+      "updated_by": "Mateo Ocanto"
+    },
+    "hecho_por": "Mateo Ocanto"
+  },
+  {
+    "id": 1399,
+    "created_at": "2026-12-05T15:05:54.373001+00:00",
+    "tabla": "campanas_diario",
+    "operacion": "UPDATE",
+    "antes": {
+      "day": 3,
+      "year": 2026,
+      "month": 11,
+      "valor": 62,
+      "row_key": "wa_ambulatorio_ing",
+      "updated_at": "2026-12-04T21:27:06.012535+00:00",
+      "updated_by": "florencia"
+    },
+    "despues": {
+      "day": 3,
+      "year": 2026,
+      "month": 11,
+      "valor": 63,
+      "row_key": "wa_ambulatorio_ing",
+      "updated_at": "2026-12-05T15:05:54.373001+00:00",
+      "updated_by": "Mateo Ocanto"
+    },
+    "hecho_por": "Mateo Ocanto"
+  },
+  {
+    "id": 1400,
+    "created_at": "2026-12-05T15:05:57.762587+00:00",
+    "tabla": "campanas_diario",
+    "operacion": "INSERT",
+    "antes": null,
+    "despues": {
+      "day": 5,
+      "year": 2026,
+      "month": 11,
+      "valor": 6,
+      "row_key": "wa_ambulatorio_ing",
+      "updated_at": "2026-12-05T15:05:57.762587+00:00",
+      "updated_by": "Mateo Ocanto"
+    },
+    "hecho_por": "Mateo Ocanto"
+  },
+  {
+    "id": 1401,
+    "created_at": "2026-12-05T15:06:04.381313+00:00",
+    "tabla": "campanas_diario",
+    "operacion": "INSERT",
+    "antes": null,
+    "despues": {
+      "day": 5,
+      "year": 2026,
+      "month": 11,
+      "valor": 1,
+      "row_key": "wa_auditoria_farmacia_ing",
+      "updated_at": "2026-12-05T15:06:04.381313+00:00",
+      "updated_by": "Mateo Ocanto"
+    },
+    "hecho_por": "Mateo Ocanto"
+  },
+  {
+    "id": 1402,
+    "created_at": "2026-12-05T15:06:10.271337+00:00",
+    "tabla": "campanas_diario",
+    "operacion": "UPDATE",
+    "antes": {
+      "day": 4,
+      "year": 2026,
+      "month": 11,
+      "valor": 101,
+      "row_key": "wa_internaciones_ing",
+      "updated_at": "2026-12-04T21:35:26.887509+00:00",
+      "updated_by": "florencia"
+    },
+    "despues": {
+      "day": 4,
+      "year": 2026,
+      "month": 11,
+      "valor": 113,
+      "row_key": "wa_internaciones_ing",
+      "updated_at": "2026-12-05T15:06:10.271337+00:00",
+      "updated_by": "Mateo Ocanto"
+    },
+    "hecho_por": "Mateo Ocanto"
+  },
+  {
+    "id": 1403,
+    "created_at": "2026-12-05T15:06:18.046641+00:00",
+    "tabla": "campanas_diario",
+    "operacion": "INSERT",
+    "antes": null,
+    "despues": {
+      "day": 5,
+      "year": 2026,
+      "month": 11,
+      "valor": 16,
+      "row_key": "wa_internaciones_ing",
+      "updated_at": "2026-12-05T15:06:18.046641+00:00",
+      "updated_by": "Mateo Ocanto"
+    },
+    "hecho_por": "Mateo Ocanto"
+  },
+  {
+    "id": 1404,
+    "created_at": "2026-12-05T15:06:44.295956+00:00",
+    "tabla": "aux_diario",
+    "operacion": "INSERT",
+    "antes": null,
+    "despues": {
+      "day": 5,
+      "year": 2026,
+      "month": 11,
+      "valor": 14,
+      "auxiliar": "Zini, Ayelen",
+      "categoria": "carga",
+      "updated_at": "2026-12-05T15:06:44.295956+00:00",
+      "updated_by": "Mateo Ocanto"
+    },
+    "hecho_por": "Mateo Ocanto"
+  },
+  {
+    "id": 1405,
+    "created_at": "2026-12-05T15:06:54.312019+00:00",
+    "tabla": "aux_diario",
+    "operacion": "INSERT",
+    "antes": null,
+    "despues": {
+      "day": 5,
+      "year": 2026,
+      "month": 11,
+      "valor": 26,
+      "auxiliar": "Regazzoni, Bruno",
+      "categoria": "carga",
+      "updated_at": "2026-12-05T15:06:54.312019+00:00",
+      "updated_by": "Mateo Ocanto"
+    },
+    "hecho_por": "Mateo Ocanto"
+  },
+  {
+    "id": 1406,
+    "created_at": "2026-12-05T15:07:02.889032+00:00",
+    "tabla": "aux_diario",
+    "operacion": "INSERT",
+    "antes": null,
+    "despues": {
+      "day": 5,
+      "year": 2026,
+      "month": 11,
+      "valor": 13,
+      "auxiliar": "Sozio, Marco",
+      "categoria": "brigadas",
+      "updated_at": "2026-12-05T15:07:02.889032+00:00",
+      "updated_by": "Mateo Ocanto"
+    },
+    "hecho_por": "Mateo Ocanto"
+  },
+  {
+    "id": 1407,
+    "created_at": "2026-12-05T15:07:12.41621+00:00",
+    "tabla": "aux_diario",
+    "operacion": "INSERT",
+    "antes": null,
+    "despues": {
+      "day": 5,
+      "year": 2026,
+      "month": 11,
+      "valor": 36,
+      "auxiliar": "Alvado, Gisela",
+      "categoria": "linea7075",
+      "updated_at": "2026-12-05T15:07:12.41621+00:00",
+      "updated_by": "Mateo Ocanto"
+    },
+    "hecho_por": "Mateo Ocanto"
+  },
+  {
+    "id": 1408,
+    "created_at": "2026-12-05T15:07:23.203886+00:00",
+    "tabla": "aux_diario",
+    "operacion": "INSERT",
+    "antes": null,
+    "despues": {
+      "day": 5,
+      "year": 2026,
+      "month": 11,
+      "valor": 28,
+      "auxiliar": "Rubiolo, Valentina",
+      "categoria": "brigadas",
+      "updated_at": "2026-12-05T15:07:23.203886+00:00",
+      "updated_by": "Mateo Ocanto"
+    },
+    "hecho_por": "Mateo Ocanto"
+  },
+  {
+    "id": 1409,
+    "created_at": "2026-12-05T15:07:30.40619+00:00",
+    "tabla": "aux_diario",
+    "operacion": "INSERT",
+    "antes": null,
+    "despues": {
+      "day": 5,
+      "year": 2026,
+      "month": 11,
+      "valor": 33,
+      "auxiliar": "Faccioli, Sofia",
+      "categoria": "brigadas",
+      "updated_at": "2026-12-05T15:07:30.40619+00:00",
+      "updated_by": "Mateo Ocanto"
+    },
+    "hecho_por": "Mateo Ocanto"
+  },
+  {
+    "id": 1410,
+    "created_at": "2026-12-05T15:07:37.159935+00:00",
+    "tabla": "aux_diario",
+    "operacion": "INSERT",
+    "antes": null,
+    "despues": {
+      "day": 5,
+      "year": 2026,
+      "month": 11,
+      "valor": 19,
+      "auxiliar": "Macaudiere, Rocio",
+      "categoria": "brigadas",
+      "updated_at": "2026-12-05T15:07:37.159935+00:00",
+      "updated_by": "Mateo Ocanto"
+    },
+    "hecho_por": "Mateo Ocanto"
+  },
+  {
+    "id": 1411,
+    "created_at": "2026-12-05T15:07:44.053023+00:00",
+    "tabla": "aux_diario",
+    "operacion": "INSERT",
+    "antes": null,
+    "despues": {
+      "day": 5,
+      "year": 2026,
+      "month": 11,
+      "valor": 9,
+      "auxiliar": "Cosimano, Ivana",
+      "categoria": "brigadas",
+      "updated_at": "2026-12-05T15:07:44.053023+00:00",
+      "updated_by": "Mateo Ocanto"
+    },
+    "hecho_por": "Mateo Ocanto"
+  },
+  {
+    "id": 1412,
+    "created_at": "2026-12-05T15:07:50.491864+00:00",
+    "tabla": "aux_diario",
+    "operacion": "INSERT",
+    "antes": null,
+    "despues": {
+      "day": 5,
+      "year": 2026,
+      "month": 11,
+      "valor": 16,
+      "auxiliar": "Jaure, Florencia",
+      "categoria": "brigadas",
+      "updated_at": "2026-12-05T15:07:50.491864+00:00",
+      "updated_by": "Mateo Ocanto"
+    },
+    "hecho_por": "Mateo Ocanto"
+  },
+  {
+    "id": 1413,
+    "created_at": "2026-12-05T15:07:58.566692+00:00",
+    "tabla": "aux_diario",
+    "operacion": "INSERT",
+    "antes": null,
+    "despues": {
+      "day": 5,
+      "year": 2026,
+      "month": 11,
+      "valor": 16,
+      "auxiliar": "Acosta, Maria Sol",
+      "categoria": "brigadas",
+      "updated_at": "2026-12-05T15:07:58.566692+00:00",
+      "updated_by": "Mateo Ocanto"
+    },
+    "hecho_por": "Mateo Ocanto"
+  },
+  {
+    "id": 1414,
+    "created_at": "2026-12-05T15:08:08.788635+00:00",
+    "tabla": "aux_diario",
+    "operacion": "INSERT",
+    "antes": null,
+    "despues": {
+      "day": 5,
+      "year": 2026,
+      "month": 11,
+      "valor": 5,
+      "auxiliar": "Viñas, Julieta Sofia",
+      "categoria": "brigadas",
+      "updated_at": "2026-12-05T15:08:08.788635+00:00",
+      "updated_by": "Mateo Ocanto"
+    },
+    "hecho_por": "Mateo Ocanto"
   }
 ]
