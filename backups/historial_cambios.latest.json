@@ -39082,5 +39082,425 @@
     "resumen": "Mateo Ocanto cargó 5 para Viñas, Julieta Sofia en Soporte Eventual (día 5 de Diciembre)",
     "updated_by": "Mateo Ocanto",
     "created_at": "2026-12-05T15:08:08.988331+00:00"
+  },
+  {
+    "id": 6586,
+    "resumen": "Franco cargó 1 en Programas Especiales › Ingresos del día (día 5 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-09T10:31:30.053575+00:00"
+  },
+  {
+    "id": 6587,
+    "resumen": "Franco cambió de 6 a 9 (+3) en Ambulatorio › Ingresos del día (día 5 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-09T10:31:37.080093+00:00"
+  },
+  {
+    "id": 6588,
+    "resumen": "Franco cargó 2 en Ambulatorio › Ingresos del día (día 6 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-09T10:36:14.739575+00:00"
+  },
+  {
+    "id": 6589,
+    "resumen": "Franco cargó 1 en Programas Especiales › Ingresos del día (día 6 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-09T10:36:17.92208+00:00"
+  },
+  {
+    "id": 6590,
+    "resumen": "Franco cambió de 2 a 19 (+17) en Ambulatorio › Ingresos del día (día 6 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-09T11:17:44.669467+00:00"
+  },
+  {
+    "id": 6591,
+    "resumen": "Franco deshizo un cambio: volvió a 2 (estaba en 19) en Ambulatorio › Ingresos del día (día 6 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-09T11:17:54.884636+00:00"
+  },
+  {
+    "id": 6592,
+    "resumen": "Franco cargó 17 en Ambulatorio › Ingresos del día (día 7 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-09T11:17:57.131646+00:00"
+  },
+  {
+    "id": 6593,
+    "resumen": "Franco cargó 1 en Programas Especiales › Ingresos del día (día 8 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-09T11:37:02.391221+00:00"
+  },
+  {
+    "id": 6594,
+    "resumen": "ale cargó 5 para Scattolini, Melisa en Atención WhatsApp (día 4 de Diciembre)",
+    "updated_by": "ale",
+    "created_at": "2026-12-09T11:44:10.363853+00:00"
+  },
+  {
+    "id": 6595,
+    "resumen": "ale cargó 49 para Schdmit, Flavia en Atención WhatsApp (día 4 de Diciembre)",
+    "updated_by": "ale",
+    "created_at": "2026-12-09T11:44:39.999449+00:00"
+  },
+  {
+    "id": 6596,
+    "resumen": "ale cargó 44 para Sovrano, Gerónimo en Atención WhatsApp (día 4 de Diciembre)",
+    "updated_by": "ale",
+    "created_at": "2026-12-09T11:44:53.3704+00:00"
+  },
+  {
+    "id": 6597,
+    "resumen": "ale cargó 25 para Venturino, Milagros en Atención WhatsApp (día 4 de Diciembre)",
+    "updated_by": "ale",
+    "created_at": "2026-12-09T11:46:10.111261+00:00"
+  },
+  {
+    "id": 6598,
+    "resumen": "ale cargó 9 para Zini, Ayelen en Atención WhatsApp (día 4 de Diciembre)",
+    "updated_by": "ale",
+    "created_at": "2026-12-09T11:46:32.346712+00:00"
+  },
+  {
+    "id": 6599,
+    "resumen": "ale cargó 49 para Almiron, Agostina en Atención WhatsApp (día 4 de Diciembre)",
+    "updated_by": "ale",
+    "created_at": "2026-12-09T11:46:47.974244+00:00"
+  },
+  {
+    "id": 6600,
+    "resumen": "ale cargó 7 para Antonini, Tatiana en Atención WhatsApp (día 4 de Diciembre)",
+    "updated_by": "ale",
+    "created_at": "2026-12-09T11:47:14.591545+00:00"
+  },
+  {
+    "id": 6601,
+    "resumen": "ale cargó 7 para Armua, Gonzalo en Atención WhatsApp (día 4 de Diciembre)",
+    "updated_by": "ale",
+    "created_at": "2026-12-09T11:47:26.140452+00:00"
+  },
+  {
+    "id": 6602,
+    "resumen": "ale cargó 38 para Ayala, Carolina en Atención WhatsApp (día 4 de Diciembre)",
+    "updated_by": "ale",
+    "created_at": "2026-12-09T11:47:36.273457+00:00"
+  },
+  {
+    "id": 6603,
+    "resumen": "ale cargó 1 para Barduca, Flavia en Atención WhatsApp (día 4 de Diciembre)",
+    "updated_by": "ale",
+    "created_at": "2026-12-09T11:47:49.410242+00:00"
+  },
+  {
+    "id": 6604,
+    "resumen": "ale cargó 38 para Benitez, Sebastian en Atención WhatsApp (día 4 de Diciembre)",
+    "updated_by": "ale",
+    "created_at": "2026-12-09T11:48:11.798743+00:00"
+  },
+  {
+    "id": 6605,
+    "resumen": "ale cargó 45 para Carpensano, Paula en Atención WhatsApp (día 4 de Diciembre)",
+    "updated_by": "ale",
+    "created_at": "2026-12-09T11:48:27.684334+00:00"
+  },
+  {
+    "id": 6606,
+    "resumen": "ale cargó 6 para Carpenzano, Micaela en Atención WhatsApp (día 4 de Diciembre)",
+    "updated_by": "ale",
+    "created_at": "2026-12-09T11:48:40.748913+00:00"
+  },
+  {
+    "id": 6607,
+    "resumen": "ale cargó 28 para Clausen, Valeria en Atención WhatsApp (día 4 de Diciembre)",
+    "updated_by": "ale",
+    "created_at": "2026-12-09T11:48:53.094956+00:00"
+  },
+  {
+    "id": 6608,
+    "resumen": "ale cargó 50 para Fazzino, Melisa en Atención WhatsApp (día 4 de Diciembre)",
+    "updated_by": "ale",
+    "created_at": "2026-12-09T11:49:18.601153+00:00"
+  },
+  {
+    "id": 6609,
+    "resumen": "ale cargó 26 para Fernandez, Juan Pablo en Atención WhatsApp (día 4 de Diciembre)",
+    "updated_by": "ale",
+    "created_at": "2026-12-09T11:49:34.990489+00:00"
+  },
+  {
+    "id": 6610,
+    "resumen": "ale cargó 7 para Galvez, Maria en Atención WhatsApp (día 4 de Diciembre)",
+    "updated_by": "ale",
+    "created_at": "2026-12-09T11:49:57.795763+00:00"
+  },
+  {
+    "id": 6611,
+    "resumen": "ale cargó 30 para Jaure, Florencia en Atención WhatsApp (día 4 de Diciembre)",
+    "updated_by": "ale",
+    "created_at": "2026-12-09T11:50:21.200245+00:00"
+  },
+  {
+    "id": 6612,
+    "resumen": "ale cargó 2 para Macaudiere, Rocio en Atención WhatsApp (día 4 de Diciembre)",
+    "updated_by": "ale",
+    "created_at": "2026-12-09T11:50:42.507096+00:00"
+  },
+  {
+    "id": 6613,
+    "resumen": "ale cargó 51 para Martinez, Nahuel en Atención WhatsApp (día 4 de Diciembre)",
+    "updated_by": "ale",
+    "created_at": "2026-12-09T11:50:57.037265+00:00"
+  },
+  {
+    "id": 6614,
+    "resumen": "ale cargó 24 para Jovellano, Nicolas en Atención WhatsApp (día 4 de Diciembre)",
+    "updated_by": "ale",
+    "created_at": "2026-12-09T11:51:06.997252+00:00"
+  },
+  {
+    "id": 6615,
+    "resumen": "ale cargó 42 para Mazzolari, Fiorella en Atención WhatsApp (día 4 de Diciembre)",
+    "updated_by": "ale",
+    "created_at": "2026-12-09T11:51:17.105793+00:00"
+  },
+  {
+    "id": 6616,
+    "resumen": "ale cargó 8 para Montero, Iara en Atención WhatsApp (día 4 de Diciembre)",
+    "updated_by": "ale",
+    "created_at": "2026-12-09T11:51:39.003349+00:00"
+  },
+  {
+    "id": 6617,
+    "resumen": "ale cargó 3 para Pierini, Clementina en Atención WhatsApp (día 4 de Diciembre)",
+    "updated_by": "ale",
+    "created_at": "2026-12-09T11:52:01.815461+00:00"
+  },
+  {
+    "id": 6618,
+    "resumen": "ale cargó 40 para Ravelo, Facundo en Atención WhatsApp (día 4 de Diciembre)",
+    "updated_by": "ale",
+    "created_at": "2026-12-09T11:52:15.337615+00:00"
+  },
+  {
+    "id": 6619,
+    "resumen": "ale cargó 44 para Dayer, Federico en Atención WhatsApp (día 4 de Diciembre)",
+    "updated_by": "ale",
+    "created_at": "2026-12-09T11:52:28.818325+00:00"
+  },
+  {
+    "id": 6620,
+    "resumen": "Franco cargó 9 en Ambulatorio › Ingresos del día (día 8 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-09T11:52:30.104748+00:00"
+  },
+  {
+    "id": 6621,
+    "resumen": "ale cargó 52 para Romagnoli, Brisa en Atención WhatsApp (día 4 de Diciembre)",
+    "updated_by": "ale",
+    "created_at": "2026-12-09T11:53:15.214936+00:00"
+  },
+  {
+    "id": 6622,
+    "resumen": "ale cargó 28 para Muga, Florencia en Atención WhatsApp (día 4 de Diciembre)",
+    "updated_by": "ale",
+    "created_at": "2026-12-09T11:53:42.225255+00:00"
+  },
+  {
+    "id": 6623,
+    "resumen": "ale cargó 10 para Sarina, Gaston en Atención WhatsApp (día 4 de Diciembre)",
+    "updated_by": "ale",
+    "created_at": "2026-12-09T11:53:52.752101+00:00"
+  },
+  {
+    "id": 6624,
+    "resumen": "ale cargó 33 para Rubiolo, Valentina en Atención WhatsApp (día 4 de Diciembre)",
+    "updated_by": "ale",
+    "created_at": "2026-12-09T11:54:36.285017+00:00"
+  },
+  {
+    "id": 6625,
+    "resumen": "ale cargó 465 en Whatsapp › General (día 4 de Diciembre)",
+    "updated_by": "ale",
+    "created_at": "2026-12-09T11:55:09.511716+00:00"
+  },
+  {
+    "id": 6626,
+    "resumen": "ale cargó 280 en Whatsapp › Autorizaciones (día 4 de Diciembre)",
+    "updated_by": "ale",
+    "created_at": "2026-12-09T11:55:18.022256+00:00"
+  },
+  {
+    "id": 6627,
+    "resumen": "Franco cargó 24 en General › Ingresos del día (día 5 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-09T12:56:08.695922+00:00"
+  },
+  {
+    "id": 6628,
+    "resumen": "Franco cargó 14 en General › Ingresos del día (día 6 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-09T12:56:23.413597+00:00"
+  },
+  {
+    "id": 6629,
+    "resumen": "Franco cambió de 16 a 29 (+13) en Internaciones › Ingresos del día (día 5 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-09T13:01:56.619923+00:00"
+  },
+  {
+    "id": 6630,
+    "resumen": "Franco cargó 7 en Internaciones › Ingresos del día (día 6 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-09T13:02:18.752493+00:00"
+  },
+  {
+    "id": 6631,
+    "resumen": "Franco cargó 70 en Internaciones › Ingresos del día (día 7 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-09T13:02:46.436658+00:00"
+  },
+  {
+    "id": 6632,
+    "resumen": "Franco cargó 18 en Internaciones › Ingresos del día (día 8 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-09T13:23:00.985037+00:00"
+  },
+  {
+    "id": 6633,
+    "resumen": "Franco cargó 59 en General › Ingresos del día (día 7 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-09T13:29:09.49256+00:00"
+  },
+  {
+    "id": 6634,
+    "resumen": "Franco cargó 251 en Prestadores › Derivaciones del día (día 5 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-09T13:31:25.208658+00:00"
+  },
+  {
+    "id": 6635,
+    "resumen": "Franco cambió de 1 a 3 (+2) en Programas Especiales › Ingresos del día (día 8 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-09T13:36:10.841229+00:00"
+  },
+  {
+    "id": 6636,
+    "resumen": "Franco cambió de 3 a 4 (+1) en Programas Especiales › Ingresos del día (día 8 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-09T13:38:49.619588+00:00"
+  },
+  {
+    "id": 6637,
+    "resumen": "Franco cambió de 17 a 18 (+1) en Ambulatorio › Ingresos del día (día 7 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-09T13:39:51.990162+00:00"
+  },
+  {
+    "id": 6638,
+    "resumen": "Franco cargó 11 en General › Ingresos del día (día 8 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-09T13:39:58.405947+00:00"
+  },
+  {
+    "id": 6639,
+    "resumen": "Franco cargó 10 en Farmacia › Ingresos del día (día 5 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-09T14:08:00.439566+00:00"
+  },
+  {
+    "id": 6640,
+    "resumen": "Franco cargó 8 en Farmacia › Ingresos del día (día 6 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-09T14:08:12.468924+00:00"
+  },
+  {
+    "id": 6641,
+    "resumen": "Franco cargó 15 en Farmacia › Ingresos del día (día 7 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-09T14:08:25.508782+00:00"
+  },
+  {
+    "id": 6642,
+    "resumen": "Franco cargó 11 en Farmacia › Ingresos del día (día 8 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-09T14:08:39.958542+00:00"
+  },
+  {
+    "id": 6643,
+    "resumen": "Franco cargó 1 en Reintegros › Ingresos del día (día 5 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-09T14:10:27.587856+00:00"
+  },
+  {
+    "id": 6644,
+    "resumen": "Franco cambió de 1 a 51 (+50) en Reintegros › Ingresos del día (día 5 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-09T14:25:01.675166+00:00"
+  },
+  {
+    "id": 6645,
+    "resumen": "Franco cargó 15 en Reintegros › Ingresos del día (día 6 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-09T14:25:13.240515+00:00"
+  },
+  {
+    "id": 6646,
+    "resumen": "Franco cargó 3 en Reintegros › Ingresos del día (día 7 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-09T14:25:15.565289+00:00"
+  },
+  {
+    "id": 6647,
+    "resumen": "Franco cambió de 18 a 69 (+51) en Reintegros › Ingresos del día (día 4 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-09T14:25:45.752281+00:00"
+  },
+  {
+    "id": 6648,
+    "resumen": "Franco cambió de 51 a 66 (+15) en Reintegros › Ingresos del día (día 5 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-09T14:25:51.578861+00:00"
+  },
+  {
+    "id": 6649,
+    "resumen": "Franco cambió de 66 a 15 (−51) en Reintegros › Ingresos del día (día 5 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-09T14:25:57.252926+00:00"
+  },
+  {
+    "id": 6650,
+    "resumen": "Franco cambió de 15 a 3 (−12) en Reintegros › Ingresos del día (día 6 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-09T14:26:01.067914+00:00"
+  },
+  {
+    "id": 6651,
+    "resumen": "Franco cambió de 3 a 18 (+15) en Reintegros › Ingresos del día (día 7 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-09T14:26:14.599407+00:00"
+  },
+  {
+    "id": 6652,
+    "resumen": "Franco cargó 14 en Reintegros › Ingresos del día (día 8 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-09T14:26:28.811479+00:00"
+  },
+  {
+    "id": 6653,
+    "resumen": "Franco cargó 5 en General › Derivaciones del día (día 5 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-09T14:34:01.46614+00:00"
+  },
+  {
+    "id": 6654,
+    "resumen": "Franco cargó 3 en General › Derivaciones del día (día 6 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-09T14:34:20.751863+00:00"
+  },
+  {
+    "id": 6655,
+    "resumen": "Franco cargó 1 en General › Derivaciones del día (día 7 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-09T14:34:44.704266+00:00"
   }
 ]
