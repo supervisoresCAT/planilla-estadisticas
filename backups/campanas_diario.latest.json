@@ -57539,6 +57539,15 @@
   {
     "year": 2026,
     "month": 11,
+    "row_key": "farmacia_ing",
+    "day": 9,
+    "valor": 1,
+    "updated_by": "florencia",
+    "updated_at": "2026-12-09T18:01:48.363921+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 11,
     "row_key": "general_der",
     "day": 1,
     "valor": 47,
@@ -57748,9 +57757,9 @@
     "month": 11,
     "row_key": "prestadores_ing",
     "day": 4,
-    "valor": 87,
-    "updated_by": "Mateo Ocanto",
-    "updated_at": "2026-12-05T15:05:16.956866+00:00"
+    "valor": 91,
+    "updated_by": "Maira",
+    "updated_at": "2026-12-09T17:58:47.668354+00:00"
   },
   {
     "year": 2026,
@@ -57760,6 +57769,15 @@
     "valor": 25,
     "updated_by": "Mateo Ocanto",
     "updated_at": "2026-12-05T15:05:20.364589+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "row_key": "prestadores_ing",
+    "day": 9,
+    "valor": 82,
+    "updated_by": "Maira",
+    "updated_at": "2026-12-09T21:33:00.429276+00:00"
   },
   {
     "year": 2026,
@@ -57944,6 +57962,15 @@
   {
     "year": 2026,
     "month": 11,
+    "row_key": "wa_ambulatorio_ing",
+    "day": 9,
+    "valor": 56,
+    "updated_by": "Maira",
+    "updated_at": "2026-12-09T21:33:30.249604+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 11,
     "row_key": "wa_auditoria_farmacia_ing",
     "day": 1,
     "valor": 5,
@@ -57985,6 +58012,15 @@
     "valor": 1,
     "updated_by": "Mateo Ocanto",
     "updated_at": "2026-12-05T15:06:04.381313+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "row_key": "wa_auditoria_farmacia_ing",
+    "day": 9,
+    "valor": 1,
+    "updated_by": "florencia",
+    "updated_at": "2026-12-09T18:02:19.430461+00:00"
   },
   {
     "year": 2026,
@@ -58115,6 +58151,15 @@
   {
     "year": 2026,
     "month": 11,
+    "row_key": "wa_internaciones_ing",
+    "day": 9,
+    "valor": 157,
+    "updated_by": "Maira",
+    "updated_at": "2026-12-09T21:32:34.321526+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 11,
     "row_key": "wa_programas_especiales_ing",
     "day": 1,
     "valor": 7,
@@ -58144,9 +58189,9 @@
     "month": 11,
     "row_key": "wa_programas_especiales_ing",
     "day": 5,
-    "valor": 1,
-    "updated_by": "Franco",
-    "updated_at": "2026-12-09T10:31:29.77982+00:00"
+    "valor": 3,
+    "updated_by": "Maira",
+    "updated_at": "2026-12-09T20:51:48.931401+00:00"
   },
   {
     "year": 2026,
@@ -58165,5 +58210,14 @@
     "valor": 4,
     "updated_by": "Franco",
     "updated_at": "2026-12-09T13:38:49.315764+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "row_key": "wa_programas_especiales_ing",
+    "day": 9,
+    "valor": 3,
+    "updated_by": "Maira",
+    "updated_at": "2026-12-09T21:33:53.937012+00:00"
   }
 ]
