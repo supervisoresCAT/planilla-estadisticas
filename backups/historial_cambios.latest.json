@@ -39850,5 +39850,443 @@
     "resumen": "Maira cambió de 16 a 19 (+3) para Menotti, Aranda Giuliana en Carga de Solicitudes (día 9 de Diciembre)",
     "updated_by": "Maira",
     "created_at": "2026-12-09T21:59:47.65073+00:00"
+  },
+  {
+    "id": 6714,
+    "resumen": "Franco cambió de 56 a 62 (+6) en Ambulatorio › Ingresos del día (día 9 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-10T10:06:28.073447+00:00"
+  },
+  {
+    "id": 6715,
+    "resumen": "Franco cambió de 157 a 168 (+11) en Internaciones › Ingresos del día (día 9 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-10T10:09:44.573623+00:00"
+  },
+  {
+    "id": 6716,
+    "resumen": "Franco cambió de 82 a 111 (+29) en Prestadores › Ingresos del día (día 9 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-10T10:39:07.373676+00:00"
+  },
+  {
+    "id": 6717,
+    "resumen": "Franco cargó 6 en Prestadores › Ingresos del día (día 10 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-10T10:39:29.428717+00:00"
+  },
+  {
+    "id": 6718,
+    "resumen": "Franco cambió de 25 a 28 (+3) en Prestadores › Ingresos del día (día 5 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-10T10:50:16.291594+00:00"
+  },
+  {
+    "id": 6719,
+    "resumen": "Franco cargó 174 en General › Ingresos del día (día 9 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-10T11:29:21.643474+00:00"
+  },
+  {
+    "id": 6720,
+    "resumen": "Franco cambió de 1 a 69 (+68) en Farmacia › Ingresos del día (día 9 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-10T11:31:06.95344+00:00"
+  },
+  {
+    "id": 6721,
+    "resumen": "Franco cargó 69 en Reintegros › Ingresos del día (día 9 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-10T11:43:09.317421+00:00"
+  },
+  {
+    "id": 6722,
+    "resumen": "Franco cargó 2 en Reintegros › Derivaciones del día (día 9 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-10T11:43:36.993873+00:00"
+  },
+  {
+    "id": 6723,
+    "resumen": "Franco cargó 1 en Farmacia › Derivaciones del día (día 9 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-10T11:44:06.821611+00:00"
+  },
+  {
+    "id": 6724,
+    "resumen": "Franco cambió de 69 a 70 (+1) en Farmacia › Ingresos del día (día 9 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-10T11:44:10.126441+00:00"
+  },
+  {
+    "id": 6725,
+    "resumen": "Franco cargó 44 en General › Derivaciones del día (día 9 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-10T11:45:19.37238+00:00"
+  },
+  {
+    "id": 6726,
+    "resumen": "Franco cargó 1 en Farmacia › Derivaciones del día (día 7 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-10T11:45:35.348348+00:00"
+  },
+  {
+    "id": 6727,
+    "resumen": "Franco deshizo un cambio: volvió a 0 (estaba en 1) en Farmacia › Derivaciones del día (día 7 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-10T11:45:37.142611+00:00"
+  },
+  {
+    "id": 6728,
+    "resumen": "Franco cambió de 70 a 71 (+1) en Ambulatorio › Ingresos del día (día 4 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-10T11:50:54.417291+00:00"
+  },
+  {
+    "id": 6729,
+    "resumen": "Franco cargó 630 en Prestadores › Derivaciones del día (día 9 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-10T11:53:18.137278+00:00"
+  },
+  {
+    "id": 6730,
+    "resumen": "Franco cargó 18 para Zini, Ayelen en Línea 7075 (día 9 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-10T11:56:50.90464+00:00"
+  },
+  {
+    "id": 6731,
+    "resumen": "victoria cargó 736 en Whatsapp › General (día 9 de Diciembre)",
+    "updated_by": "victoria",
+    "created_at": "2026-12-10T12:09:22.136709+00:00"
+  },
+  {
+    "id": 6732,
+    "resumen": "victoria cargó 443 en Whatsapp › Autorizaciones (día 9 de Diciembre)",
+    "updated_by": "victoria",
+    "created_at": "2026-12-10T12:09:29.201565+00:00"
+  },
+  {
+    "id": 6733,
+    "resumen": "victoria cargó 69 para Almiron, Agostina en Atención WhatsApp (día 9 de Diciembre)",
+    "updated_by": "victoria",
+    "created_at": "2026-12-10T12:09:51.43333+00:00"
+  },
+  {
+    "id": 6734,
+    "resumen": "victoria cargó 23 para Camara, Abril en Atención WhatsApp (día 9 de Diciembre)",
+    "updated_by": "victoria",
+    "created_at": "2026-12-10T12:10:06.284191+00:00"
+  },
+  {
+    "id": 6735,
+    "resumen": "victoria cargó 61 para Schiavetti, Alejandro en Atención WhatsApp (día 9 de Diciembre)",
+    "updated_by": "victoria",
+    "created_at": "2026-12-10T12:10:23.726876+00:00"
+  },
+  {
+    "id": 6736,
+    "resumen": "victoria cargó 48 para Zappacosta, Antonela en Atención WhatsApp (día 9 de Diciembre)",
+    "updated_by": "victoria",
+    "created_at": "2026-12-10T12:10:32.828615+00:00"
+  },
+  {
+    "id": 6737,
+    "resumen": "victoria cargó 10 para Villareal, Agostina en Atención WhatsApp (día 9 de Diciembre)",
+    "updated_by": "victoria",
+    "created_at": "2026-12-10T12:10:42.28748+00:00"
+  },
+  {
+    "id": 6738,
+    "resumen": "victoria cargó 13 para Courault, Bautista en Atención WhatsApp (día 9 de Diciembre)",
+    "updated_by": "victoria",
+    "created_at": "2026-12-10T12:10:52.435865+00:00"
+  },
+  {
+    "id": 6739,
+    "resumen": "victoria cargó 49 para Regazzoni, Bruno en Atención WhatsApp (día 9 de Diciembre)",
+    "updated_by": "victoria",
+    "created_at": "2026-12-10T12:11:02.414862+00:00"
+  },
+  {
+    "id": 6740,
+    "resumen": "victoria cargó 44 para Prieto, Bruno Rene en Atención WhatsApp (día 9 de Diciembre)",
+    "updated_by": "victoria",
+    "created_at": "2026-12-10T12:11:14.480914+00:00"
+  },
+  {
+    "id": 6741,
+    "resumen": "victoria cargó 52 para Romagnoli, Brisa en Atención WhatsApp (día 9 de Diciembre)",
+    "updated_by": "victoria",
+    "created_at": "2026-12-10T12:11:20.951051+00:00"
+  },
+  {
+    "id": 6742,
+    "resumen": "victoria cargó 26 para Aguilar, Cecilia en Atención WhatsApp (día 9 de Diciembre)",
+    "updated_by": "victoria",
+    "created_at": "2026-12-10T12:11:30.266836+00:00"
+  },
+  {
+    "id": 6743,
+    "resumen": "victoria cargó 42 para Ayala, Carolina en Atención WhatsApp (día 9 de Diciembre)",
+    "updated_by": "victoria",
+    "created_at": "2026-12-10T12:11:38.018459+00:00"
+  },
+  {
+    "id": 6744,
+    "resumen": "victoria cargó 22 para Pierini, Clementina en Atención WhatsApp (día 9 de Diciembre)",
+    "updated_by": "victoria",
+    "created_at": "2026-12-10T12:11:43.634454+00:00"
+  },
+  {
+    "id": 6745,
+    "resumen": "victoria cargó 6 para Galvez, Maria en Atención WhatsApp (día 9 de Diciembre)",
+    "updated_by": "victoria",
+    "created_at": "2026-12-10T12:11:50.669361+00:00"
+  },
+  {
+    "id": 6746,
+    "resumen": "victoria cargó 20 para Jovellano, Nicolas en Atención WhatsApp (día 9 de Diciembre)",
+    "updated_by": "victoria",
+    "created_at": "2026-12-10T12:11:59.236059+00:00"
+  },
+  {
+    "id": 6747,
+    "resumen": "victoria cargó 31 para Payero, Nicolas en Atención WhatsApp (día 9 de Diciembre)",
+    "updated_by": "victoria",
+    "created_at": "2026-12-10T12:12:06.138664+00:00"
+  },
+  {
+    "id": 6748,
+    "resumen": "victoria cargó 26 para Romero, Priscila en Atención WhatsApp (día 9 de Diciembre)",
+    "updated_by": "victoria",
+    "created_at": "2026-12-10T12:12:18.111508+00:00"
+  },
+  {
+    "id": 6749,
+    "resumen": "victoria cargó 10 para Pascuale, Paula en Atención WhatsApp (día 9 de Diciembre)",
+    "updated_by": "victoria",
+    "created_at": "2026-12-10T12:12:24.689042+00:00"
+  },
+  {
+    "id": 6750,
+    "resumen": "victoria cargó 60 para Carpensano, Paula en Atención WhatsApp (día 9 de Diciembre)",
+    "updated_by": "victoria",
+    "created_at": "2026-12-10T12:12:32.51636+00:00"
+  },
+  {
+    "id": 6751,
+    "resumen": "victoria cargó 2 para Carpenzano, Micaela en Atención WhatsApp (día 9 de Diciembre)",
+    "updated_by": "victoria",
+    "created_at": "2026-12-10T12:12:43.3694+00:00"
+  },
+  {
+    "id": 6752,
+    "resumen": "victoria cargó 16 para Benitez, Sebastian en Atención WhatsApp (día 9 de Diciembre)",
+    "updated_by": "victoria",
+    "created_at": "2026-12-10T12:12:50.053579+00:00"
+  },
+  {
+    "id": 6753,
+    "resumen": "victoria cargó 42 para Rubiolo, Valentina en Atención WhatsApp (día 9 de Diciembre)",
+    "updated_by": "victoria",
+    "created_at": "2026-12-10T12:12:56.949208+00:00"
+  },
+  {
+    "id": 6754,
+    "resumen": "victoria cargó 51 para Dayer, Federico en Atención WhatsApp (día 9 de Diciembre)",
+    "updated_by": "victoria",
+    "created_at": "2026-12-10T12:13:04.40949+00:00"
+  },
+  {
+    "id": 6755,
+    "resumen": "victoria cargó 21 para Mazzolari, Fiorella en Atención WhatsApp (día 9 de Diciembre)",
+    "updated_by": "victoria",
+    "created_at": "2026-12-10T12:13:09.999444+00:00"
+  },
+  {
+    "id": 6756,
+    "resumen": "victoria cargó 43 para Schdmit, Flavia en Atención WhatsApp (día 9 de Diciembre)",
+    "updated_by": "victoria",
+    "created_at": "2026-12-10T12:13:16.404452+00:00"
+  },
+  {
+    "id": 6757,
+    "resumen": "victoria cargó 33 para Beltramo, Giuliana en Atención WhatsApp (día 9 de Diciembre)",
+    "updated_by": "victoria",
+    "created_at": "2026-12-10T12:13:23.264307+00:00"
+  },
+  {
+    "id": 6758,
+    "resumen": "victoria cargó 29 para Montero, Iara en Atención WhatsApp (día 9 de Diciembre)",
+    "updated_by": "victoria",
+    "created_at": "2026-12-10T12:13:31.69187+00:00"
+  },
+  {
+    "id": 6759,
+    "resumen": "victoria cargó 40 para Gaitan, Joaquin en Atención WhatsApp (día 9 de Diciembre)",
+    "updated_by": "victoria",
+    "created_at": "2026-12-10T12:13:40.48638+00:00"
+  },
+  {
+    "id": 6760,
+    "resumen": "victoria cargó 31 para Gonzalez, Ma. De los Angeles en Atención WhatsApp (día 9 de Diciembre)",
+    "updated_by": "victoria",
+    "created_at": "2026-12-10T12:13:47.641875+00:00"
+  },
+  {
+    "id": 6761,
+    "resumen": "victoria cargó 23 para Muga, Florencia en Atención WhatsApp (día 9 de Diciembre)",
+    "updated_by": "victoria",
+    "created_at": "2026-12-10T12:13:55.081569+00:00"
+  },
+  {
+    "id": 6762,
+    "resumen": "victoria cargó 20 para Perez, Melina en Atención WhatsApp (día 9 de Diciembre)",
+    "updated_by": "victoria",
+    "created_at": "2026-12-10T12:14:01.502352+00:00"
+  },
+  {
+    "id": 6763,
+    "resumen": "victoria cargó 53 para Fazzino, Melisa en Atención WhatsApp (día 9 de Diciembre)",
+    "updated_by": "victoria",
+    "created_at": "2026-12-10T12:14:12.580454+00:00"
+  },
+  {
+    "id": 6764,
+    "resumen": "victoria cargó 1 para Scattolini, Melisa en Atención WhatsApp (día 9 de Diciembre)",
+    "updated_by": "victoria",
+    "created_at": "2026-12-10T12:14:20.95249+00:00"
+  },
+  {
+    "id": 6765,
+    "resumen": "victoria cargó 34 para Acosta, Maria Sol en Atención WhatsApp (día 9 de Diciembre)",
+    "updated_by": "victoria",
+    "created_at": "2026-12-10T12:14:28.049093+00:00"
+  },
+  {
+    "id": 6766,
+    "resumen": "victoria cargó 25 para Machado, Natalia en Atención WhatsApp (día 9 de Diciembre)",
+    "updated_by": "victoria",
+    "created_at": "2026-12-10T12:14:35.397133+00:00"
+  },
+  {
+    "id": 6767,
+    "resumen": "victoria cargó 76 para Martinez, Nahuel en Atención WhatsApp (día 9 de Diciembre)",
+    "updated_by": "victoria",
+    "created_at": "2026-12-10T12:14:41.841019+00:00"
+  },
+  {
+    "id": 6768,
+    "resumen": "victoria cargó 39 para Lanteri, Santiago en Atención WhatsApp (día 9 de Diciembre)",
+    "updated_by": "victoria",
+    "created_at": "2026-12-10T12:14:50.179295+00:00"
+  },
+  {
+    "id": 6769,
+    "resumen": "victoria cargó 23 para Ludueña, Rocio del Valle en Atención WhatsApp (día 9 de Diciembre)",
+    "updated_by": "victoria",
+    "created_at": "2026-12-10T12:14:57.894252+00:00"
+  },
+  {
+    "id": 6770,
+    "resumen": "victoria cargó 2 para Macaudiere, Rocio en Atención WhatsApp (día 9 de Diciembre)",
+    "updated_by": "victoria",
+    "created_at": "2026-12-10T12:15:05.636166+00:00"
+  },
+  {
+    "id": 6771,
+    "resumen": "victoria cargó 43 para Faccioli, Sofia en Atención WhatsApp (día 9 de Diciembre)",
+    "updated_by": "victoria",
+    "created_at": "2026-12-10T12:15:15.960152+00:00"
+  },
+  {
+    "id": 6772,
+    "resumen": "victoria cargó 27 para Clausen, Valeria en Atención WhatsApp (día 9 de Diciembre)",
+    "updated_by": "victoria",
+    "created_at": "2026-12-10T12:15:21.92163+00:00"
+  },
+  {
+    "id": 6773,
+    "resumen": "florencia cargó 1 para Faccioli, Sofia en Mails Gestionados (día 4 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-10T12:57:49.153253+00:00"
+  },
+  {
+    "id": 6774,
+    "resumen": "florencia borró 1 para Faccioli, Sofia en Mails Gestionados (día 4 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-10T12:58:18.171865+00:00"
+  },
+  {
+    "id": 6775,
+    "resumen": "florencia cambió de 4 a 5 (+1) para Faccioli, Sofia en Equipo de Apoyo (día 4 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-10T12:58:22.439899+00:00"
+  },
+  {
+    "id": 6776,
+    "resumen": "florencia cargó 15 para Capaldi, Camila en Mails Gestionados (día 10 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-10T13:00:04.766516+00:00"
+  },
+  {
+    "id": 6777,
+    "resumen": "florencia cargó 18 para Zini, Ayelen en Línea 7075 (día 10 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-10T13:05:21.889811+00:00"
+  },
+  {
+    "id": 6778,
+    "resumen": "Franco cargó 20 en Ambulatorio › Ingresos del día (día 10 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-10T16:04:44.630162+00:00"
+  },
+  {
+    "id": 6779,
+    "resumen": "Franco cargó 52 en Internaciones › Ingresos del día (día 10 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-10T16:05:06.897857+00:00"
+  },
+  {
+    "id": 6780,
+    "resumen": "Franco cargó 2 en Programas Especiales › Ingresos del día (día 10 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-10T16:05:14.88806+00:00"
+  },
+  {
+    "id": 6781,
+    "resumen": "Franco cambió de 20 a 30 (+10) en Ambulatorio › Ingresos del día (día 10 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-10T16:15:44.286859+00:00"
+  },
+  {
+    "id": 6782,
+    "resumen": "Franco cambió de 2 a 3 (+1) en Programas Especiales › Ingresos del día (día 10 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-10T16:15:47.13366+00:00"
+  },
+  {
+    "id": 6783,
+    "resumen": "florencia cargó 71 para Redigonda, Macarena en Carga de Solicitudes (día 10 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-10T16:36:51.0597+00:00"
+  },
+  {
+    "id": 6784,
+    "resumen": "florencia cargó 19 para Ravelo, Facundo en Carga de Solicitudes (día 10 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-10T16:38:02.279525+00:00"
+  },
+  {
+    "id": 6785,
+    "resumen": "florencia cargó 20 para Unno, Catalina en Mails Gestionados (día 10 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-10T16:39:04.207028+00:00"
+  },
+  {
+    "id": 6786,
+    "resumen": "florencia cargó 30 para Alvado, Gisela en Línea 7075 (día 10 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-10T17:07:44.199542+00:00"
   }
 ]
