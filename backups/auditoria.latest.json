@@ -34684,5 +34684,789 @@
       "updated_by": "florencia"
     },
     "hecho_por": "florencia"
+  },
+  {
+    "id": 1616,
+    "created_at": "2026-12-10T17:45:09.191739+00:00",
+    "tabla": "aux_diario",
+    "operacion": "UPDATE",
+    "antes": {
+      "day": 10,
+      "year": 2026,
+      "month": 11,
+      "valor": 19,
+      "auxiliar": "Ravelo, Facundo",
+      "categoria": "carga",
+      "updated_at": "2026-12-10T16:38:02.072209+00:00",
+      "updated_by": "florencia"
+    },
+    "despues": {
+      "day": 10,
+      "year": 2026,
+      "month": 11,
+      "valor": 32,
+      "auxiliar": "Ravelo, Facundo",
+      "categoria": "carga",
+      "updated_at": "2026-12-10T17:45:09.191739+00:00",
+      "updated_by": "florencia"
+    },
+    "hecho_por": "florencia"
+  },
+  {
+    "id": 1617,
+    "created_at": "2026-12-10T18:33:23.301303+00:00",
+    "tabla": "aux_diario",
+    "operacion": "UPDATE",
+    "antes": {
+      "day": 10,
+      "year": 2026,
+      "month": 11,
+      "valor": 71,
+      "auxiliar": "Redigonda, Macarena",
+      "categoria": "carga",
+      "updated_at": "2026-12-10T16:36:50.698809+00:00",
+      "updated_by": "florencia"
+    },
+    "despues": {
+      "day": 10,
+      "year": 2026,
+      "month": 11,
+      "valor": 80,
+      "auxiliar": "Redigonda, Macarena",
+      "categoria": "carga",
+      "updated_at": "2026-12-10T18:33:23.301303+00:00",
+      "updated_by": "Maira"
+    },
+    "hecho_por": "Maira"
+  },
+  {
+    "id": 1618,
+    "created_at": "2026-12-10T18:41:46.462729+00:00",
+    "tabla": "aux_diario",
+    "operacion": "UPDATE",
+    "antes": {
+      "day": 10,
+      "year": 2026,
+      "month": 11,
+      "valor": 18,
+      "auxiliar": "Zini, Ayelen",
+      "categoria": "linea7075",
+      "updated_at": "2026-12-10T13:05:21.594316+00:00",
+      "updated_by": "florencia"
+    },
+    "despues": {
+      "day": 10,
+      "year": 2026,
+      "month": 11,
+      "valor": 29,
+      "auxiliar": "Zini, Ayelen",
+      "categoria": "linea7075",
+      "updated_at": "2026-12-10T18:41:46.462729+00:00",
+      "updated_by": "Maira"
+    },
+    "hecho_por": "Maira"
+  },
+  {
+    "id": 1619,
+    "created_at": "2026-12-10T18:49:17.767812+00:00",
+    "tabla": "aux_diario",
+    "operacion": "UPDATE",
+    "antes": {
+      "day": 10,
+      "year": 2026,
+      "month": 11,
+      "valor": 30,
+      "auxiliar": "Alvado, Gisela",
+      "categoria": "linea7075",
+      "updated_at": "2026-12-10T17:07:43.915813+00:00",
+      "updated_by": "florencia"
+    },
+    "despues": {
+      "day": 10,
+      "year": 2026,
+      "month": 11,
+      "valor": 32,
+      "auxiliar": "Alvado, Gisela",
+      "categoria": "linea7075",
+      "updated_at": "2026-12-10T18:49:17.767812+00:00",
+      "updated_by": "Maira"
+    },
+    "hecho_por": "Maira"
+  },
+  {
+    "id": 1620,
+    "created_at": "2026-12-10T19:01:02.013718+00:00",
+    "tabla": "aux_diario",
+    "operacion": "INSERT",
+    "antes": null,
+    "despues": {
+      "day": 10,
+      "year": 2026,
+      "month": 11,
+      "valor": 4,
+      "auxiliar": "Romero, Cristian",
+      "categoria": "apoyo",
+      "updated_at": "2026-12-10T19:01:02.013718+00:00",
+      "updated_by": "Maira"
+    },
+    "hecho_por": "Maira"
+  },
+  {
+    "id": 1621,
+    "created_at": "2026-12-10T19:36:28.141195+00:00",
+    "tabla": "aux_diario",
+    "operacion": "UPDATE",
+    "antes": {
+      "day": 10,
+      "year": 2026,
+      "month": 11,
+      "valor": 20,
+      "auxiliar": "Unno, Catalina",
+      "categoria": "mails",
+      "updated_at": "2026-12-10T16:39:03.968141+00:00",
+      "updated_by": "florencia"
+    },
+    "despues": {
+      "day": 10,
+      "year": 2026,
+      "month": 11,
+      "valor": 29,
+      "auxiliar": "Unno, Catalina",
+      "categoria": "mails",
+      "updated_at": "2026-12-10T19:36:28.141195+00:00",
+      "updated_by": "Maira"
+    },
+    "hecho_por": "Maira"
+  },
+  {
+    "id": 1622,
+    "created_at": "2026-12-10T19:40:38.195095+00:00",
+    "tabla": "aux_diario",
+    "operacion": "INSERT",
+    "antes": null,
+    "despues": {
+      "day": 10,
+      "year": 2026,
+      "month": 11,
+      "valor": 32,
+      "auxiliar": "Viñas, Julieta Sofia",
+      "categoria": "linea7075",
+      "updated_at": "2026-12-10T19:40:38.195095+00:00",
+      "updated_by": "Maira"
+    },
+    "hecho_por": "Maira"
+  },
+  {
+    "id": 1623,
+    "created_at": "2026-12-10T19:42:48.285643+00:00",
+    "tabla": "aux_diario",
+    "operacion": "INSERT",
+    "antes": null,
+    "despues": {
+      "day": 10,
+      "year": 2026,
+      "month": 11,
+      "valor": 27,
+      "auxiliar": "Culcuy, Yenit",
+      "categoria": "linea7075",
+      "updated_at": "2026-12-10T19:42:48.285643+00:00",
+      "updated_by": "Maira"
+    },
+    "hecho_por": "Maira"
+  },
+  {
+    "id": 1624,
+    "created_at": "2026-12-10T19:49:05.839212+00:00",
+    "tabla": "aux_diario",
+    "operacion": "INSERT",
+    "antes": null,
+    "despues": {
+      "day": 10,
+      "year": 2026,
+      "month": 11,
+      "valor": 33,
+      "auxiliar": "Venturino, Milagros",
+      "categoria": "linea7075",
+      "updated_at": "2026-12-10T19:49:05.839212+00:00",
+      "updated_by": "Maira"
+    },
+    "hecho_por": "Maira"
+  },
+  {
+    "id": 1625,
+    "created_at": "2026-12-10T19:50:17.197382+00:00",
+    "tabla": "aux_diario",
+    "operacion": "INSERT",
+    "antes": null,
+    "despues": {
+      "day": 10,
+      "year": 2026,
+      "month": 11,
+      "valor": 15,
+      "auxiliar": "Menotti, Aranda Giuliana",
+      "categoria": "linea7075",
+      "updated_at": "2026-12-10T19:50:17.197382+00:00",
+      "updated_by": "Maira"
+    },
+    "hecho_por": "Maira"
+  },
+  {
+    "id": 1626,
+    "created_at": "2026-12-10T20:46:49.651926+00:00",
+    "tabla": "campanas_diario",
+    "operacion": "UPDATE",
+    "antes": {
+      "day": 4,
+      "year": 2026,
+      "month": 11,
+      "valor": 91,
+      "row_key": "prestadores_ing",
+      "updated_at": "2026-12-09T17:58:47.668354+00:00",
+      "updated_by": "Maira"
+    },
+    "despues": {
+      "day": 4,
+      "year": 2026,
+      "month": 11,
+      "valor": 250,
+      "row_key": "prestadores_ing",
+      "updated_at": "2026-12-10T20:46:49.651926+00:00",
+      "updated_by": "Maira"
+    },
+    "hecho_por": "Maira"
+  },
+  {
+    "id": 1627,
+    "created_at": "2026-12-10T20:48:22.386962+00:00",
+    "tabla": "campanas_diario",
+    "operacion": "UPDATE",
+    "antes": {
+      "day": 5,
+      "year": 2026,
+      "month": 11,
+      "valor": 28,
+      "row_key": "prestadores_ing",
+      "updated_at": "2026-12-10T10:50:15.944558+00:00",
+      "updated_by": "Franco"
+    },
+    "despues": {
+      "day": 5,
+      "year": 2026,
+      "month": 11,
+      "valor": 58,
+      "row_key": "prestadores_ing",
+      "updated_at": "2026-12-10T20:48:22.386962+00:00",
+      "updated_by": "Maira"
+    },
+    "hecho_por": "Maira"
+  },
+  {
+    "id": 1628,
+    "created_at": "2026-12-10T21:03:05.678983+00:00",
+    "tabla": "aux_diario",
+    "operacion": "UPDATE",
+    "antes": {
+      "day": 10,
+      "year": 2026,
+      "month": 11,
+      "valor": 15,
+      "auxiliar": "Capaldi, Camila",
+      "categoria": "mails",
+      "updated_at": "2026-12-10T13:00:04.557905+00:00",
+      "updated_by": "florencia"
+    },
+    "despues": {
+      "day": 10,
+      "year": 2026,
+      "month": 11,
+      "valor": 30,
+      "auxiliar": "Capaldi, Camila",
+      "categoria": "mails",
+      "updated_at": "2026-12-10T21:03:05.678983+00:00",
+      "updated_by": "Maira"
+    },
+    "hecho_por": "Maira"
+  },
+  {
+    "id": 1629,
+    "created_at": "2026-12-10T21:05:42.688369+00:00",
+    "tabla": "aux_diario",
+    "operacion": "INSERT",
+    "antes": null,
+    "despues": {
+      "day": 10,
+      "year": 2026,
+      "month": 11,
+      "valor": 4,
+      "auxiliar": "Di Napoli, Evelina",
+      "categoria": "apoyo",
+      "updated_at": "2026-12-10T21:05:42.688369+00:00",
+      "updated_by": "Maira"
+    },
+    "hecho_por": "Maira"
+  },
+  {
+    "id": 1630,
+    "created_at": "2026-12-10T21:08:02.090315+00:00",
+    "tabla": "aux_diario",
+    "operacion": "INSERT",
+    "antes": null,
+    "despues": {
+      "day": 10,
+      "year": 2026,
+      "month": 11,
+      "valor": 6,
+      "auxiliar": "Cosimano, Ivana",
+      "categoria": "apoyo",
+      "updated_at": "2026-12-10T21:08:02.090315+00:00",
+      "updated_by": "Maira"
+    },
+    "hecho_por": "Maira"
+  },
+  {
+    "id": 1631,
+    "created_at": "2026-12-10T21:11:09.129491+00:00",
+    "tabla": "aux_diario",
+    "operacion": "INSERT",
+    "antes": null,
+    "despues": {
+      "day": 10,
+      "year": 2026,
+      "month": 11,
+      "valor": 18,
+      "auxiliar": "Tallafer, Abril",
+      "categoria": "apoyo",
+      "updated_at": "2026-12-10T21:11:09.129491+00:00",
+      "updated_by": "Maira"
+    },
+    "hecho_por": "Maira"
+  },
+  {
+    "id": 1632,
+    "created_at": "2026-12-10T21:13:47.384696+00:00",
+    "tabla": "aux_diario",
+    "operacion": "INSERT",
+    "antes": null,
+    "despues": {
+      "day": 10,
+      "year": 2026,
+      "month": 11,
+      "valor": 16,
+      "auxiliar": "Sozio, Marco",
+      "categoria": "brigadas",
+      "updated_at": "2026-12-10T21:13:47.384696+00:00",
+      "updated_by": "Maira"
+    },
+    "hecho_por": "Maira"
+  },
+  {
+    "id": 1633,
+    "created_at": "2026-12-10T21:24:05.282905+00:00",
+    "tabla": "aux_diario",
+    "operacion": "UPDATE",
+    "antes": {
+      "day": 10,
+      "year": 2026,
+      "month": 11,
+      "valor": 32,
+      "auxiliar": "Ravelo, Facundo",
+      "categoria": "carga",
+      "updated_at": "2026-12-10T17:45:09.191739+00:00",
+      "updated_by": "florencia"
+    },
+    "despues": {
+      "day": 10,
+      "year": 2026,
+      "month": 11,
+      "valor": 63,
+      "auxiliar": "Ravelo, Facundo",
+      "categoria": "carga",
+      "updated_at": "2026-12-10T21:24:05.282905+00:00",
+      "updated_by": "Maira"
+    },
+    "hecho_por": "Maira"
+  },
+  {
+    "id": 1634,
+    "created_at": "2026-12-10T21:25:36.793994+00:00",
+    "tabla": "aux_diario",
+    "operacion": "INSERT",
+    "antes": null,
+    "despues": {
+      "day": 10,
+      "year": 2026,
+      "month": 11,
+      "valor": 24,
+      "auxiliar": "Sarina, Gaston",
+      "categoria": "carga",
+      "updated_at": "2026-12-10T21:25:36.793994+00:00",
+      "updated_by": "Maira"
+    },
+    "hecho_por": "Maira"
+  },
+  {
+    "id": 1635,
+    "created_at": "2026-12-10T21:33:09.183653+00:00",
+    "tabla": "aux_diario",
+    "operacion": "UPDATE",
+    "antes": {
+      "day": 10,
+      "year": 2026,
+      "month": 11,
+      "valor": 63,
+      "auxiliar": "Ravelo, Facundo",
+      "categoria": "carga",
+      "updated_at": "2026-12-10T21:24:05.282905+00:00",
+      "updated_by": "Maira"
+    },
+    "despues": {
+      "day": 10,
+      "year": 2026,
+      "month": 11,
+      "valor": 65,
+      "auxiliar": "Ravelo, Facundo",
+      "categoria": "carga",
+      "updated_at": "2026-12-10T21:33:09.183653+00:00",
+      "updated_by": "Maira"
+    },
+    "hecho_por": "Maira"
+  },
+  {
+    "id": 1636,
+    "created_at": "2026-12-10T21:37:26.409285+00:00",
+    "tabla": "aux_diario",
+    "operacion": "UPDATE",
+    "antes": {
+      "day": 10,
+      "year": 2026,
+      "month": 11,
+      "valor": 18,
+      "auxiliar": "Tallafer, Abril",
+      "categoria": "apoyo",
+      "updated_at": "2026-12-10T21:11:09.129491+00:00",
+      "updated_by": "Maira"
+    },
+    "despues": {
+      "day": 10,
+      "year": 2026,
+      "month": 11,
+      "valor": 21,
+      "auxiliar": "Tallafer, Abril",
+      "categoria": "apoyo",
+      "updated_at": "2026-12-10T21:37:26.409285+00:00",
+      "updated_by": "Maira"
+    },
+    "hecho_por": "Maira"
+  },
+  {
+    "id": 1637,
+    "created_at": "2026-12-10T21:39:15.651512+00:00",
+    "tabla": "aux_diario",
+    "operacion": "UPDATE",
+    "antes": {
+      "day": 10,
+      "year": 2026,
+      "month": 11,
+      "valor": 27,
+      "auxiliar": "Culcuy, Yenit",
+      "categoria": "linea7075",
+      "updated_at": "2026-12-10T19:42:48.285643+00:00",
+      "updated_by": "Maira"
+    },
+    "despues": {
+      "day": 10,
+      "year": 2026,
+      "month": 11,
+      "valor": 33,
+      "auxiliar": "Culcuy, Yenit",
+      "categoria": "linea7075",
+      "updated_at": "2026-12-10T21:39:15.651512+00:00",
+      "updated_by": "Maira"
+    },
+    "hecho_por": "Maira"
+  },
+  {
+    "id": 1638,
+    "created_at": "2026-12-10T21:41:11.689553+00:00",
+    "tabla": "aux_diario",
+    "operacion": "UPDATE",
+    "antes": {
+      "day": 10,
+      "year": 2026,
+      "month": 11,
+      "valor": 33,
+      "auxiliar": "Venturino, Milagros",
+      "categoria": "linea7075",
+      "updated_at": "2026-12-10T19:49:05.839212+00:00",
+      "updated_by": "Maira"
+    },
+    "despues": {
+      "day": 10,
+      "year": 2026,
+      "month": 11,
+      "valor": 46,
+      "auxiliar": "Venturino, Milagros",
+      "categoria": "linea7075",
+      "updated_at": "2026-12-10T21:41:11.689553+00:00",
+      "updated_by": "Maira"
+    },
+    "hecho_por": "Maira"
+  },
+  {
+    "id": 1639,
+    "created_at": "2026-12-10T21:41:55.479575+00:00",
+    "tabla": "aux_diario",
+    "operacion": "INSERT",
+    "antes": null,
+    "despues": {
+      "day": 10,
+      "year": 2026,
+      "month": 11,
+      "valor": 5,
+      "auxiliar": "Schneider, Astrid",
+      "categoria": "redes",
+      "updated_at": "2026-12-10T21:41:55.479575+00:00",
+      "updated_by": "Maira"
+    },
+    "hecho_por": "Maira"
+  },
+  {
+    "id": 1640,
+    "created_at": "2026-12-10T21:42:54.464689+00:00",
+    "tabla": "aux_diario",
+    "operacion": "UPDATE",
+    "antes": {
+      "day": 10,
+      "year": 2026,
+      "month": 11,
+      "valor": 15,
+      "auxiliar": "Menotti, Aranda Giuliana",
+      "categoria": "linea7075",
+      "updated_at": "2026-12-10T19:50:17.197382+00:00",
+      "updated_by": "Maira"
+    },
+    "despues": {
+      "day": 10,
+      "year": 2026,
+      "month": 11,
+      "valor": 27,
+      "auxiliar": "Menotti, Aranda Giuliana",
+      "categoria": "linea7075",
+      "updated_at": "2026-12-10T21:42:54.464689+00:00",
+      "updated_by": "Maira"
+    },
+    "hecho_por": "Maira"
+  },
+  {
+    "id": 1641,
+    "created_at": "2026-12-10T21:48:34.021616+00:00",
+    "tabla": "aux_diario",
+    "operacion": "INSERT",
+    "antes": null,
+    "despues": {
+      "day": 10,
+      "year": 2026,
+      "month": 11,
+      "valor": 17,
+      "auxiliar": "Schneider, Astrid",
+      "categoria": "mails",
+      "updated_at": "2026-12-10T21:48:34.021616+00:00",
+      "updated_by": "Maira"
+    },
+    "hecho_por": "Maira"
+  },
+  {
+    "id": 1642,
+    "created_at": "2026-12-10T21:53:37.457118+00:00",
+    "tabla": "campanas_diario",
+    "operacion": "INSERT",
+    "antes": null,
+    "despues": {
+      "day": 10,
+      "year": 2026,
+      "month": 11,
+      "valor": 2,
+      "row_key": "wa_auditoria_farmacia_ing",
+      "updated_at": "2026-12-10T21:53:37.457118+00:00",
+      "updated_by": "Maira"
+    },
+    "hecho_por": "Maira"
+  },
+  {
+    "id": 1643,
+    "created_at": "2026-12-10T21:53:55.463537+00:00",
+    "tabla": "campanas_diario",
+    "operacion": "UPDATE",
+    "antes": {
+      "day": 10,
+      "year": 2026,
+      "month": 11,
+      "valor": 30,
+      "row_key": "wa_ambulatorio_ing",
+      "updated_at": "2026-12-10T16:15:43.932332+00:00",
+      "updated_by": "Franco"
+    },
+    "despues": {
+      "day": 10,
+      "year": 2026,
+      "month": 11,
+      "valor": 52,
+      "row_key": "wa_ambulatorio_ing",
+      "updated_at": "2026-12-10T21:53:55.463537+00:00",
+      "updated_by": "Maira"
+    },
+    "hecho_por": "Maira"
+  },
+  {
+    "id": 1644,
+    "created_at": "2026-12-10T21:54:14.36009+00:00",
+    "tabla": "campanas_diario",
+    "operacion": "UPDATE",
+    "antes": {
+      "day": 10,
+      "year": 2026,
+      "month": 11,
+      "valor": 52,
+      "row_key": "wa_internaciones_ing",
+      "updated_at": "2026-12-10T16:05:06.663517+00:00",
+      "updated_by": "Franco"
+    },
+    "despues": {
+      "day": 10,
+      "year": 2026,
+      "month": 11,
+      "valor": 79,
+      "row_key": "wa_internaciones_ing",
+      "updated_at": "2026-12-10T21:54:14.36009+00:00",
+      "updated_by": "Maira"
+    },
+    "hecho_por": "Maira"
+  },
+  {
+    "id": 1645,
+    "created_at": "2026-12-10T21:54:28.503402+00:00",
+    "tabla": "campanas_diario",
+    "operacion": "UPDATE",
+    "antes": {
+      "day": 10,
+      "year": 2026,
+      "month": 11,
+      "valor": 79,
+      "row_key": "wa_internaciones_ing",
+      "updated_at": "2026-12-10T21:54:14.36009+00:00",
+      "updated_by": "Maira"
+    },
+    "despues": {
+      "day": 10,
+      "year": 2026,
+      "month": 11,
+      "valor": 108,
+      "row_key": "wa_internaciones_ing",
+      "updated_at": "2026-12-10T21:54:28.503402+00:00",
+      "updated_by": "Maira"
+    },
+    "hecho_por": "Maira"
+  },
+  {
+    "id": 1646,
+    "created_at": "2026-12-10T21:54:34.271736+00:00",
+    "tabla": "campanas_diario",
+    "operacion": "UPDATE",
+    "antes": {
+      "day": 10,
+      "year": 2026,
+      "month": 11,
+      "valor": 108,
+      "row_key": "wa_internaciones_ing",
+      "updated_at": "2026-12-10T21:54:28.503402+00:00",
+      "updated_by": "Maira"
+    },
+    "despues": {
+      "day": 10,
+      "year": 2026,
+      "month": 11,
+      "valor": 112,
+      "row_key": "wa_internaciones_ing",
+      "updated_at": "2026-12-10T21:54:34.271736+00:00",
+      "updated_by": "Maira"
+    },
+    "hecho_por": "Maira"
+  },
+  {
+    "id": 1647,
+    "created_at": "2026-12-10T21:56:19.649871+00:00",
+    "tabla": "campanas_diario",
+    "operacion": "UPDATE",
+    "antes": {
+      "day": 9,
+      "year": 2026,
+      "month": 11,
+      "valor": 111,
+      "row_key": "prestadores_ing",
+      "updated_at": "2026-12-10T10:39:07.054165+00:00",
+      "updated_by": "Franco"
+    },
+    "despues": {
+      "day": 9,
+      "year": 2026,
+      "month": 11,
+      "valor": 115,
+      "row_key": "prestadores_ing",
+      "updated_at": "2026-12-10T21:56:19.649871+00:00",
+      "updated_by": "Maira"
+    },
+    "hecho_por": "Maira"
+  },
+  {
+    "id": 1648,
+    "created_at": "2026-12-10T21:58:10.450858+00:00",
+    "tabla": "campanas_diario",
+    "operacion": "UPDATE",
+    "antes": {
+      "day": 10,
+      "year": 2026,
+      "month": 11,
+      "valor": 6,
+      "row_key": "prestadores_ing",
+      "updated_at": "2026-12-10T10:39:29.202477+00:00",
+      "updated_by": "Franco"
+    },
+    "despues": {
+      "day": 10,
+      "year": 2026,
+      "month": 11,
+      "valor": 105,
+      "row_key": "prestadores_ing",
+      "updated_at": "2026-12-10T21:58:10.450858+00:00",
+      "updated_by": "Maira"
+    },
+    "hecho_por": "Maira"
+  },
+  {
+    "id": 1649,
+    "created_at": "2026-12-10T22:02:11.478792+00:00",
+    "tabla": "aux_diario",
+    "operacion": "UPDATE",
+    "antes": {
+      "day": 10,
+      "year": 2026,
+      "month": 11,
+      "valor": 24,
+      "auxiliar": "Sarina, Gaston",
+      "categoria": "carga",
+      "updated_at": "2026-12-10T21:25:36.793994+00:00",
+      "updated_by": "Maira"
+    },
+    "despues": {
+      "day": 10,
+      "year": 2026,
+      "month": 11,
+      "valor": 31,
+      "auxiliar": "Sarina, Gaston",
+      "categoria": "carga",
+      "updated_at": "2026-12-10T22:02:11.478792+00:00",
+      "updated_by": "Maira"
+    },
+    "hecho_por": "Maira"
   }
 ]

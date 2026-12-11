@@ -57802,36 +57802,36 @@
     "month": 11,
     "row_key": "prestadores_ing",
     "day": 4,
-    "valor": 91,
+    "valor": 250,
     "updated_by": "Maira",
-    "updated_at": "2026-12-09T17:58:47.668354+00:00"
+    "updated_at": "2026-12-10T20:46:49.651926+00:00"
   },
   {
     "year": 2026,
     "month": 11,
     "row_key": "prestadores_ing",
     "day": 5,
-    "valor": 28,
-    "updated_by": "Franco",
-    "updated_at": "2026-12-10T10:50:15.944558+00:00"
+    "valor": 58,
+    "updated_by": "Maira",
+    "updated_at": "2026-12-10T20:48:22.386962+00:00"
   },
   {
     "year": 2026,
     "month": 11,
     "row_key": "prestadores_ing",
     "day": 9,
-    "valor": 111,
-    "updated_by": "Franco",
-    "updated_at": "2026-12-10T10:39:07.054165+00:00"
+    "valor": 115,
+    "updated_by": "Maira",
+    "updated_at": "2026-12-10T21:56:19.649871+00:00"
   },
   {
     "year": 2026,
     "month": 11,
     "row_key": "prestadores_ing",
     "day": 10,
-    "valor": 6,
-    "updated_by": "Franco",
-    "updated_at": "2026-12-10T10:39:29.202477+00:00"
+    "valor": 105,
+    "updated_by": "Maira",
+    "updated_at": "2026-12-10T21:58:10.450858+00:00"
   },
   {
     "year": 2026,
@@ -58045,9 +58045,9 @@
     "month": 11,
     "row_key": "wa_ambulatorio_ing",
     "day": 10,
-    "valor": 30,
-    "updated_by": "Franco",
-    "updated_at": "2026-12-10T16:15:43.932332+00:00"
+    "valor": 52,
+    "updated_by": "Maira",
+    "updated_at": "2026-12-10T21:53:55.463537+00:00"
   },
   {
     "year": 2026,
@@ -58102,6 +58102,15 @@
     "valor": 1,
     "updated_by": "florencia",
     "updated_at": "2026-12-09T18:02:19.430461+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "row_key": "wa_auditoria_farmacia_ing",
+    "day": 10,
+    "valor": 2,
+    "updated_by": "Maira",
+    "updated_at": "2026-12-10T21:53:37.457118+00:00"
   },
   {
     "year": 2026,
@@ -58261,9 +58270,9 @@
     "month": 11,
     "row_key": "wa_internaciones_ing",
     "day": 10,
-    "valor": 52,
-    "updated_by": "Franco",
-    "updated_at": "2026-12-10T16:05:06.663517+00:00"
+    "valor": 112,
+    "updated_by": "Maira",
+    "updated_at": "2026-12-10T21:54:34.271736+00:00"
   },
   {
     "year": 2026,
