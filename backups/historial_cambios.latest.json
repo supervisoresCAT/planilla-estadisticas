@@ -41146,5 +41146,515 @@
     "resumen": "Maira cambió de 50 a 53 (+3) para Laperchia, Solana en Soporte Eventual (día 11 de Diciembre)",
     "updated_by": "Maira",
     "created_at": "2026-12-11T22:03:52.124349+00:00"
+  },
+  {
+    "id": 6930,
+    "resumen": "Maira cargó 1 en Programas Especiales › Ingresos del día (día 12 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-12T10:45:53.573027+00:00"
+  },
+  {
+    "id": 6931,
+    "resumen": "Maira cargó 38 en Internaciones › Ingresos del día (día 12 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-12T10:46:21.151307+00:00"
+  },
+  {
+    "id": 6932,
+    "resumen": "Maira cargó 25 en Ambulatorio › Ingresos del día (día 12 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-12T10:46:37.313736+00:00"
+  },
+  {
+    "id": 6933,
+    "resumen": "Maira cargó 108 en Prestadores › Ingresos del día (día 11 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-12T10:47:14.589987+00:00"
+  },
+  {
+    "id": 6934,
+    "resumen": "Maira cargó 15 en Reintegros › Ingresos del día (día 11 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-12T10:47:30.898378+00:00"
+  },
+  {
+    "id": 6935,
+    "resumen": "Maira cambió de 30 a 31 (+1) para Sarina, Gaston en Carga de Solicitudes (día 11 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-12T11:14:16.956218+00:00"
+  },
+  {
+    "id": 6936,
+    "resumen": "florencia cargó 19 para Schneider, Astrid en Mails Gestionados (día 11 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-12T11:16:43.643709+00:00"
+  },
+  {
+    "id": 6937,
+    "resumen": "Maira cambió de 25 a 43 (+18) en Ambulatorio › Ingresos del día (día 12 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-12T11:24:10.666671+00:00"
+  },
+  {
+    "id": 6938,
+    "resumen": "Maira cambió de 43 a 25 (−18) en Ambulatorio › Ingresos del día (día 12 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-12T11:24:39.604459+00:00"
+  },
+  {
+    "id": 6939,
+    "resumen": "Maira cambió de 38 a 56 (+18) en Internaciones › Ingresos del día (día 12 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-12T11:24:55.845394+00:00"
+  },
+  {
+    "id": 6940,
+    "resumen": "Maira cambió de 56 a 57 (+1) en Internaciones › Ingresos del día (día 12 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-12T11:34:50.928633+00:00"
+  },
+  {
+    "id": 6941,
+    "resumen": "Maira cargó 48 en Farmacia › Ingresos del día (día 11 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-12T11:40:17.31379+00:00"
+  },
+  {
+    "id": 6942,
+    "resumen": "florencia cargó 3 para Ludueña, Rocio del Valle en Soporte Eventual (día 11 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-12T11:43:14.065024+00:00"
+  },
+  {
+    "id": 6943,
+    "resumen": "Maira cambió de 25 a 30 (+5) en Ambulatorio › Ingresos del día (día 12 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-12T11:44:16.113399+00:00"
+  },
+  {
+    "id": 6944,
+    "resumen": "Maira cambió de 1 a 2 (+1) en Programas Especiales › Ingresos del día (día 12 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-12T11:44:38.602903+00:00"
+  },
+  {
+    "id": 6945,
+    "resumen": "florencia cargó 3 para Carpenzano, Micaela en Soporte Eventual (día 12 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-12T11:48:04.739609+00:00"
+  },
+  {
+    "id": 6946,
+    "resumen": "florencia borró 3 para Ludueña, Rocio del Valle en Soporte Eventual (día 11 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-12T11:48:15.453804+00:00"
+  },
+  {
+    "id": 6947,
+    "resumen": "florencia cargó 3 para Ludueña, Rocio del Valle en Soporte Eventual (día 12 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-12T11:48:19.422024+00:00"
+  },
+  {
+    "id": 6948,
+    "resumen": "Maira cambió de 1 a 111 (+110) en General › Ingresos del día (día 11 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-12T11:56:35.434665+00:00"
+  },
+  {
+    "id": 6949,
+    "resumen": "florencia cargó 3 para Basabe, Julieta en Soporte Eventual (día 12 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-12T11:57:55.210423+00:00"
+  },
+  {
+    "id": 6950,
+    "resumen": "florencia cargó 3 para Romagnoli, Brisa en Soporte Eventual (día 11 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-12T11:59:06.544888+00:00"
+  },
+  {
+    "id": 6951,
+    "resumen": "Maira cargó 41 en General › Derivaciones del día (día 11 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-12T12:00:34.771561+00:00"
+  },
+  {
+    "id": 6952,
+    "resumen": "florencia cargó 3 para Scattolini, Melisa en Soporte Eventual (día 12 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-12T12:04:42.96795+00:00"
+  },
+  {
+    "id": 6953,
+    "resumen": "Maira cargó 787 en Prestadores › Derivaciones del día (día 11 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-12T12:05:39.530485+00:00"
+  },
+  {
+    "id": 6954,
+    "resumen": "florencia cargó 3 para Villareal, Agostina en Soporte Eventual (día 12 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-12T12:06:54.486185+00:00"
+  },
+  {
+    "id": 6955,
+    "resumen": "florencia cargó 3 para Riquelme, Sebastian en Soporte Eventual (día 12 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-12T12:08:28.466518+00:00"
+  },
+  {
+    "id": 6956,
+    "resumen": "Maira cargó 1 en Farmacia › Derivaciones del día (día 11 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-12T12:10:21.886928+00:00"
+  },
+  {
+    "id": 6957,
+    "resumen": "florencia cargó 3 para Mazzolari, Fiorella en Soporte Eventual (día 12 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-12T12:10:52.357798+00:00"
+  },
+  {
+    "id": 6958,
+    "resumen": "florencia cargó 8 en Prestadores › Ingresos del día (día 8 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-12T12:16:36.793731+00:00"
+  },
+  {
+    "id": 6959,
+    "resumen": "Maira cambió de 15 a 29 (+14) en Reintegros › Ingresos del día (día 11 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-12T12:25:02.501925+00:00"
+  },
+  {
+    "id": 6960,
+    "resumen": "Maira cambió de 69 a 96 (+27) en Reintegros › Ingresos del día (día 9 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-12T12:25:08.914479+00:00"
+  },
+  {
+    "id": 6961,
+    "resumen": "florencia cambió de 8 a 15 (+7) en Prestadores › Ingresos del día (día 8 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-12T13:01:29.679864+00:00"
+  },
+  {
+    "id": 6962,
+    "resumen": "Maira cargó 4 para Andreu, Maira en Soporte Eventual (día 12 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-12T13:08:00.280991+00:00"
+  },
+  {
+    "id": 6963,
+    "resumen": "florencia cargó 27 para Venturino, Milagros en Soporte Eventual (día 12 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-12T13:26:04.44932+00:00"
+  },
+  {
+    "id": 6964,
+    "resumen": "florencia cargó 28 para Carpensano, Paula en Soporte Eventual (día 12 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-12T13:27:31.054486+00:00"
+  },
+  {
+    "id": 6965,
+    "resumen": "florencia cargó 20 para Faccioli, Sofia en Soporte Eventual (día 12 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-12T13:28:54.980378+00:00"
+  },
+  {
+    "id": 6966,
+    "resumen": "florencia cargó 14 para Menotti, Aranda Giuliana en Soporte Eventual (día 12 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-12T13:30:23.185553+00:00"
+  },
+  {
+    "id": 6967,
+    "resumen": "Maira cargó 22 para Unno, Catalina en Equipo de Apoyo (día 12 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-12T14:08:50.010612+00:00"
+  },
+  {
+    "id": 6968,
+    "resumen": "Maira cambió de 115 a 180 (+65) en Prestadores › Ingresos del día (día 9 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-12T14:16:50.997995+00:00"
+  },
+  {
+    "id": 6969,
+    "resumen": "Maira cargó 29 para Ayala, Carolina en Soporte Eventual (día 12 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-12T14:27:26.839427+00:00"
+  },
+  {
+    "id": 6970,
+    "resumen": "Maira cambió de 14 a 21 (+7) para Menotti, Aranda Giuliana en Soporte Eventual (día 12 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-12T14:30:59.280463+00:00"
+  },
+  {
+    "id": 6971,
+    "resumen": "florencia cambió de 180 a 195 (+15) en Prestadores › Ingresos del día (día 9 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-12T14:32:22.776185+00:00"
+  },
+  {
+    "id": 6972,
+    "resumen": "florencia cambió de 126 a 132 (+6) en Internaciones › Ingresos del día (día 10 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-12T14:32:37.889423+00:00"
+  },
+  {
+    "id": 6973,
+    "resumen": "florencia cambió de 57 a 60 (+3) en Internaciones › Ingresos del día (día 12 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-12T14:32:50.716719+00:00"
+  },
+  {
+    "id": 6974,
+    "resumen": "florencia cargó 10 en Internaciones › Ingresos del día (día 13 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-12T14:33:58.347096+00:00"
+  },
+  {
+    "id": 6975,
+    "resumen": "Maira cargó 28 para Schdmit, Flavia en Soporte Eventual (día 12 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-12T14:35:58.946708+00:00"
+  },
+  {
+    "id": 6976,
+    "resumen": "florencia cargó 10 para Romagnoli, Brisa en Atención WhatsApp (día 11 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-12T14:36:34.868028+00:00"
+  },
+  {
+    "id": 6977,
+    "resumen": "florencia deshizo un cambio: volvió a 0 (estaba en 10) para Romagnoli, Brisa en Atención WhatsApp (día 11 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-12T14:36:40.939674+00:00"
+  },
+  {
+    "id": 6978,
+    "resumen": "florencia borró 3 para Romagnoli, Brisa en Soporte Eventual (día 11 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-12T14:36:50.488284+00:00"
+  },
+  {
+    "id": 6979,
+    "resumen": "florencia cargó 13 para Romagnoli, Brisa en Soporte Eventual (día 12 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-12T14:36:53.777799+00:00"
+  },
+  {
+    "id": 6980,
+    "resumen": "CECI cambió de 21 a 28 (+7) para Menotti, Aranda Giuliana en Soporte Eventual (día 12 de Diciembre)",
+    "updated_by": "CECI",
+    "created_at": "2026-12-12T14:38:37.394337+00:00"
+  },
+  {
+    "id": 6981,
+    "resumen": "florencia cambió de 3 a 10 (+7) para Mazzolari, Fiorella en Soporte Eventual (día 12 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-12T14:38:39.085871+00:00"
+  },
+  {
+    "id": 6982,
+    "resumen": "Maira cargó 45 para Redigonda, Macarena en Soporte Eventual (día 12 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-12T14:39:07.395603+00:00"
+  },
+  {
+    "id": 6983,
+    "resumen": "CECI cambió de 29 a 30 (+1) para Ayala, Carolina en Soporte Eventual (día 12 de Diciembre)",
+    "updated_by": "CECI",
+    "created_at": "2026-12-12T14:39:10.1819+00:00"
+  },
+  {
+    "id": 6984,
+    "resumen": "CECI cargó 13 para Acosta, Maria Sol en Soporte Eventual (día 12 de Diciembre)",
+    "updated_by": "CECI",
+    "created_at": "2026-12-12T14:39:27.731184+00:00"
+  },
+  {
+    "id": 6985,
+    "resumen": "CECI cambió de 28 a 35 (+7) para Carpensano, Paula en Soporte Eventual (día 12 de Diciembre)",
+    "updated_by": "CECI",
+    "created_at": "2026-12-12T14:39:44.722106+00:00"
+  },
+  {
+    "id": 6986,
+    "resumen": "CECI cargó 15 para D'andrea, Caterina en Soporte Eventual (día 12 de Diciembre)",
+    "updated_by": "CECI",
+    "created_at": "2026-12-12T14:40:02.984726+00:00"
+  },
+  {
+    "id": 6987,
+    "resumen": "florencia cambió de 13 a 14 (+1) para Romagnoli, Brisa en Soporte Eventual (día 12 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-12T14:41:10.453204+00:00"
+  },
+  {
+    "id": 6988,
+    "resumen": "Maira cambió de 27 a 42 (+15) para Venturino, Milagros en Soporte Eventual (día 12 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-12T14:41:54.194539+00:00"
+  },
+  {
+    "id": 6989,
+    "resumen": "Maira cargó 20 para Machado, Natalia en Soporte Eventual (día 12 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-12T14:43:24.662262+00:00"
+  },
+  {
+    "id": 6990,
+    "resumen": "Maira cambió de 3 a 18 (+15) para Carpenzano, Micaela en Soporte Eventual (día 12 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-12T14:44:53.078548+00:00"
+  },
+  {
+    "id": 6991,
+    "resumen": "CECI cargó 17 para Sarina, Gaston en Mails Gestionados (día 12 de Diciembre)",
+    "updated_by": "CECI",
+    "created_at": "2026-12-12T14:45:11.217944+00:00"
+  },
+  {
+    "id": 6992,
+    "resumen": "Maira cambió de 18 a 19 (+1) para Carpenzano, Micaela en Soporte Eventual (día 12 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-12T14:45:24.978818+00:00"
+  },
+  {
+    "id": 6993,
+    "resumen": "florencia cambió de 3 a 4 (+1) para Basabe, Julieta en Soporte Eventual (día 12 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-12T14:45:43.262728+00:00"
+  },
+  {
+    "id": 6994,
+    "resumen": "florencia cambió de 14 a 16 (+2) para Romagnoli, Brisa en Soporte Eventual (día 12 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-12T14:46:36.567578+00:00"
+  },
+  {
+    "id": 6995,
+    "resumen": "florencia cambió de 10 a 12 (+2) para Mazzolari, Fiorella en Soporte Eventual (día 12 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-12T14:49:01.125656+00:00"
+  },
+  {
+    "id": 6996,
+    "resumen": "CECI cargó 22 para Fernandez, Juan Pablo en Mails Gestionados (día 12 de Diciembre)",
+    "updated_by": "CECI",
+    "created_at": "2026-12-12T14:49:03.774244+00:00"
+  },
+  {
+    "id": 6997,
+    "resumen": "CECI cambió de 3 a 13 (+10) para Riquelme, Sebastian en Soporte Eventual (día 12 de Diciembre)",
+    "updated_by": "CECI",
+    "created_at": "2026-12-12T14:52:43.012559+00:00"
+  },
+  {
+    "id": 6998,
+    "resumen": "florencia cambió de 28 a 31 (+3) para Menotti, Aranda Giuliana en Soporte Eventual (día 12 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-12T14:54:14.623318+00:00"
+  },
+  {
+    "id": 6999,
+    "resumen": "florencia cambió de 30 a 35 (+5) para Ayala, Carolina en Soporte Eventual (día 12 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-12T14:55:03.163937+00:00"
+  },
+  {
+    "id": 7000,
+    "resumen": "CECI cambió de 45 a 50 (+5) para Redigonda, Macarena en Soporte Eventual (día 12 de Diciembre)",
+    "updated_by": "CECI",
+    "created_at": "2026-12-12T14:55:04.687866+00:00"
+  },
+  {
+    "id": 7001,
+    "resumen": "florencia cambió de 15 a 16 (+1) para D'andrea, Caterina en Soporte Eventual (día 12 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-12T14:56:21.36064+00:00"
+  },
+  {
+    "id": 7002,
+    "resumen": "Maira cambió de 28 a 30 (+2) para Schdmit, Flavia en Soporte Eventual (día 12 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-12T14:56:33.094343+00:00"
+  },
+  {
+    "id": 7003,
+    "resumen": "florencia cambió de 31 a 32 (+1) para Menotti, Aranda Giuliana en Soporte Eventual (día 12 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-12T14:56:55.479059+00:00"
+  },
+  {
+    "id": 7004,
+    "resumen": "florencia cambió de 35 a 40 (+5) para Carpensano, Paula en Soporte Eventual (día 12 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-12T14:57:35.59836+00:00"
+  },
+  {
+    "id": 7005,
+    "resumen": "Maira cargó 31 para Ravelo, Facundo en Soporte Eventual (día 12 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-12T14:58:04.160112+00:00"
+  },
+  {
+    "id": 7006,
+    "resumen": "CECI cambió de 13 a 14 (+1) para Acosta, Maria Sol en Soporte Eventual (día 12 de Diciembre)",
+    "updated_by": "CECI",
+    "created_at": "2026-12-12T14:58:50.271809+00:00"
+  },
+  {
+    "id": 7007,
+    "resumen": "Maira cambió de 42 a 44 (+2) para Venturino, Milagros en Soporte Eventual (día 12 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-12T14:58:58.028875+00:00"
+  },
+  {
+    "id": 7008,
+    "resumen": "Maira cambió de 20 a 27 (+7) para Machado, Natalia en Soporte Eventual (día 12 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-12T15:00:07.917395+00:00"
+  },
+  {
+    "id": 7009,
+    "resumen": "florencia cargó 31 para Capaldi, Camila en Carga de Solicitudes (día 12 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-12T15:00:58.561452+00:00"
+  },
+  {
+    "id": 7010,
+    "resumen": "Maira cambió de 19 a 20 (+1) para Carpenzano, Micaela en Soporte Eventual (día 12 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-12T15:01:00.318702+00:00"
+  },
+  {
+    "id": 7011,
+    "resumen": "florencia cargó 9 para Unno, Catalina en Carga de Solicitudes (día 12 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-12T15:03:04.827767+00:00"
+  },
+  {
+    "id": 7012,
+    "resumen": "florencia cambió de 17 a 18 (+1) para Sarina, Gaston en Mails Gestionados (día 12 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-12T15:04:59.475795+00:00"
+  },
+  {
+    "id": 7013,
+    "resumen": "florencia cambió de 30 a 31 (+1) para Schdmit, Flavia en Soporte Eventual (día 12 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-12T15:05:44.985499+00:00"
+  },
+  {
+    "id": 7014,
+    "resumen": "florencia cambió de 22 a 23 (+1) para Fernandez, Juan Pablo en Mails Gestionados (día 12 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-12T15:06:33.154708+00:00"
   }
 ]
