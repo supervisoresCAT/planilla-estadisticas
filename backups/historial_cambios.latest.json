@@ -41656,5 +41656,587 @@
     "resumen": "florencia cambió de 22 a 23 (+1) para Fernandez, Juan Pablo en Mails Gestionados (día 12 de Diciembre)",
     "updated_by": "florencia",
     "created_at": "2026-12-12T15:06:33.154708+00:00"
+  },
+  {
+    "id": 7015,
+    "resumen": "Franco cambió de 60 a 75 (+15) en Internaciones › Ingresos del día (día 12 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-14T10:45:52.873057+00:00"
+  },
+  {
+    "id": 7016,
+    "resumen": "Franco cambió de 3 a 7 (+4) en Programas Especiales › Ingresos del día (día 9 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-14T10:47:51.329205+00:00"
+  },
+  {
+    "id": 7017,
+    "resumen": "Franco cambió de 4 a 7 (+3) en Programas Especiales › Ingresos del día (día 10 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-14T10:49:23.264106+00:00"
+  },
+  {
+    "id": 7018,
+    "resumen": "Franco cambió de 2 a 3 (+1) en Programas Especiales › Ingresos del día (día 11 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-14T10:49:44.228522+00:00"
+  },
+  {
+    "id": 7019,
+    "resumen": "Franco cambió de 3 a 4 (+1) en Programas Especiales › Ingresos del día (día 11 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-14T10:54:20.79902+00:00"
+  },
+  {
+    "id": 7020,
+    "resumen": "Franco cambió de 110 a 114 (+4) en Prestadores › Ingresos del día (día 10 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-14T10:55:48.625177+00:00"
+  },
+  {
+    "id": 7021,
+    "resumen": "Franco deshizo un cambio: volvió a 110 (estaba en 114) en Prestadores › Ingresos del día (día 10 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-14T10:55:56.888855+00:00"
+  },
+  {
+    "id": 7022,
+    "resumen": "Franco cambió de 195 a 196 (+1) en Prestadores › Ingresos del día (día 9 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-14T10:55:59.591233+00:00"
+  },
+  {
+    "id": 7023,
+    "resumen": "Franco cambió de 110 a 114 (+4) en Prestadores › Ingresos del día (día 10 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-14T10:56:01.505824+00:00"
+  },
+  {
+    "id": 7024,
+    "resumen": "Franco cambió de 30 a 38 (+8) en Ambulatorio › Ingresos del día (día 12 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-14T11:08:20.507691+00:00"
+  },
+  {
+    "id": 7025,
+    "resumen": "Franco cambió de 2 a 6 (+4) en Programas Especiales › Ingresos del día (día 12 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-14T11:10:07.834996+00:00"
+  },
+  {
+    "id": 7026,
+    "resumen": "Franco cambió de 7 a 8 (+1) en Programas Especiales › Ingresos del día (día 10 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-14T11:10:10.684005+00:00"
+  },
+  {
+    "id": 7027,
+    "resumen": "Franco cambió de 8 a 9 (+1) en Programas Especiales › Ingresos del día (día 10 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-14T11:12:19.443495+00:00"
+  },
+  {
+    "id": 7028,
+    "resumen": "Franco cambió de 10 a 22 (+12) en Internaciones › Ingresos del día (día 13 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-14T11:29:36.09112+00:00"
+  },
+  {
+    "id": 7029,
+    "resumen": "Franco cambió de 9 a 12 (+3) en Programas Especiales › Ingresos del día (día 10 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-14T11:30:53.460787+00:00"
+  },
+  {
+    "id": 7030,
+    "resumen": "Franco cambió de 4 a 5 (+1) en Programas Especiales › Ingresos del día (día 11 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-14T11:30:55.926359+00:00"
+  },
+  {
+    "id": 7031,
+    "resumen": "Franco cambió de 75 a 76 (+1) en Internaciones › Ingresos del día (día 12 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-14T11:49:32.656568+00:00"
+  },
+  {
+    "id": 7032,
+    "resumen": "Franco cargó 8 en Programas Especiales › Ingresos del día (día 13 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-14T11:53:35.943287+00:00"
+  },
+  {
+    "id": 7033,
+    "resumen": "Franco cargó 4 en Ambulatorio › Ingresos del día (día 13 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-14T11:53:43.948237+00:00"
+  },
+  {
+    "id": 7034,
+    "resumen": "martin cargó 309 en Whatsapp › Autorizaciones (día 11 de Diciembre)",
+    "updated_by": "martin",
+    "created_at": "2026-12-14T12:16:41.61324+00:00"
+  },
+  {
+    "id": 7035,
+    "resumen": "Franco cambió de 84 a 85 (+1) en Internaciones › Ingresos del día (día 11 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-14T12:16:50.623909+00:00"
+  },
+  {
+    "id": 7036,
+    "resumen": "martin cargó 536 en Whatsapp › General (día 11 de Diciembre)",
+    "updated_by": "martin",
+    "created_at": "2026-12-14T12:17:41.449485+00:00"
+  },
+  {
+    "id": 7037,
+    "resumen": "Franco cargó 1 en Programas Especiales › Ingresos del día (día 14 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-14T12:19:50.335146+00:00"
+  },
+  {
+    "id": 7038,
+    "resumen": "martin cargó 20 para Almiron, Agostina en Atención WhatsApp (día 11 de Diciembre)",
+    "updated_by": "martin",
+    "created_at": "2026-12-14T12:19:55.453763+00:00"
+  },
+  {
+    "id": 7039,
+    "resumen": "Franco cargó 6 en Ambulatorio › Ingresos del día (día 14 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-14T12:19:56.202147+00:00"
+  },
+  {
+    "id": 7040,
+    "resumen": "martin cargó 70 para Schiavetti, Alejandro en Atención WhatsApp (día 11 de Diciembre)",
+    "updated_by": "martin",
+    "created_at": "2026-12-14T12:21:18.246742+00:00"
+  },
+  {
+    "id": 7041,
+    "resumen": "martin cargó 43 para Zappacosta, Antonela en Atención WhatsApp (día 11 de Diciembre)",
+    "updated_by": "martin",
+    "created_at": "2026-12-14T12:21:29.842778+00:00"
+  },
+  {
+    "id": 7042,
+    "resumen": "martin cargó 40 para Regazzoni, Bruno en Atención WhatsApp (día 11 de Diciembre)",
+    "updated_by": "martin",
+    "created_at": "2026-12-14T12:21:42.917756+00:00"
+  },
+  {
+    "id": 7043,
+    "resumen": "martin cargó 60 para Romagnoli, Brisa en Atención WhatsApp (día 11 de Diciembre)",
+    "updated_by": "martin",
+    "created_at": "2026-12-14T12:21:51.055456+00:00"
+  },
+  {
+    "id": 7044,
+    "resumen": "martin cargó 57 para Prieto, Bruno Rene en Atención WhatsApp (día 11 de Diciembre)",
+    "updated_by": "martin",
+    "created_at": "2026-12-14T12:22:09.403458+00:00"
+  },
+  {
+    "id": 7045,
+    "resumen": "martin cargó 28 para Aguilar, Cecilia en Atención WhatsApp (día 11 de Diciembre)",
+    "updated_by": "martin",
+    "created_at": "2026-12-14T12:22:19.349266+00:00"
+  },
+  {
+    "id": 7046,
+    "resumen": "martin cargó 23 para Ayala, Carolina en Atención WhatsApp (día 11 de Diciembre)",
+    "updated_by": "martin",
+    "created_at": "2026-12-14T12:22:26.742316+00:00"
+  },
+  {
+    "id": 7047,
+    "resumen": "martin cargó 57 para Pierini, Clementina en Atención WhatsApp (día 11 de Diciembre)",
+    "updated_by": "martin",
+    "created_at": "2026-12-14T12:22:42.067185+00:00"
+  },
+  {
+    "id": 7048,
+    "resumen": "martin cargó 52 para Dayer, Federico en Atención WhatsApp (día 11 de Diciembre)",
+    "updated_by": "martin",
+    "created_at": "2026-12-14T12:22:51.801868+00:00"
+  },
+  {
+    "id": 7049,
+    "resumen": "martin cargó 1 para Barduca, Flavia en Atención WhatsApp (día 11 de Diciembre)",
+    "updated_by": "martin",
+    "created_at": "2026-12-14T12:22:58.608723+00:00"
+  },
+  {
+    "id": 7050,
+    "resumen": "martin cargó 7 para Mazzolari, Fiorella en Atención WhatsApp (día 11 de Diciembre)",
+    "updated_by": "martin",
+    "created_at": "2026-12-14T12:23:13.308991+00:00"
+  },
+  {
+    "id": 7051,
+    "resumen": "martin cargó 39 para Montero, Iara en Atención WhatsApp (día 11 de Diciembre)",
+    "updated_by": "martin",
+    "created_at": "2026-12-14T12:23:20.919826+00:00"
+  },
+  {
+    "id": 7052,
+    "resumen": "martin cargó 26 para Fernandez, Juan Pablo en Atención WhatsApp (día 11 de Diciembre)",
+    "updated_by": "martin",
+    "created_at": "2026-12-14T12:23:30.004256+00:00"
+  },
+  {
+    "id": 7053,
+    "resumen": "martin cargó 21 para Gonzalez, Ma. De los Angeles en Atención WhatsApp (día 11 de Diciembre)",
+    "updated_by": "martin",
+    "created_at": "2026-12-14T12:23:45.488352+00:00"
+  },
+  {
+    "id": 7054,
+    "resumen": "martin cargó 51 para Muga, Florencia en Atención WhatsApp (día 11 de Diciembre)",
+    "updated_by": "martin",
+    "created_at": "2026-12-14T12:24:15.250018+00:00"
+  },
+  {
+    "id": 7055,
+    "resumen": "martin cargó 69 para Fazzino, Melisa en Atención WhatsApp (día 11 de Diciembre)",
+    "updated_by": "martin",
+    "created_at": "2026-12-14T12:24:25.315862+00:00"
+  },
+  {
+    "id": 7056,
+    "resumen": "martin cargó 3 para Scattolini, Melisa en Atención WhatsApp (día 11 de Diciembre)",
+    "updated_by": "martin",
+    "created_at": "2026-12-14T12:24:43.694379+00:00"
+  },
+  {
+    "id": 7057,
+    "resumen": "martin cargó 7 para Carpenzano, Micaela en Atención WhatsApp (día 11 de Diciembre)",
+    "updated_by": "martin",
+    "created_at": "2026-12-14T12:25:03.126868+00:00"
+  },
+  {
+    "id": 7058,
+    "resumen": "martin cargó 1 para Galvez, Maria en Atención WhatsApp (día 11 de Diciembre)",
+    "updated_by": "martin",
+    "created_at": "2026-12-14T12:25:11.562615+00:00"
+  },
+  {
+    "id": 7059,
+    "resumen": "martin cargó 30 para Jovellano, Nicolas en Atención WhatsApp (día 11 de Diciembre)",
+    "updated_by": "martin",
+    "created_at": "2026-12-14T12:25:16.971931+00:00"
+  },
+  {
+    "id": 7060,
+    "resumen": "martin cargó 53 para Martinez, Nahuel en Atención WhatsApp (día 11 de Diciembre)",
+    "updated_by": "martin",
+    "created_at": "2026-12-14T12:25:23.259986+00:00"
+  },
+  {
+    "id": 7061,
+    "resumen": "martin cargó 51 para Carpensano, Paula en Atención WhatsApp (día 11 de Diciembre)",
+    "updated_by": "martin",
+    "created_at": "2026-12-14T12:25:32.43546+00:00"
+  },
+  {
+    "id": 7062,
+    "resumen": "martin cargó 17 para Macaudiere, Rocio en Atención WhatsApp (día 11 de Diciembre)",
+    "updated_by": "martin",
+    "created_at": "2026-12-14T12:25:43.025391+00:00"
+  },
+  {
+    "id": 7063,
+    "resumen": "martin cargó 18 para Benelli, Romina en Atención WhatsApp (día 11 de Diciembre)",
+    "updated_by": "martin",
+    "created_at": "2026-12-14T12:25:53.746721+00:00"
+  },
+  {
+    "id": 7064,
+    "resumen": "martin cargó 45 para Faccioli, Sofia en Atención WhatsApp (día 11 de Diciembre)",
+    "updated_by": "martin",
+    "created_at": "2026-12-14T12:26:06.159478+00:00"
+  },
+  {
+    "id": 7065,
+    "resumen": "martin cargó 21 para Clausen, Valeria en Atención WhatsApp (día 11 de Diciembre)",
+    "updated_by": "martin",
+    "created_at": "2026-12-14T12:26:12.606897+00:00"
+  },
+  {
+    "id": 7066,
+    "resumen": "Franco cambió de 85 a 86 (+1) en Internaciones › Ingresos del día (día 11 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-14T12:29:06.070644+00:00"
+  },
+  {
+    "id": 7067,
+    "resumen": "Franco cargó 26 en Internaciones › Ingresos del día (día 14 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-14T12:29:39.127575+00:00"
+  },
+  {
+    "id": 7068,
+    "resumen": "Franco cambió de 76 a 77 (+1) en Internaciones › Ingresos del día (día 12 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-14T12:43:17.396628+00:00"
+  },
+  {
+    "id": 7069,
+    "resumen": "Franco cambió de 26 a 31 (+5) en Internaciones › Ingresos del día (día 14 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-14T12:45:38.167611+00:00"
+  },
+  {
+    "id": 7070,
+    "resumen": "Franco cambió de 29 a 37 (+8) en Reintegros › Ingresos del día (día 11 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-14T12:51:44.575864+00:00"
+  },
+  {
+    "id": 7071,
+    "resumen": "Franco cargó 12 en Reintegros › Ingresos del día (día 12 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-14T12:52:04.250331+00:00"
+  },
+  {
+    "id": 7072,
+    "resumen": "Franco cargó 7 en Reintegros › Ingresos del día (día 13 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-14T12:52:15.810424+00:00"
+  },
+  {
+    "id": 7073,
+    "resumen": "Franco cambió de 77 a 78 (+1) en Internaciones › Ingresos del día (día 12 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-14T12:54:36.616192+00:00"
+  },
+  {
+    "id": 7074,
+    "resumen": "Franco cambió de 6 a 7 (+1) en Programas Especiales › Ingresos del día (día 12 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-14T12:56:22.20588+00:00"
+  },
+  {
+    "id": 7075,
+    "resumen": "Franco cambió de 6 a 8 (+2) en Ambulatorio › Ingresos del día (día 14 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-14T12:56:30.259877+00:00"
+  },
+  {
+    "id": 7076,
+    "resumen": "Franco cambió de 108 a 110 (+2) en Prestadores › Ingresos del día (día 11 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-14T12:59:26.662578+00:00"
+  },
+  {
+    "id": 7077,
+    "resumen": "Franco cargó 63 en Prestadores › Ingresos del día (día 12 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-14T13:23:11.851537+00:00"
+  },
+  {
+    "id": 7078,
+    "resumen": "Franco cambió de 110 a 254 (+144) en Prestadores › Ingresos del día (día 11 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-14T13:25:22.919134+00:00"
+  },
+  {
+    "id": 7079,
+    "resumen": "Franco cambió de 114 a 291 (+177) en Prestadores › Ingresos del día (día 10 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-14T13:25:51.349377+00:00"
+  },
+  {
+    "id": 7080,
+    "resumen": "Franco cambió de 196 a 333 (+137) en Prestadores › Ingresos del día (día 9 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-14T13:26:35.006495+00:00"
+  },
+  {
+    "id": 7081,
+    "resumen": "Franco cargó 7 en Prestadores › Ingresos del día (día 14 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-14T13:30:57.544098+00:00"
+  },
+  {
+    "id": 7082,
+    "resumen": "Franco cambió de 7 a 73 (+66) en Prestadores › Ingresos del día (día 14 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-14T13:32:07.306272+00:00"
+  },
+  {
+    "id": 7083,
+    "resumen": "Franco cambió de 22 a 25 (+3) en Internaciones › Ingresos del día (día 13 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-14T13:40:06.481184+00:00"
+  },
+  {
+    "id": 7084,
+    "resumen": "Franco cambió de 31 a 40 (+9) en Internaciones › Ingresos del día (día 14 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-14T13:42:09.333474+00:00"
+  },
+  {
+    "id": 7085,
+    "resumen": "Franco cambió de 5 a 6 (+1) en Programas Especiales › Ingresos del día (día 11 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-14T13:42:45.927773+00:00"
+  },
+  {
+    "id": 7086,
+    "resumen": "Franco cambió de 8 a 11 (+3) en Programas Especiales › Ingresos del día (día 13 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-14T13:42:55.188493+00:00"
+  },
+  {
+    "id": 7087,
+    "resumen": "Franco cambió de 37 a 38 (+1) en Ambulatorio › Ingresos del día (día 11 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-14T13:43:06.283408+00:00"
+  },
+  {
+    "id": 7088,
+    "resumen": "Franco cambió de 11 a 12 (+1) en Programas Especiales › Ingresos del día (día 13 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-14T13:46:48.927739+00:00"
+  },
+  {
+    "id": 7089,
+    "resumen": "Franco cambió de 8 a 13 (+5) en Ambulatorio › Ingresos del día (día 14 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-14T13:47:03.046872+00:00"
+  },
+  {
+    "id": 7090,
+    "resumen": "Franco cambió de 1 a 2 (+1) en Programas Especiales › Ingresos del día (día 14 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-14T13:49:51.926867+00:00"
+  },
+  {
+    "id": 7091,
+    "resumen": "Franco cargó 317 en Prestadores › Derivaciones del día (día 12 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-14T13:55:36.435275+00:00"
+  },
+  {
+    "id": 7092,
+    "resumen": "Franco borró 317 en Prestadores › Derivaciones del día (día 12 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-14T13:59:20.417634+00:00"
+  },
+  {
+    "id": 7093,
+    "resumen": "Franco cambió de 291 a 297 (+6) en Prestadores › Ingresos del día (día 10 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-14T14:06:44.562284+00:00"
+  },
+  {
+    "id": 7094,
+    "resumen": "Franco cambió de 254 a 268 (+14) en Prestadores › Ingresos del día (día 11 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-14T14:12:38.747229+00:00"
+  },
+  {
+    "id": 7095,
+    "resumen": "Franco cambió de 40 a 57 (+17) en Internaciones › Ingresos del día (día 14 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-14T14:30:48.159981+00:00"
+  },
+  {
+    "id": 7096,
+    "resumen": "Franco cambió de 12 a 13 (+1) en Programas Especiales › Ingresos del día (día 13 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-14T14:32:17.442197+00:00"
+  },
+  {
+    "id": 7097,
+    "resumen": "Franco cambió de 6 a 7 (+1) en Programas Especiales › Ingresos del día (día 11 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-14T14:32:20.323771+00:00"
+  },
+  {
+    "id": 7098,
+    "resumen": "Franco cambió de 13 a 17 (+4) en Ambulatorio › Ingresos del día (día 14 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-14T14:40:14.539522+00:00"
+  },
+  {
+    "id": 7099,
+    "resumen": "Franco cambió de 2 a 5 (+3) en Programas Especiales › Ingresos del día (día 14 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-14T14:40:20.282548+00:00"
+  },
+  {
+    "id": 7100,
+    "resumen": "Franco cargó 26 en Prestadores › Ingresos del día (día 13 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-14T14:52:42.545075+00:00"
+  },
+  {
+    "id": 7101,
+    "resumen": "Franco cargó 18 en Farmacia › Ingresos del día (día 12 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-14T14:53:53.427362+00:00"
+  },
+  {
+    "id": 7102,
+    "resumen": "Franco cargó 8 en Farmacia › Ingresos del día (día 13 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-14T14:54:06.676496+00:00"
+  },
+  {
+    "id": 7103,
+    "resumen": "Franco cargó 23 en General › Ingresos del día (día 12 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-14T14:54:46.464566+00:00"
+  },
+  {
+    "id": 7104,
+    "resumen": "Franco cargó 9 en General › Ingresos del día (día 13 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-14T14:54:56.616231+00:00"
+  },
+  {
+    "id": 7105,
+    "resumen": "Franco cargó 1 en General › Derivaciones del día (día 12 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-14T14:55:15.087335+00:00"
+  },
+  {
+    "id": 7106,
+    "resumen": "Franco cargó 1 para Ayala, Carolina en Soporte Eventual (día 14 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-14T14:55:48.577457+00:00"
+  },
+  {
+    "id": 7107,
+    "resumen": "Franco cambió de 57 a 58 (+1) en Internaciones › Ingresos del día (día 14 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-14T16:32:29.458987+00:00"
+  },
+  {
+    "id": 7108,
+    "resumen": "Franco cargó 1 para Ortiz, Andrea en Carga de Solicitudes (día 14 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-14T16:32:50.556672+00:00"
+  },
+  {
+    "id": 7109,
+    "resumen": "Maira cargó 5 para Sarina, Gaston en Equipo de Apoyo (día 14 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-14T16:53:32.691369+00:00"
+  },
+  {
+    "id": 7110,
+    "resumen": "Maira cargó 42 para Zini, Ayelen en Línea 7075 (día 14 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-14T17:03:25.802411+00:00"
+  },
+  {
+    "id": 7111,
+    "resumen": "florencia cargó 1 en Auditoría de Farmacia › Ingresos del día (día 14 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-14T17:46:39.248684+00:00"
   }
 ]
