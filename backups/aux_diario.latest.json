@@ -144123,6 +144123,16 @@
     "year": 2026,
     "month": 11,
     "categoria": "apoyo",
+    "auxiliar": "Cosimano, Ivana",
+    "day": 15,
+    "valor": 4,
+    "updated_by": "Maira",
+    "updated_at": "2026-12-15T22:04:04.397538+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "categoria": "apoyo",
     "auxiliar": "Di Napoli, Evelina",
     "day": 10,
     "valor": 4,
@@ -144365,9 +144375,9 @@
     "categoria": "apoyo",
     "auxiliar": "Tallafer, Abril",
     "day": 15,
-    "valor": 19,
+    "valor": 23,
     "updated_by": "Maira",
-    "updated_at": "2026-12-15T20:30:26.642107+00:00"
+    "updated_at": "2026-12-15T22:04:53.135389+00:00"
   },
   {
     "year": 2026,
@@ -144515,9 +144525,9 @@
     "categoria": "brigadas",
     "auxiliar": "Benelli, Romina",
     "day": 15,
-    "valor": 39,
+    "valor": 42,
     "updated_by": "Maira",
-    "updated_at": "2026-12-15T21:40:20.380885+00:00"
+    "updated_at": "2026-12-15T22:05:56.624989+00:00"
   },
   {
     "year": 2026,
@@ -146025,9 +146035,9 @@
     "categoria": "linea7075",
     "auxiliar": "Menotti, Aranda Giuliana",
     "day": 15,
-    "valor": 24,
+    "valor": 30,
     "updated_by": "Maira",
-    "updated_at": "2026-12-15T20:49:58.31317+00:00"
+    "updated_at": "2026-12-15T22:02:49.533315+00:00"
   },
   {
     "year": 2026,

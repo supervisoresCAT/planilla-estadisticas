@@ -45824,5 +45824,104 @@
       "updated_by": "Maira"
     },
     "hecho_por": "Maira"
+  },
+  {
+    "id": 2133,
+    "created_at": "2026-12-15T22:02:49.533315+00:00",
+    "tabla": "aux_diario",
+    "operacion": "UPDATE",
+    "antes": {
+      "day": 15,
+      "year": 2026,
+      "month": 11,
+      "valor": 24,
+      "auxiliar": "Menotti, Aranda Giuliana",
+      "categoria": "linea7075",
+      "updated_at": "2026-12-15T20:49:58.31317+00:00",
+      "updated_by": "Maira"
+    },
+    "despues": {
+      "day": 15,
+      "year": 2026,
+      "month": 11,
+      "valor": 30,
+      "auxiliar": "Menotti, Aranda Giuliana",
+      "categoria": "linea7075",
+      "updated_at": "2026-12-15T22:02:49.533315+00:00",
+      "updated_by": "Maira"
+    },
+    "hecho_por": "Maira"
+  },
+  {
+    "id": 2134,
+    "created_at": "2026-12-15T22:04:04.397538+00:00",
+    "tabla": "aux_diario",
+    "operacion": "INSERT",
+    "antes": null,
+    "despues": {
+      "day": 15,
+      "year": 2026,
+      "month": 11,
+      "valor": 4,
+      "auxiliar": "Cosimano, Ivana",
+      "categoria": "apoyo",
+      "updated_at": "2026-12-15T22:04:04.397538+00:00",
+      "updated_by": "Maira"
+    },
+    "hecho_por": "Maira"
+  },
+  {
+    "id": 2135,
+    "created_at": "2026-12-15T22:04:53.135389+00:00",
+    "tabla": "aux_diario",
+    "operacion": "UPDATE",
+    "antes": {
+      "day": 15,
+      "year": 2026,
+      "month": 11,
+      "valor": 19,
+      "auxiliar": "Tallafer, Abril",
+      "categoria": "apoyo",
+      "updated_at": "2026-12-15T20:30:26.642107+00:00",
+      "updated_by": "Maira"
+    },
+    "despues": {
+      "day": 15,
+      "year": 2026,
+      "month": 11,
+      "valor": 23,
+      "auxiliar": "Tallafer, Abril",
+      "categoria": "apoyo",
+      "updated_at": "2026-12-15T22:04:53.135389+00:00",
+      "updated_by": "Maira"
+    },
+    "hecho_por": "Maira"
+  },
+  {
+    "id": 2136,
+    "created_at": "2026-12-15T22:05:56.624989+00:00",
+    "tabla": "aux_diario",
+    "operacion": "UPDATE",
+    "antes": {
+      "day": 15,
+      "year": 2026,
+      "month": 11,
+      "valor": 39,
+      "auxiliar": "Benelli, Romina",
+      "categoria": "brigadas",
+      "updated_at": "2026-12-15T21:40:20.380885+00:00",
+      "updated_by": "Maira"
+    },
+    "despues": {
+      "day": 15,
+      "year": 2026,
+      "month": 11,
+      "valor": 42,
+      "auxiliar": "Benelli, Romina",
+      "categoria": "brigadas",
+      "updated_at": "2026-12-15T22:05:56.624989+00:00",
+      "updated_by": "Maira"
+    },
+    "hecho_por": "Maira"
   }
 ]
