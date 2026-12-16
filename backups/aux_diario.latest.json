@@ -144793,6 +144793,16 @@
     "year": 2026,
     "month": 11,
     "categoria": "brigadas",
+    "auxiliar": "Giudice, Franco",
+    "day": 16,
+    "valor": 2,
+    "updated_by": "Franco",
+    "updated_at": "2026-12-16T13:19:59.342948+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "categoria": "brigadas",
     "auxiliar": "Jaure, Florencia",
     "day": 5,
     "valor": 16,
@@ -144818,6 +144828,16 @@
     "valor": 15,
     "updated_by": "Maira",
     "updated_at": "2026-12-15T19:45:41.924735+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "categoria": "brigadas",
+    "auxiliar": "Lanteri, Santiago",
+    "day": 16,
+    "valor": 9,
+    "updated_by": "Franco",
+    "updated_at": "2026-12-16T13:36:47.356255+00:00"
   },
   {
     "year": 2026,
@@ -144973,6 +144993,16 @@
     "year": 2026,
     "month": 11,
     "categoria": "brigadas",
+    "auxiliar": "Ocanto, Mateo",
+    "day": 16,
+    "valor": 10,
+    "updated_by": "Franco",
+    "updated_at": "2026-12-16T13:35:39.709062+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "categoria": "brigadas",
     "auxiliar": "Pascuale, Paula",
     "day": 11,
     "valor": 25,
@@ -145003,6 +145033,16 @@
     "year": 2026,
     "month": 11,
     "categoria": "brigadas",
+    "auxiliar": "Perri, German",
+    "day": 16,
+    "valor": 5,
+    "updated_by": "Franco",
+    "updated_at": "2026-12-16T13:35:45.899339+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "categoria": "brigadas",
     "auxiliar": "Ravelo, Facundo",
     "day": 2,
     "valor": 3,
@@ -145018,6 +145058,16 @@
     "valor": 31,
     "updated_by": "Maira",
     "updated_at": "2026-12-12T14:58:03.930878+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "categoria": "brigadas",
+    "auxiliar": "Ravelo, Facundo",
+    "day": 16,
+    "valor": 7,
+    "updated_by": "Franco",
+    "updated_at": "2026-12-16T13:36:18.54387+00:00"
   },
   {
     "year": 2026,
@@ -145058,6 +145108,16 @@
     "valor": 13,
     "updated_by": "Franco",
     "updated_at": "2026-12-15T15:36:11.536878+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "categoria": "brigadas",
+    "auxiliar": "Riquelme, Sebastian",
+    "day": 16,
+    "valor": 14,
+    "updated_by": "Franco",
+    "updated_at": "2026-12-16T13:36:26.04436+00:00"
   },
   {
     "year": 2026,
@@ -145108,6 +145168,16 @@
     "valor": 14,
     "updated_by": "florencia",
     "updated_at": "2026-12-03T20:41:25.18533+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "categoria": "brigadas",
+    "auxiliar": "Romero, Ximena",
+    "day": 16,
+    "valor": 7,
+    "updated_by": "Franco",
+    "updated_at": "2026-12-16T13:36:09.008261+00:00"
   },
   {
     "year": 2026,
