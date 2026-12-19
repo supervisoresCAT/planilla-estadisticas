@@ -54585,5 +54585,746 @@
       "updated_by": "Maira"
     },
     "hecho_por": "Maira"
+  },
+  {
+    "id": 2557,
+    "created_at": "2026-12-19T11:12:23.981778+00:00",
+    "tabla": "campanas_diario",
+    "operacion": "UPDATE",
+    "antes": {
+      "day": 18,
+      "year": 2026,
+      "month": 11,
+      "valor": 96,
+      "row_key": "wa_internaciones_ing",
+      "updated_at": "2026-12-18T22:01:20.14124+00:00",
+      "updated_by": "Maira"
+    },
+    "despues": {
+      "day": 18,
+      "year": 2026,
+      "month": 11,
+      "valor": 104,
+      "row_key": "wa_internaciones_ing",
+      "updated_at": "2026-12-19T11:12:23.981778+00:00",
+      "updated_by": "Franco"
+    },
+    "hecho_por": "Franco"
+  },
+  {
+    "id": 2558,
+    "created_at": "2026-12-19T11:15:51.757506+00:00",
+    "tabla": "campanas_diario",
+    "operacion": "UPDATE",
+    "antes": {
+      "day": 18,
+      "year": 2026,
+      "month": 11,
+      "valor": 33,
+      "row_key": "wa_ambulatorio_ing",
+      "updated_at": "2026-12-18T22:01:06.234848+00:00",
+      "updated_by": "Maira"
+    },
+    "despues": {
+      "day": 18,
+      "year": 2026,
+      "month": 11,
+      "valor": 38,
+      "row_key": "wa_ambulatorio_ing",
+      "updated_at": "2026-12-19T11:15:51.757506+00:00",
+      "updated_by": "Franco"
+    },
+    "hecho_por": "Franco"
+  },
+  {
+    "id": 2559,
+    "created_at": "2026-12-19T11:31:21.669746+00:00",
+    "tabla": "campanas_diario",
+    "operacion": "UPDATE",
+    "antes": {
+      "day": 18,
+      "year": 2026,
+      "month": 11,
+      "valor": 22,
+      "row_key": "farmacia_ing",
+      "updated_at": "2026-12-18T22:00:45.019371+00:00",
+      "updated_by": "Maira"
+    },
+    "despues": {
+      "day": 18,
+      "year": 2026,
+      "month": 11,
+      "valor": 30,
+      "row_key": "farmacia_ing",
+      "updated_at": "2026-12-19T11:31:21.669746+00:00",
+      "updated_by": "Franco"
+    },
+    "hecho_por": "Franco"
+  },
+  {
+    "id": 2560,
+    "created_at": "2026-12-19T11:31:41.428882+00:00",
+    "tabla": "campanas_diario",
+    "operacion": "INSERT",
+    "antes": null,
+    "despues": {
+      "day": 17,
+      "year": 2026,
+      "month": 11,
+      "valor": 2,
+      "row_key": "wa_auditoria_farmacia_ing",
+      "updated_at": "2026-12-19T11:31:41.428882+00:00",
+      "updated_by": "Franco"
+    },
+    "hecho_por": "Franco"
+  },
+  {
+    "id": 2561,
+    "created_at": "2026-12-19T11:42:24.652989+00:00",
+    "tabla": "campanas_diario",
+    "operacion": "UPDATE",
+    "antes": {
+      "day": 18,
+      "year": 2026,
+      "month": 11,
+      "valor": 1,
+      "row_key": "general_ing",
+      "updated_at": "2026-12-18T16:32:11.274765+00:00",
+      "updated_by": "Franco"
+    },
+    "despues": {
+      "day": 18,
+      "year": 2026,
+      "month": 11,
+      "valor": 144,
+      "row_key": "general_ing",
+      "updated_at": "2026-12-19T11:42:24.652989+00:00",
+      "updated_by": "Franco"
+    },
+    "hecho_por": "Franco"
+  },
+  {
+    "id": 2562,
+    "created_at": "2026-12-19T11:42:46.010614+00:00",
+    "tabla": "campanas_diario",
+    "operacion": "INSERT",
+    "antes": null,
+    "despues": {
+      "day": 18,
+      "year": 2026,
+      "month": 11,
+      "valor": 41,
+      "row_key": "general_der",
+      "updated_at": "2026-12-19T11:42:46.010614+00:00",
+      "updated_by": "Franco"
+    },
+    "hecho_por": "Franco"
+  },
+  {
+    "id": 2563,
+    "created_at": "2026-12-19T11:47:39.075367+00:00",
+    "tabla": "campanas_diario",
+    "operacion": "UPDATE",
+    "antes": {
+      "day": 18,
+      "year": 2026,
+      "month": 11,
+      "valor": 9,
+      "row_key": "reintegros_ing",
+      "updated_at": "2026-12-18T16:31:56.465137+00:00",
+      "updated_by": "Franco"
+    },
+    "despues": {
+      "day": 18,
+      "year": 2026,
+      "month": 11,
+      "valor": 12,
+      "row_key": "reintegros_ing",
+      "updated_at": "2026-12-19T11:47:39.075367+00:00",
+      "updated_by": "Franco"
+    },
+    "hecho_por": "Franco"
+  },
+  {
+    "id": 2564,
+    "created_at": "2026-12-19T13:25:37.034406+00:00",
+    "tabla": "campanas_diario",
+    "operacion": "UPDATE",
+    "antes": {
+      "day": 18,
+      "year": 2026,
+      "month": 11,
+      "valor": 10,
+      "row_key": "wa_programas_especiales_ing",
+      "updated_at": "2026-12-18T22:01:30.924907+00:00",
+      "updated_by": "Maira"
+    },
+    "despues": {
+      "day": 18,
+      "year": 2026,
+      "month": 11,
+      "valor": 18,
+      "row_key": "wa_programas_especiales_ing",
+      "updated_at": "2026-12-19T13:25:37.034406+00:00",
+      "updated_by": "Franco"
+    },
+    "hecho_por": "Franco"
+  },
+  {
+    "id": 2565,
+    "created_at": "2026-12-19T13:29:15.571706+00:00",
+    "tabla": "campanas_diario",
+    "operacion": "UPDATE",
+    "antes": {
+      "day": 18,
+      "year": 2026,
+      "month": 11,
+      "valor": 14,
+      "row_key": "prestadores_ing",
+      "updated_at": "2026-12-18T22:00:31.496809+00:00",
+      "updated_by": "Maira"
+    },
+    "despues": {
+      "day": 18,
+      "year": 2026,
+      "month": 11,
+      "valor": 143,
+      "row_key": "prestadores_ing",
+      "updated_at": "2026-12-19T13:29:15.571706+00:00",
+      "updated_by": "Franco"
+    },
+    "hecho_por": "Franco"
+  },
+  {
+    "id": 2566,
+    "created_at": "2026-12-19T13:29:44.105022+00:00",
+    "tabla": "campanas_diario",
+    "operacion": "UPDATE",
+    "antes": {
+      "day": 18,
+      "year": 2026,
+      "month": 11,
+      "valor": 143,
+      "row_key": "prestadores_ing",
+      "updated_at": "2026-12-19T13:29:15.571706+00:00",
+      "updated_by": "Franco"
+    },
+    "despues": {
+      "day": 18,
+      "year": 2026,
+      "month": 11,
+      "valor": 151,
+      "row_key": "prestadores_ing",
+      "updated_at": "2026-12-19T13:29:44.105022+00:00",
+      "updated_by": "Franco"
+    },
+    "hecho_por": "Franco"
+  },
+  {
+    "id": 2567,
+    "created_at": "2026-12-19T13:29:58.495522+00:00",
+    "tabla": "campanas_diario",
+    "operacion": "INSERT",
+    "antes": null,
+    "despues": {
+      "day": 18,
+      "year": 2026,
+      "month": 11,
+      "valor": 128,
+      "row_key": "prestadores_der",
+      "updated_at": "2026-12-19T13:29:58.495522+00:00",
+      "updated_by": "Franco"
+    },
+    "hecho_por": "Franco"
+  },
+  {
+    "id": 2568,
+    "created_at": "2026-12-19T13:30:15.852283+00:00",
+    "tabla": "campanas_diario",
+    "operacion": "INSERT",
+    "antes": null,
+    "despues": {
+      "day": 18,
+      "year": 2026,
+      "month": 11,
+      "valor": 2,
+      "row_key": "reintegros_der",
+      "updated_at": "2026-12-19T13:30:15.852283+00:00",
+      "updated_by": "Franco"
+    },
+    "hecho_por": "Franco"
+  },
+  {
+    "id": 2569,
+    "created_at": "2026-12-19T13:30:35.359515+00:00",
+    "tabla": "campanas_diario",
+    "operacion": "INSERT",
+    "antes": null,
+    "despues": {
+      "day": 18,
+      "year": 2026,
+      "month": 11,
+      "valor": 1,
+      "row_key": "farmacia_der",
+      "updated_at": "2026-12-19T13:30:35.359515+00:00",
+      "updated_by": "Franco"
+    },
+    "hecho_por": "Franco"
+  },
+  {
+    "id": 2570,
+    "created_at": "2026-12-19T13:30:37.957249+00:00",
+    "tabla": "campanas_diario",
+    "operacion": "UPDATE",
+    "antes": {
+      "day": 18,
+      "year": 2026,
+      "month": 11,
+      "valor": 30,
+      "row_key": "farmacia_ing",
+      "updated_at": "2026-12-19T11:31:21.669746+00:00",
+      "updated_by": "Franco"
+    },
+    "despues": {
+      "day": 18,
+      "year": 2026,
+      "month": 11,
+      "valor": 32,
+      "row_key": "farmacia_ing",
+      "updated_at": "2026-12-19T13:30:37.957249+00:00",
+      "updated_by": "Franco"
+    },
+    "hecho_por": "Franco"
+  },
+  {
+    "id": 2571,
+    "created_at": "2026-12-19T13:57:04.233751+00:00",
+    "tabla": "aux_diario",
+    "operacion": "UPDATE",
+    "antes": {
+      "day": 18,
+      "year": 2026,
+      "month": 11,
+      "valor": 24,
+      "auxiliar": "Venturino, Milagros",
+      "categoria": "carga",
+      "updated_at": "2026-12-18T21:48:53.058484+00:00",
+      "updated_by": "Maira"
+    },
+    "despues": {
+      "day": 18,
+      "year": 2026,
+      "month": 11,
+      "valor": 25,
+      "auxiliar": "Venturino, Milagros",
+      "categoria": "carga",
+      "updated_at": "2026-12-19T13:57:04.233751+00:00",
+      "updated_by": "Franco"
+    },
+    "hecho_por": "Franco"
+  },
+  {
+    "id": 2572,
+    "created_at": "2026-12-19T14:05:05.039648+00:00",
+    "tabla": "campanas_diario",
+    "operacion": "INSERT",
+    "antes": null,
+    "despues": {
+      "day": 19,
+      "year": 2026,
+      "month": 11,
+      "valor": 15,
+      "row_key": "prestadores_ing",
+      "updated_at": "2026-12-19T14:05:05.039648+00:00",
+      "updated_by": "Franco"
+    },
+    "hecho_por": "Franco"
+  },
+  {
+    "id": 2573,
+    "created_at": "2026-12-19T14:05:12.528593+00:00",
+    "tabla": "campanas_diario",
+    "operacion": "INSERT",
+    "antes": null,
+    "despues": {
+      "day": 19,
+      "year": 2026,
+      "month": 11,
+      "valor": 1,
+      "row_key": "reintegros_ing",
+      "updated_at": "2026-12-19T14:05:12.528593+00:00",
+      "updated_by": "Franco"
+    },
+    "hecho_por": "Franco"
+  },
+  {
+    "id": 2574,
+    "created_at": "2026-12-19T14:05:25.527936+00:00",
+    "tabla": "campanas_diario",
+    "operacion": "INSERT",
+    "antes": null,
+    "despues": {
+      "day": 19,
+      "year": 2026,
+      "month": 11,
+      "valor": 9,
+      "row_key": "farmacia_ing",
+      "updated_at": "2026-12-19T14:05:25.527936+00:00",
+      "updated_by": "Franco"
+    },
+    "hecho_por": "Franco"
+  },
+  {
+    "id": 2575,
+    "created_at": "2026-12-19T14:05:35.799516+00:00",
+    "tabla": "campanas_diario",
+    "operacion": "INSERT",
+    "antes": null,
+    "despues": {
+      "day": 19,
+      "year": 2026,
+      "month": 11,
+      "valor": 4,
+      "row_key": "wa_ambulatorio_ing",
+      "updated_at": "2026-12-19T14:05:35.799516+00:00",
+      "updated_by": "Franco"
+    },
+    "hecho_por": "Franco"
+  },
+  {
+    "id": 2576,
+    "created_at": "2026-12-19T14:05:46.234791+00:00",
+    "tabla": "campanas_diario",
+    "operacion": "INSERT",
+    "antes": null,
+    "despues": {
+      "day": 19,
+      "year": 2026,
+      "month": 11,
+      "valor": 18,
+      "row_key": "wa_internaciones_ing",
+      "updated_at": "2026-12-19T14:05:46.234791+00:00",
+      "updated_by": "Franco"
+    },
+    "hecho_por": "Franco"
+  },
+  {
+    "id": 2577,
+    "created_at": "2026-12-19T14:05:52.340159+00:00",
+    "tabla": "campanas_diario",
+    "operacion": "INSERT",
+    "antes": null,
+    "despues": {
+      "day": 19,
+      "year": 2026,
+      "month": 11,
+      "valor": 1,
+      "row_key": "wa_programas_especiales_ing",
+      "updated_at": "2026-12-19T14:05:52.340159+00:00",
+      "updated_by": "Franco"
+    },
+    "hecho_por": "Franco"
+  },
+  {
+    "id": 2578,
+    "created_at": "2026-12-19T14:05:56.183454+00:00",
+    "tabla": "campanas_diario",
+    "operacion": "UPDATE",
+    "antes": {
+      "day": 19,
+      "year": 2026,
+      "month": 11,
+      "valor": 1,
+      "row_key": "wa_programas_especiales_ing",
+      "updated_at": "2026-12-19T14:05:52.340159+00:00",
+      "updated_by": "Franco"
+    },
+    "despues": {
+      "day": 19,
+      "year": 2026,
+      "month": 11,
+      "valor": 2,
+      "row_key": "wa_programas_especiales_ing",
+      "updated_at": "2026-12-19T14:05:56.183454+00:00",
+      "updated_by": "Franco"
+    },
+    "hecho_por": "Franco"
+  },
+  {
+    "id": 2579,
+    "created_at": "2026-12-19T14:44:59.689264+00:00",
+    "tabla": "campanas_diario",
+    "operacion": "UPDATE",
+    "antes": {
+      "day": 19,
+      "year": 2026,
+      "month": 11,
+      "valor": 18,
+      "row_key": "wa_internaciones_ing",
+      "updated_at": "2026-12-19T14:05:46.234791+00:00",
+      "updated_by": "Franco"
+    },
+    "despues": {
+      "day": 19,
+      "year": 2026,
+      "month": 11,
+      "valor": 21,
+      "row_key": "wa_internaciones_ing",
+      "updated_at": "2026-12-19T14:44:59.689264+00:00",
+      "updated_by": "Franco"
+    },
+    "hecho_por": "Franco"
+  },
+  {
+    "id": 2580,
+    "created_at": "2026-12-19T14:58:49.706464+00:00",
+    "tabla": "aux_diario",
+    "operacion": "INSERT",
+    "antes": null,
+    "despues": {
+      "day": 19,
+      "year": 2026,
+      "month": 11,
+      "valor": 17,
+      "auxiliar": "Culcuy, Yenit",
+      "categoria": "mails",
+      "updated_at": "2026-12-19T14:58:49.706464+00:00",
+      "updated_by": "Franco"
+    },
+    "hecho_por": "Franco"
+  },
+  {
+    "id": 2581,
+    "created_at": "2026-12-19T14:58:59.617855+00:00",
+    "tabla": "aux_diario",
+    "operacion": "INSERT",
+    "antes": null,
+    "despues": {
+      "day": 19,
+      "year": 2026,
+      "month": 11,
+      "valor": 6,
+      "auxiliar": "Culcuy, Yenit",
+      "categoria": "redes",
+      "updated_at": "2026-12-19T14:58:59.617855+00:00",
+      "updated_by": "Franco"
+    },
+    "hecho_por": "Franco"
+  },
+  {
+    "id": 2582,
+    "created_at": "2026-12-19T14:59:27.12494+00:00",
+    "tabla": "aux_diario",
+    "operacion": "INSERT",
+    "antes": null,
+    "despues": {
+      "day": 19,
+      "year": 2026,
+      "month": 11,
+      "valor": 22,
+      "auxiliar": "Menotti, Aranda Giuliana",
+      "categoria": "brigadas",
+      "updated_at": "2026-12-19T14:59:27.12494+00:00",
+      "updated_by": "Franco"
+    },
+    "hecho_por": "Franco"
+  },
+  {
+    "id": 2583,
+    "created_at": "2026-12-19T14:59:38.079344+00:00",
+    "tabla": "aux_diario",
+    "operacion": "INSERT",
+    "antes": null,
+    "despues": {
+      "day": 19,
+      "year": 2026,
+      "month": 11,
+      "valor": 30,
+      "auxiliar": "Eguiazu, Agustina",
+      "categoria": "brigadas",
+      "updated_at": "2026-12-19T14:59:38.079344+00:00",
+      "updated_by": "Franco"
+    },
+    "hecho_por": "Franco"
+  },
+  {
+    "id": 2584,
+    "created_at": "2026-12-19T14:59:47.076492+00:00",
+    "tabla": "aux_diario",
+    "operacion": "INSERT",
+    "antes": null,
+    "despues": {
+      "day": 19,
+      "year": 2026,
+      "month": 11,
+      "valor": 30,
+      "auxiliar": "Ayala, Carolina",
+      "categoria": "brigadas",
+      "updated_at": "2026-12-19T14:59:47.076492+00:00",
+      "updated_by": "Franco"
+    },
+    "hecho_por": "Franco"
+  },
+  {
+    "id": 2585,
+    "created_at": "2026-12-19T15:00:01.377734+00:00",
+    "tabla": "aux_diario",
+    "operacion": "INSERT",
+    "antes": null,
+    "despues": {
+      "day": 19,
+      "year": 2026,
+      "month": 11,
+      "valor": 13,
+      "auxiliar": "Camara, Abril",
+      "categoria": "brigadas",
+      "updated_at": "2026-12-19T15:00:01.377734+00:00",
+      "updated_by": "Franco"
+    },
+    "hecho_por": "Franco"
+  },
+  {
+    "id": 2586,
+    "created_at": "2026-12-19T15:00:59.192829+00:00",
+    "tabla": "aux_diario",
+    "operacion": "INSERT",
+    "antes": null,
+    "despues": {
+      "day": 19,
+      "year": 2026,
+      "month": 11,
+      "valor": 27,
+      "auxiliar": "Schiavetti, Alejandro",
+      "categoria": "brigadas",
+      "updated_at": "2026-12-19T15:00:59.192829+00:00",
+      "updated_by": "Franco"
+    },
+    "hecho_por": "Franco"
+  },
+  {
+    "id": 2587,
+    "created_at": "2026-12-19T15:01:19.405291+00:00",
+    "tabla": "aux_diario",
+    "operacion": "INSERT",
+    "antes": null,
+    "despues": {
+      "day": 19,
+      "year": 2026,
+      "month": 11,
+      "valor": 13,
+      "auxiliar": "Galvez, Maria",
+      "categoria": "brigadas",
+      "updated_at": "2026-12-19T15:01:19.405291+00:00",
+      "updated_by": "Franco"
+    },
+    "hecho_por": "Franco"
+  },
+  {
+    "id": 2588,
+    "created_at": "2026-12-19T15:01:28.271191+00:00",
+    "tabla": "aux_diario",
+    "operacion": "INSERT",
+    "antes": null,
+    "despues": {
+      "day": 19,
+      "year": 2026,
+      "month": 11,
+      "valor": 35,
+      "auxiliar": "Carpensano, Paula",
+      "categoria": "brigadas",
+      "updated_at": "2026-12-19T15:01:28.271191+00:00",
+      "updated_by": "Franco"
+    },
+    "hecho_por": "Franco"
+  },
+  {
+    "id": 2589,
+    "created_at": "2026-12-19T15:01:46.049066+00:00",
+    "tabla": "aux_diario",
+    "operacion": "INSERT",
+    "antes": null,
+    "despues": {
+      "day": 19,
+      "year": 2026,
+      "month": 11,
+      "valor": 14,
+      "auxiliar": "Pascuale, Paula",
+      "categoria": "brigadas",
+      "updated_at": "2026-12-19T15:01:46.049066+00:00",
+      "updated_by": "Franco"
+    },
+    "hecho_por": "Franco"
+  },
+  {
+    "id": 2590,
+    "created_at": "2026-12-19T15:01:55.11651+00:00",
+    "tabla": "aux_diario",
+    "operacion": "INSERT",
+    "antes": null,
+    "despues": {
+      "day": 19,
+      "year": 2026,
+      "month": 11,
+      "valor": 11,
+      "auxiliar": "Perri, German",
+      "categoria": "linea7075",
+      "updated_at": "2026-12-19T15:01:55.11651+00:00",
+      "updated_by": "Franco"
+    },
+    "hecho_por": "Franco"
+  },
+  {
+    "id": 2591,
+    "created_at": "2026-12-19T15:02:31.948397+00:00",
+    "tabla": "aux_diario",
+    "operacion": "INSERT",
+    "antes": null,
+    "despues": {
+      "day": 19,
+      "year": 2026,
+      "month": 11,
+      "valor": 20,
+      "auxiliar": "Beltramo, Giuliana",
+      "categoria": "mails",
+      "updated_at": "2026-12-19T15:02:31.948397+00:00",
+      "updated_by": "Franco"
+    },
+    "hecho_por": "Franco"
+  },
+  {
+    "id": 2592,
+    "created_at": "2026-12-19T15:02:45.239486+00:00",
+    "tabla": "aux_diario",
+    "operacion": "INSERT",
+    "antes": null,
+    "despues": {
+      "day": 19,
+      "year": 2026,
+      "month": 11,
+      "valor": 15,
+      "auxiliar": "Courault, Delfina",
+      "categoria": "brigadas",
+      "updated_at": "2026-12-19T15:02:45.239486+00:00",
+      "updated_by": "Franco"
+    },
+    "hecho_por": "Franco"
+  },
+  {
+    "id": 2593,
+    "created_at": "2026-12-19T15:03:52.027851+00:00",
+    "tabla": "aux_diario",
+    "operacion": "INSERT",
+    "antes": null,
+    "despues": {
+      "day": 19,
+      "year": 2026,
+      "month": 11,
+      "valor": 56,
+      "auxiliar": "Pierini, Clementina",
+      "categoria": "carga",
+      "updated_at": "2026-12-19T15:03:52.027851+00:00",
+      "updated_by": "Franco"
+    },
+    "hecho_por": "Franco"
   }
 ]

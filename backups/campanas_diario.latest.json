@@ -57539,6 +57539,15 @@
   {
     "year": 2026,
     "month": 11,
+    "row_key": "farmacia_der",
+    "day": 18,
+    "valor": 1,
+    "updated_by": "Franco",
+    "updated_at": "2026-12-19T13:30:35.359515+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 11,
     "row_key": "farmacia_ing",
     "day": 1,
     "valor": 53,
@@ -57694,9 +57703,18 @@
     "month": 11,
     "row_key": "farmacia_ing",
     "day": 18,
-    "valor": 22,
-    "updated_by": "Maira",
-    "updated_at": "2026-12-18T22:00:45.019371+00:00"
+    "valor": 32,
+    "updated_by": "Franco",
+    "updated_at": "2026-12-19T13:30:37.957249+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "row_key": "farmacia_ing",
+    "day": 19,
+    "valor": 9,
+    "updated_by": "Franco",
+    "updated_at": "2026-12-19T14:05:25.527936+00:00"
   },
   {
     "year": 2026,
@@ -57832,6 +57850,15 @@
     "valor": 48,
     "updated_by": "Franco",
     "updated_at": "2026-12-18T10:30:57.763247+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "row_key": "general_der",
+    "day": 18,
+    "valor": 41,
+    "updated_by": "Franco",
+    "updated_at": "2026-12-19T11:42:46.010614+00:00"
   },
   {
     "year": 2026,
@@ -57991,9 +58018,9 @@
     "month": 11,
     "row_key": "general_ing",
     "day": 18,
-    "valor": 1,
+    "valor": 144,
     "updated_by": "Franco",
-    "updated_at": "2026-12-18T16:32:11.274765+00:00"
+    "updated_at": "2026-12-19T11:42:24.652989+00:00"
   },
   {
     "year": 2026,
@@ -58120,6 +58147,15 @@
     "valor": 173,
     "updated_by": "Maira",
     "updated_at": "2026-12-18T16:31:23.514284+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "row_key": "prestadores_der",
+    "day": 18,
+    "valor": 128,
+    "updated_by": "Franco",
+    "updated_at": "2026-12-19T13:29:58.495522+00:00"
   },
   {
     "year": 2026,
@@ -58279,9 +58315,18 @@
     "month": 11,
     "row_key": "prestadores_ing",
     "day": 18,
-    "valor": 14,
-    "updated_by": "Maira",
-    "updated_at": "2026-12-18T22:00:31.496809+00:00"
+    "valor": 151,
+    "updated_by": "Franco",
+    "updated_at": "2026-12-19T13:29:44.105022+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "row_key": "prestadores_ing",
+    "day": 19,
+    "valor": 15,
+    "updated_by": "Franco",
+    "updated_at": "2026-12-19T14:05:05.039648+00:00"
   },
   {
     "year": 2026,
@@ -58354,6 +58399,15 @@
     "valor": 3,
     "updated_by": "Franco",
     "updated_at": "2026-12-18T10:41:24.977139+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "row_key": "reintegros_der",
+    "day": 18,
+    "valor": 2,
+    "updated_by": "Franco",
+    "updated_at": "2026-12-19T13:30:15.852283+00:00"
   },
   {
     "year": 2026,
@@ -58504,9 +58558,18 @@
     "month": 11,
     "row_key": "reintegros_ing",
     "day": 18,
-    "valor": 9,
+    "valor": 12,
     "updated_by": "Franco",
-    "updated_at": "2026-12-18T16:31:56.465137+00:00"
+    "updated_at": "2026-12-19T11:47:39.075367+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "row_key": "reintegros_ing",
+    "day": 19,
+    "valor": 1,
+    "updated_by": "Franco",
+    "updated_at": "2026-12-19T14:05:12.528593+00:00"
   },
   {
     "year": 2026,
@@ -58666,9 +58729,18 @@
     "month": 11,
     "row_key": "wa_ambulatorio_ing",
     "day": 18,
-    "valor": 33,
-    "updated_by": "Maira",
-    "updated_at": "2026-12-18T22:01:06.234848+00:00"
+    "valor": 38,
+    "updated_by": "Franco",
+    "updated_at": "2026-12-19T11:15:51.757506+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "row_key": "wa_ambulatorio_ing",
+    "day": 19,
+    "valor": 4,
+    "updated_by": "Franco",
+    "updated_at": "2026-12-19T14:05:35.799516+00:00"
   },
   {
     "year": 2026,
@@ -58768,6 +58840,15 @@
     "valor": 3,
     "updated_by": "florencia",
     "updated_at": "2026-12-17T11:28:18.733014+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "row_key": "wa_auditoria_farmacia_ing",
+    "day": 17,
+    "valor": 2,
+    "updated_by": "Franco",
+    "updated_at": "2026-12-19T11:31:41.428882+00:00"
   },
   {
     "year": 2026,
@@ -59134,9 +59215,18 @@
     "month": 11,
     "row_key": "wa_internaciones_ing",
     "day": 18,
-    "valor": 96,
-    "updated_by": "Maira",
-    "updated_at": "2026-12-18T22:01:20.14124+00:00"
+    "valor": 104,
+    "updated_by": "Franco",
+    "updated_at": "2026-12-19T11:12:23.981778+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "row_key": "wa_internaciones_ing",
+    "day": 19,
+    "valor": 21,
+    "updated_by": "Franco",
+    "updated_at": "2026-12-19T14:44:59.689264+00:00"
   },
   {
     "year": 2026,
@@ -59287,8 +59377,17 @@
     "month": 11,
     "row_key": "wa_programas_especiales_ing",
     "day": 18,
-    "valor": 10,
-    "updated_by": "Maira",
-    "updated_at": "2026-12-18T22:01:30.924907+00:00"
+    "valor": 18,
+    "updated_by": "Franco",
+    "updated_at": "2026-12-19T13:25:37.034406+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "row_key": "wa_programas_especiales_ing",
+    "day": 19,
+    "valor": 2,
+    "updated_by": "Franco",
+    "updated_at": "2026-12-19T14:05:56.183454+00:00"
   }
 ]

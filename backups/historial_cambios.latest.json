@@ -45934,5 +45934,227 @@
     "resumen": "Maira cambió de 5 a 9 (+4) para Di Napoli, Evelina en Equipo de Apoyo (día 18 de Diciembre)",
     "updated_by": "Maira",
     "created_at": "2026-12-18T22:07:59.832539+00:00"
+  },
+  {
+    "id": 7728,
+    "resumen": "Franco cambió de 96 a 104 (+8) en Internaciones › Ingresos del día (día 18 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-19T11:12:24.266685+00:00"
+  },
+  {
+    "id": 7729,
+    "resumen": "Franco cambió de 33 a 38 (+5) en Ambulatorio › Ingresos del día (día 18 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-19T11:15:52.029458+00:00"
+  },
+  {
+    "id": 7730,
+    "resumen": "Franco cambió de 22 a 30 (+8) en Farmacia › Ingresos del día (día 18 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-19T11:31:22.009712+00:00"
+  },
+  {
+    "id": 7731,
+    "resumen": "Franco cargó 2 en Auditoría de Farmacia › Ingresos del día (día 17 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-19T11:31:41.669238+00:00"
+  },
+  {
+    "id": 7732,
+    "resumen": "Franco cambió de 1 a 144 (+143) en General › Ingresos del día (día 18 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-19T11:42:24.927779+00:00"
+  },
+  {
+    "id": 7733,
+    "resumen": "Franco cargó 41 en General › Derivaciones del día (día 18 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-19T11:42:46.220411+00:00"
+  },
+  {
+    "id": 7734,
+    "resumen": "Franco cambió de 9 a 12 (+3) en Reintegros › Ingresos del día (día 18 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-19T11:47:39.31613+00:00"
+  },
+  {
+    "id": 7735,
+    "resumen": "Franco cambió de 10 a 18 (+8) en Programas Especiales › Ingresos del día (día 18 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-19T13:25:37.33211+00:00"
+  },
+  {
+    "id": 7736,
+    "resumen": "Franco cambió de 14 a 143 (+129) en Prestadores › Ingresos del día (día 18 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-19T13:29:15.79852+00:00"
+  },
+  {
+    "id": 7737,
+    "resumen": "Franco cambió de 143 a 151 (+8) en Prestadores › Ingresos del día (día 18 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-19T13:29:44.334934+00:00"
+  },
+  {
+    "id": 7738,
+    "resumen": "Franco cargó 128 en Prestadores › Derivaciones del día (día 18 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-19T13:29:58.692844+00:00"
+  },
+  {
+    "id": 7739,
+    "resumen": "Franco cargó 2 en Reintegros › Derivaciones del día (día 18 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-19T13:30:16.04686+00:00"
+  },
+  {
+    "id": 7740,
+    "resumen": "Franco cargó 1 en Farmacia › Derivaciones del día (día 18 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-19T13:30:35.599785+00:00"
+  },
+  {
+    "id": 7741,
+    "resumen": "Franco cambió de 30 a 32 (+2) en Farmacia › Ingresos del día (día 18 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-19T13:30:38.156761+00:00"
+  },
+  {
+    "id": 7742,
+    "resumen": "Franco cambió de 24 a 25 (+1) para Venturino, Milagros en Carga de Solicitudes (día 18 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-19T13:57:04.489147+00:00"
+  },
+  {
+    "id": 7743,
+    "resumen": "Franco cargó 15 en Prestadores › Ingresos del día (día 19 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-19T14:05:05.305165+00:00"
+  },
+  {
+    "id": 7744,
+    "resumen": "Franco cargó 1 en Reintegros › Ingresos del día (día 19 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-19T14:05:12.741635+00:00"
+  },
+  {
+    "id": 7745,
+    "resumen": "Franco cargó 9 en Farmacia › Ingresos del día (día 19 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-19T14:05:25.736408+00:00"
+  },
+  {
+    "id": 7746,
+    "resumen": "Franco cargó 4 en Ambulatorio › Ingresos del día (día 19 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-19T14:05:36.003952+00:00"
+  },
+  {
+    "id": 7747,
+    "resumen": "Franco cargó 18 en Internaciones › Ingresos del día (día 19 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-19T14:05:46.463421+00:00"
+  },
+  {
+    "id": 7748,
+    "resumen": "Franco cargó 1 en Programas Especiales › Ingresos del día (día 19 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-19T14:05:52.530184+00:00"
+  },
+  {
+    "id": 7749,
+    "resumen": "Franco cambió de 1 a 2 (+1) en Programas Especiales › Ingresos del día (día 19 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-19T14:05:56.392673+00:00"
+  },
+  {
+    "id": 7750,
+    "resumen": "Franco cambió de 18 a 21 (+3) en Internaciones › Ingresos del día (día 19 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-19T14:45:00.014989+00:00"
+  },
+  {
+    "id": 7751,
+    "resumen": "Franco cargó 17 para Culcuy, Yenit en Mails Gestionados (día 19 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-19T14:58:49.988412+00:00"
+  },
+  {
+    "id": 7752,
+    "resumen": "Franco cargó 6 para Culcuy, Yenit en Redes Respondidos (día 19 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-19T14:58:59.883064+00:00"
+  },
+  {
+    "id": 7753,
+    "resumen": "Franco cargó 22 para Menotti, Aranda Giuliana en Soporte Eventual (día 19 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-19T14:59:27.348667+00:00"
+  },
+  {
+    "id": 7754,
+    "resumen": "Franco cargó 30 para Eguiazu, Agustina en Soporte Eventual (día 19 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-19T14:59:38.305107+00:00"
+  },
+  {
+    "id": 7755,
+    "resumen": "Franco cargó 30 para Ayala, Carolina en Soporte Eventual (día 19 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-19T14:59:47.310364+00:00"
+  },
+  {
+    "id": 7756,
+    "resumen": "Franco cargó 13 para Camara, Abril en Soporte Eventual (día 19 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-19T15:00:01.600941+00:00"
+  },
+  {
+    "id": 7757,
+    "resumen": "Franco cargó 27 para Schiavetti, Alejandro en Soporte Eventual (día 19 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-19T15:00:59.500311+00:00"
+  },
+  {
+    "id": 7758,
+    "resumen": "Franco cargó 13 para Galvez, Maria en Soporte Eventual (día 19 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-19T15:01:19.649827+00:00"
+  },
+  {
+    "id": 7759,
+    "resumen": "Franco cargó 35 para Carpensano, Paula en Soporte Eventual (día 19 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-19T15:01:28.560682+00:00"
+  },
+  {
+    "id": 7760,
+    "resumen": "Franco cargó 14 para Pascuale, Paula en Soporte Eventual (día 19 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-19T15:01:46.32961+00:00"
+  },
+  {
+    "id": 7761,
+    "resumen": "Franco cargó 11 para Perri, German en Línea 7075 (día 19 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-19T15:01:55.399934+00:00"
+  },
+  {
+    "id": 7762,
+    "resumen": "Franco cargó 20 para Beltramo, Giuliana en Mails Gestionados (día 19 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-19T15:02:32.281018+00:00"
+  },
+  {
+    "id": 7763,
+    "resumen": "Franco cargó 15 para Courault, Delfina en Soporte Eventual (día 19 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-19T15:02:45.51981+00:00"
+  },
+  {
+    "id": 7764,
+    "resumen": "Franco cargó 56 para Pierini, Clementina en Carga de Solicitudes (día 19 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-19T15:03:52.292345+00:00"
   }
 ]
