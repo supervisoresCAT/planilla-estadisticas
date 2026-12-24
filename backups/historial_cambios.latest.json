@@ -48640,5 +48640,635 @@
     "resumen": "Maira cambió de 38 a 43 (+5) para Macaudiere, Rocio en Soporte Eventual (día 23 de Diciembre)",
     "updated_by": "Maira",
     "created_at": "2026-12-23T22:05:33.841534+00:00"
+  },
+  {
+    "id": 8179,
+    "resumen": "Maira cambió de 169 a 186 (+17) en Prestadores › Ingresos del día (día 23 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-24T10:43:07.500228+00:00"
+  },
+  {
+    "id": 8180,
+    "resumen": "Maira cambió de 50 a 51 (+1) en Ambulatorio › Ingresos del día (día 23 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-24T10:44:08.039766+00:00"
+  },
+  {
+    "id": 8181,
+    "resumen": "Maira cambió de 32 a 41 (+9) en Programas Especiales › Ingresos del día (día 23 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-24T10:44:32.507518+00:00"
+  },
+  {
+    "id": 8182,
+    "resumen": "Maira cambió de 114 a 124 (+10) en Internaciones › Ingresos del día (día 23 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-24T10:44:53.789152+00:00"
+  },
+  {
+    "id": 8183,
+    "resumen": "Maira cambió de 186 a 197 (+11) en Prestadores › Ingresos del día (día 23 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-24T10:45:34.728821+00:00"
+  },
+  {
+    "id": 8184,
+    "resumen": "Maira cambió de 6 a 13 (+7) para Perri, German en Soporte Eventual (día 23 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-24T10:53:33.604504+00:00"
+  },
+  {
+    "id": 8185,
+    "resumen": "Maira cambió de 64 a 65 (+1) para Ravelo, Facundo en Carga de Solicitudes (día 23 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-24T11:03:32.75123+00:00"
+  },
+  {
+    "id": 8186,
+    "resumen": "Franco cargó 30 en General › Derivaciones del día (día 23 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-24T11:04:00.116261+00:00"
+  },
+  {
+    "id": 8187,
+    "resumen": "Franco cargó 1 en Farmacia › Derivaciones del día (día 23 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-24T11:04:29.76937+00:00"
+  },
+  {
+    "id": 8188,
+    "resumen": "Franco cambió de 110 a 111 (+1) en General › Ingresos del día (día 23 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-24T11:04:32.428255+00:00"
+  },
+  {
+    "id": 8189,
+    "resumen": "Franco cambió de 33 a 34 (+1) en Farmacia › Ingresos del día (día 23 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-24T11:04:34.294344+00:00"
+  },
+  {
+    "id": 8190,
+    "resumen": "Franco cargó 2 en Reintegros › Derivaciones del día (día 23 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-24T11:05:08.966891+00:00"
+  },
+  {
+    "id": 8191,
+    "resumen": "Franco cargó 60 en Prestadores › Derivaciones del día (día 23 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-24T11:05:46.690145+00:00"
+  },
+  {
+    "id": 8192,
+    "resumen": "Maira cambió de 60 a 87 (+27) en Prestadores › Derivaciones del día (día 23 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-24T11:08:58.06208+00:00"
+  },
+  {
+    "id": 8193,
+    "resumen": "Franco cargó 12 en Internaciones › Ingresos del día (día 24 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-24T11:56:36.7684+00:00"
+  },
+  {
+    "id": 8194,
+    "resumen": "Franco cargó 2 en Ambulatorio › Ingresos del día (día 24 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-24T11:56:59.188412+00:00"
+  },
+  {
+    "id": 8195,
+    "resumen": "Franco cargó 1 en Programas Especiales › Ingresos del día (día 24 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-24T11:57:01.728851+00:00"
+  },
+  {
+    "id": 8196,
+    "resumen": "Maira cambió de 2 a 52 (+50) en Reintegros › Derivaciones del día (día 23 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-24T11:57:16.084369+00:00"
+  },
+  {
+    "id": 8197,
+    "resumen": "Maira cambió de 11 a 13 (+2) para D'andrea, Caterina en Soporte Eventual (día 23 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-24T12:15:06.6201+00:00"
+  },
+  {
+    "id": 8198,
+    "resumen": "Maira cambió de 16 a 17 (+1) para Galvez, Maria en Soporte Eventual (día 23 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-24T12:50:47.010686+00:00"
+  },
+  {
+    "id": 8199,
+    "resumen": "florencia cargó 3 en General › Ingresos del día (día 24 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-24T13:00:34.171317+00:00"
+  },
+  {
+    "id": 8200,
+    "resumen": "Franco cambió de 12 a 22 (+10) en Internaciones › Ingresos del día (día 24 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-24T13:28:45.350571+00:00"
+  },
+  {
+    "id": 8201,
+    "resumen": "Franco cambió de 2 a 4 (+2) en Ambulatorio › Ingresos del día (día 24 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-24T13:29:42.138861+00:00"
+  },
+  {
+    "id": 8202,
+    "resumen": "Franco quitó a Alberti, Estefania de la lista de auxiliares",
+    "updated_by": "Franco",
+    "created_at": "2026-12-24T13:32:06.662779+00:00"
+  },
+  {
+    "id": 8203,
+    "resumen": "Franco cargó 10 para Acosta, Maria Sol en Soporte Eventual (día 23 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-24T13:33:03.752314+00:00"
+  },
+  {
+    "id": 8204,
+    "resumen": "Franco cargó 10 para Almiron, Agostina en Soporte Eventual (día 23 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-24T13:33:08.267375+00:00"
+  },
+  {
+    "id": 8205,
+    "resumen": "Franco cargó 10 para Barduca, Flavia en Soporte Eventual (día 23 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-24T13:33:18.234068+00:00"
+  },
+  {
+    "id": 8206,
+    "resumen": "Franco cargó 10 para Barroso, Valeria en Soporte Eventual (día 23 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-24T13:33:26.696598+00:00"
+  },
+  {
+    "id": 8207,
+    "resumen": "Franco cargó 10 para Basabe, Julieta en Soporte Eventual (día 23 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-24T13:33:30.833498+00:00"
+  },
+  {
+    "id": 8208,
+    "resumen": "Franco cargó 10 para Beltramo, Giuliana en Soporte Eventual (día 23 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-24T13:33:33.893956+00:00"
+  },
+  {
+    "id": 8209,
+    "resumen": "Franco cargó 10 para Benitez, Sebastian en Soporte Eventual (día 23 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-24T13:33:37.297697+00:00"
+  },
+  {
+    "id": 8210,
+    "resumen": "Franco cargó 10 para Benitez, Sebastian en Soporte Eventual (día 24 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-24T13:33:43.754712+00:00"
+  },
+  {
+    "id": 8211,
+    "resumen": "Franco borró 10 para Benitez, Sebastian en Soporte Eventual (día 23 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-24T13:33:51.885463+00:00"
+  },
+  {
+    "id": 8212,
+    "resumen": "Franco cargó 10 para Barduca, Flavia en Soporte Eventual (día 24 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-24T13:33:54.728447+00:00"
+  },
+  {
+    "id": 8213,
+    "resumen": "Franco borró 10 para Barduca, Flavia en Soporte Eventual (día 23 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-24T13:33:58.127773+00:00"
+  },
+  {
+    "id": 8214,
+    "resumen": "Franco cargó 10 para Barroso, Valeria en Soporte Eventual (día 24 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-24T13:34:00.869986+00:00"
+  },
+  {
+    "id": 8215,
+    "resumen": "Franco borró 10 para Barroso, Valeria en Soporte Eventual (día 23 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-24T13:34:03.969324+00:00"
+  },
+  {
+    "id": 8216,
+    "resumen": "Franco borró 10 para Basabe, Julieta en Soporte Eventual (día 23 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-24T13:34:08.954712+00:00"
+  },
+  {
+    "id": 8217,
+    "resumen": "Franco borró 10 para Beltramo, Giuliana en Soporte Eventual (día 23 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-24T13:34:11.497336+00:00"
+  },
+  {
+    "id": 8218,
+    "resumen": "Franco cargó 10 para Basabe, Julieta en Soporte Eventual (día 24 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-24T13:34:14.737308+00:00"
+  },
+  {
+    "id": 8219,
+    "resumen": "Franco cargó 10 para Almiron, Agostina en Soporte Eventual (día 24 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-24T13:34:17.919632+00:00"
+  },
+  {
+    "id": 8220,
+    "resumen": "Franco borró 10 para Almiron, Agostina en Soporte Eventual (día 23 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-24T13:34:20.817502+00:00"
+  },
+  {
+    "id": 8221,
+    "resumen": "Franco borró 10 para Acosta, Maria Sol en Soporte Eventual (día 23 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-24T13:34:30.948629+00:00"
+  },
+  {
+    "id": 8222,
+    "resumen": "Franco cargó 10 para Acosta, Maria Sol en Soporte Eventual (día 24 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-24T13:34:33.323893+00:00"
+  },
+  {
+    "id": 8223,
+    "resumen": "Franco cargó 10 para Beltramo, Giuliana en Soporte Eventual (día 24 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-24T13:34:43.262407+00:00"
+  },
+  {
+    "id": 8224,
+    "resumen": "Franco cargó 10 para Bolivar, Martin en Soporte Eventual (día 24 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-24T13:34:54.092045+00:00"
+  },
+  {
+    "id": 8225,
+    "resumen": "Franco cargó 10 para Camara, Abril en Soporte Eventual (día 24 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-24T13:34:59.733057+00:00"
+  },
+  {
+    "id": 8226,
+    "resumen": "Franco cargó 14 para Courault, Delfina en Soporte Eventual (día 24 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-24T13:43:29.957648+00:00"
+  },
+  {
+    "id": 8227,
+    "resumen": "Franco cargó 4 en Prestadores › Ingresos del día (día 24 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-24T13:44:21.563993+00:00"
+  },
+  {
+    "id": 8228,
+    "resumen": "Franco cargó 10 para Clausen, Valeria en Soporte Eventual (día 24 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-24T13:44:42.344526+00:00"
+  },
+  {
+    "id": 8229,
+    "resumen": "Franco cargó 10 para Courault, Bautista en Soporte Eventual (día 24 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-24T13:44:47.819677+00:00"
+  },
+  {
+    "id": 8230,
+    "resumen": "Franco cargó 10 para Dusso, Soledad en Soporte Eventual (día 24 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-24T13:44:55.211338+00:00"
+  },
+  {
+    "id": 8231,
+    "resumen": "Franco cargó 10 para Fernandez, Juan P. en Soporte Eventual (día 24 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-24T13:45:00.796285+00:00"
+  },
+  {
+    "id": 8232,
+    "resumen": "Franco cargó 10 para Fernandez, Juan Pablo en Soporte Eventual (día 24 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-24T13:45:06.363309+00:00"
+  },
+  {
+    "id": 8233,
+    "resumen": "Franco cargó 10 para Fernandez, Nicolas en Soporte Eventual (día 24 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-24T13:45:12.974084+00:00"
+  },
+  {
+    "id": 8234,
+    "resumen": "Franco cargó 10 para Franco, Sybela Maria en Soporte Eventual (día 24 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-24T13:45:28.300397+00:00"
+  },
+  {
+    "id": 8235,
+    "resumen": "florencia cambió de 4 a 6 (+2) en Prestadores › Ingresos del día (día 24 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-24T13:51:37.265495+00:00"
+  },
+  {
+    "id": 8236,
+    "resumen": "Franco cambió de 1 a 5 (+4) en Programas Especiales › Ingresos del día (día 24 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-24T14:00:55.735568+00:00"
+  },
+  {
+    "id": 8237,
+    "resumen": "Maira cargó 29 para Rodriguez, Valentina en Carga de Solicitudes (día 24 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-24T15:17:03.770421+00:00"
+  },
+  {
+    "id": 8238,
+    "resumen": "Franco cargó 7 para Perri, German en Soporte Eventual (día 24 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-24T15:18:15.957958+00:00"
+  },
+  {
+    "id": 8239,
+    "resumen": "Maira cargó 22 para Ravelo, Facundo en Carga de Solicitudes (día 24 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-24T15:18:54.912753+00:00"
+  },
+  {
+    "id": 8240,
+    "resumen": "Franco cargó 29 para Laperchia, Solana en Soporte Eventual (día 24 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-24T15:19:02.867646+00:00"
+  },
+  {
+    "id": 8241,
+    "resumen": "florencia cargó 1 en Auditoría de Farmacia › Ingresos del día (día 24 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-24T15:20:14.11181+00:00"
+  },
+  {
+    "id": 8242,
+    "resumen": "florencia cambió de 4 a 6 (+2) en Ambulatorio › Ingresos del día (día 24 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-24T15:21:36.189857+00:00"
+  },
+  {
+    "id": 8243,
+    "resumen": "Maira cargó 16 para Sarina, Gaston en Carga de Solicitudes (día 24 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-24T15:22:44.791436+00:00"
+  },
+  {
+    "id": 8244,
+    "resumen": "florencia cambió de 22 a 28 (+6) en Internaciones › Ingresos del día (día 24 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-24T15:22:51.020648+00:00"
+  },
+  {
+    "id": 8245,
+    "resumen": "Franco cargó 32 para Eguiazu, Agustina en Equipo de Apoyo (día 24 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-24T15:22:54.661315+00:00"
+  },
+  {
+    "id": 8246,
+    "resumen": "Franco cargó 13 para Carello, Belen en Equipo de Apoyo (día 24 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-24T15:23:46.761284+00:00"
+  },
+  {
+    "id": 8247,
+    "resumen": "Franco cargó 13 para Cosimano, Ivana en Equipo de Apoyo (día 24 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-24T15:25:10.429897+00:00"
+  },
+  {
+    "id": 8248,
+    "resumen": "Franco cargó 25 para Tallafer, Abril en Equipo de Apoyo (día 24 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-24T15:25:55.40493+00:00"
+  },
+  {
+    "id": 8249,
+    "resumen": "Franco cargó 11 para Redigonda, Macarena en Equipo de Apoyo (día 24 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-24T15:27:38.030237+00:00"
+  },
+  {
+    "id": 8250,
+    "resumen": "Maira cargó 9 para Unno, Catalina en Mails Gestionados (día 24 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-24T15:28:02.436758+00:00"
+  },
+  {
+    "id": 8251,
+    "resumen": "Franco cargó 8 para Di Napoli, Evelina en Equipo de Apoyo (día 24 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-24T15:28:25.849615+00:00"
+  },
+  {
+    "id": 8252,
+    "resumen": "florencia cargó 16 para Ocanto, Mateo en Soporte Eventual (día 24 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-24T15:28:27.573193+00:00"
+  },
+  {
+    "id": 8253,
+    "resumen": "florencia cargó 10 para Romero, Ximena en Soporte Eventual (día 24 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-24T15:29:17.847573+00:00"
+  },
+  {
+    "id": 8254,
+    "resumen": "florencia cargó 5 para Lanteri, Santiago en Soporte Eventual (día 24 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-24T15:30:06.532203+00:00"
+  },
+  {
+    "id": 8255,
+    "resumen": "florencia cambió de 29 a 31 (+2) para Laperchia, Solana en Soporte Eventual (día 24 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-24T15:30:42.684371+00:00"
+  },
+  {
+    "id": 8256,
+    "resumen": "florencia cambió de 32 a 34 (+2) para Eguiazu, Agustina en Equipo de Apoyo (día 24 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-24T15:31:32.454554+00:00"
+  },
+  {
+    "id": 8257,
+    "resumen": "Maira cargó 5 para Alvado, Gisela en Línea 7075 (día 24 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-24T15:32:22.201235+00:00"
+  },
+  {
+    "id": 8258,
+    "resumen": "florencia cambió de 13 a 14 (+1) para Cosimano, Ivana en Equipo de Apoyo (día 24 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-24T15:33:12.707613+00:00"
+  },
+  {
+    "id": 8259,
+    "resumen": "Maira cargó 6 para Viñas, Julieta Sofia en Línea 7075 (día 24 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-24T15:33:45.947022+00:00"
+  },
+  {
+    "id": 8260,
+    "resumen": "florencia cambió de 25 a 27 (+2) para Tallafer, Abril en Equipo de Apoyo (día 24 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-24T15:33:50.705126+00:00"
+  },
+  {
+    "id": 8261,
+    "resumen": "Maira cargó 6 para Culcuy, Yenit en Línea 7075 (día 24 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-24T15:34:39.004871+00:00"
+  },
+  {
+    "id": 8262,
+    "resumen": "Maira cargó 2 para Venturino, Milagros en Línea 7075 (día 24 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-24T15:35:04.959576+00:00"
+  },
+  {
+    "id": 8263,
+    "resumen": "florencia cambió de 29 a 32 (+3) para Rodriguez, Valentina en Carga de Solicitudes (día 24 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-24T15:35:39.299175+00:00"
+  },
+  {
+    "id": 8264,
+    "resumen": "Maira cargó 3 para Menotti, Aranda Giuliana en Línea 7075 (día 24 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-24T15:35:40.524071+00:00"
+  },
+  {
+    "id": 8265,
+    "resumen": "florencia cambió de 22 a 24 (+2) para Ravelo, Facundo en Carga de Solicitudes (día 24 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-24T15:36:01.564318+00:00"
+  },
+  {
+    "id": 8266,
+    "resumen": "florencia cargó 15 para Capaldi, Camila en Mails Gestionados (día 24 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-24T15:42:05.790825+00:00"
+  },
+  {
+    "id": 8267,
+    "resumen": "florencia cargó 14 para Schneider, Astrid en Mails Gestionados (día 24 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-24T15:43:12.844337+00:00"
+  },
+  {
+    "id": 8268,
+    "resumen": "Franco cambió de 10 a 11 (+1) para Romero, Ximena en Soporte Eventual (día 24 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-24T15:44:41.304288+00:00"
+  },
+  {
+    "id": 8269,
+    "resumen": "Maira cambió de 10 a 11 (+1) para Galvez, Maria en Soporte Eventual (día 24 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-24T15:45:51.445407+00:00"
+  },
+  {
+    "id": 8270,
+    "resumen": "Franco cambió de 5 a 6 (+1) para Lanteri, Santiago en Soporte Eventual (día 24 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-24T15:49:57.926474+00:00"
+  },
+  {
+    "id": 8271,
+    "resumen": "Franco cambió de 31 a 35 (+4) para Laperchia, Solana en Soporte Eventual (día 24 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-24T15:50:16.905105+00:00"
+  },
+  {
+    "id": 8272,
+    "resumen": "Franco cambió de 14 a 15 (+1) para Cosimano, Ivana en Equipo de Apoyo (día 24 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-24T15:52:23.768249+00:00"
+  },
+  {
+    "id": 8273,
+    "resumen": "Franco cambió de 27 a 28 (+1) para Tallafer, Abril en Equipo de Apoyo (día 24 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-24T15:52:57.094884+00:00"
+  },
+  {
+    "id": 8274,
+    "resumen": "Franco cambió de 9 a 10 (+1) para Unno, Catalina en Mails Gestionados (día 24 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-24T15:54:03.914542+00:00"
+  },
+  {
+    "id": 8275,
+    "resumen": "Franco cambió de 24 a 28 (+4) para Ravelo, Facundo en Carga de Solicitudes (día 24 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-24T15:54:40.476059+00:00"
+  },
+  {
+    "id": 8276,
+    "resumen": "Franco cambió de 15 a 16 (+1) para Capaldi, Camila en Mails Gestionados (día 24 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-24T15:55:35.535776+00:00"
+  },
+  {
+    "id": 8277,
+    "resumen": "Maira cambió de 3 a 44 (+41) en General › Ingresos del día (día 24 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-24T15:56:40.158107+00:00"
+  },
+  {
+    "id": 8278,
+    "resumen": "Maira cargó 8 en Farmacia › Ingresos del día (día 24 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-24T15:56:59.209278+00:00"
+  },
+  {
+    "id": 8279,
+    "resumen": "Maira cambió de 6 a 49 (+43) en Prestadores › Ingresos del día (día 24 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-24T15:57:31.66682+00:00"
+  },
+  {
+    "id": 8280,
+    "resumen": "Maira cargó 4 en Reintegros › Ingresos del día (día 24 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-24T15:57:54.001822+00:00"
+  },
+  {
+    "id": 8281,
+    "resumen": "Maira cargó 4 en Ambulatorio › Ingresos del día (día 25 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-24T15:58:10.643394+00:00"
+  },
+  {
+    "id": 8282,
+    "resumen": "Maira cambió de 28 a 39 (+11) en Internaciones › Ingresos del día (día 24 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-24T15:58:32.327626+00:00"
+  },
+  {
+    "id": 8283,
+    "resumen": "Maira cambió de 5 a 6 (+1) en Programas Especiales › Ingresos del día (día 24 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-24T15:58:52.867236+00:00"
   }
 ]
