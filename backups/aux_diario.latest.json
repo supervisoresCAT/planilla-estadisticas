@@ -145903,6 +145903,16 @@
     "year": 2026,
     "month": 11,
     "categoria": "brigadas",
+    "auxiliar": "Khoury, Maximiliano",
+    "day": 26,
+    "valor": 18,
+    "updated_by": "Valentina",
+    "updated_at": "2026-12-26T14:34:12.645243+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "categoria": "brigadas",
     "auxiliar": "Lanteri, Santiago",
     "day": 11,
     "valor": 3,
@@ -146068,6 +146078,16 @@
     "valor": 35,
     "updated_by": "Franco",
     "updated_at": "2026-12-24T15:50:16.687323+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "categoria": "brigadas",
+    "auxiliar": "Laperchia, Solana",
+    "day": 26,
+    "valor": 18,
+    "updated_by": "Valentina",
+    "updated_at": "2026-12-26T14:58:03.069797+00:00"
   },
   {
     "year": 2026,
@@ -146348,6 +146368,16 @@
     "valor": 10,
     "updated_by": "florencia",
     "updated_at": "2026-12-23T18:13:36.2076+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "categoria": "brigadas",
+    "auxiliar": "Montero, Iara",
+    "day": 26,
+    "valor": 10,
+    "updated_by": "Valentina",
+    "updated_at": "2026-12-26T14:57:24.570544+00:00"
   },
   {
     "year": 2026,
@@ -146758,6 +146788,16 @@
     "valor": 28,
     "updated_by": "florencia",
     "updated_at": "2026-12-18T17:54:39.955636+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "categoria": "brigadas",
+    "auxiliar": "Ravelo, Facundo",
+    "day": 26,
+    "valor": 7,
+    "updated_by": "Valentina",
+    "updated_at": "2026-12-26T14:10:34.956827+00:00"
   },
   {
     "year": 2026,
@@ -147282,6 +147322,16 @@
   {
     "year": 2026,
     "month": 11,
+    "categoria": "brigadas",
+    "auxiliar": "Zappacosta, Antonela",
+    "day": 26,
+    "valor": 10,
+    "updated_by": "Valentina",
+    "updated_at": "2026-12-26T14:58:33.484755+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 11,
     "categoria": "carga",
     "auxiliar": "Benitez, Sebastian",
     "day": 16,
@@ -147643,6 +147693,16 @@
     "year": 2026,
     "month": 11,
     "categoria": "carga",
+    "auxiliar": "Ravelo, Facundo",
+    "day": 26,
+    "valor": 11,
+    "updated_by": "Valentina",
+    "updated_at": "2026-12-26T14:48:41.870298+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "categoria": "carga",
     "auxiliar": "Redigonda, Macarena",
     "day": 1,
     "valor": 57,
@@ -147768,6 +147828,16 @@
     "valor": 20,
     "updated_by": "Maira",
     "updated_at": "2026-12-21T17:03:57.017761+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "categoria": "carga",
+    "auxiliar": "Redigonda, Macarena",
+    "day": 26,
+    "valor": 56,
+    "updated_by": "Valentina",
+    "updated_at": "2026-12-26T14:47:26.887888+00:00"
   },
   {
     "year": 2026,
@@ -149423,6 +149493,16 @@
     "year": 2026,
     "month": 11,
     "categoria": "mails",
+    "auxiliar": "Muga, Florencia",
+    "day": 26,
+    "valor": 12,
+    "updated_by": "Valentina",
+    "updated_at": "2026-12-26T14:53:23.867896+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "categoria": "mails",
     "auxiliar": "Murolo, Jonatan",
     "day": 2,
     "valor": 30,
@@ -149658,6 +149738,16 @@
     "valor": 13,
     "updated_by": "Maira",
     "updated_at": "2026-12-21T17:09:07.819248+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "categoria": "mails",
+    "auxiliar": "Schmidt, Flavia",
+    "day": 26,
+    "valor": 22,
+    "updated_by": "Valentina",
+    "updated_at": "2026-12-26T14:54:57.830731+00:00"
   },
   {
     "year": 2026,
@@ -150118,6 +150208,16 @@
     "valor": 6,
     "updated_by": "Franco",
     "updated_at": "2026-12-19T14:58:59.617855+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "categoria": "redes",
+    "auxiliar": "Muga, Florencia",
+    "day": 26,
+    "valor": 10,
+    "updated_by": "Valentina",
+    "updated_at": "2026-12-26T14:55:50.388574+00:00"
   },
   {
     "year": 2026,

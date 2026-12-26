@@ -49270,5 +49270,347 @@
     "resumen": "Maira cambió de 5 a 6 (+1) en Programas Especiales › Ingresos del día (día 24 de Diciembre)",
     "updated_by": "Maira",
     "created_at": "2026-12-24T15:58:52.867236+00:00"
+  },
+  {
+    "id": 8284,
+    "resumen": "Andrea Ortiz cambió de 124 a 131 (+7) en Internaciones › Ingresos del día (día 23 de Diciembre)",
+    "updated_by": "Andrea Ortiz",
+    "created_at": "2026-12-26T11:23:26.241629+00:00"
+  },
+  {
+    "id": 8285,
+    "resumen": "Andrea Ortiz cambió de 39 a 46 (+7) en Internaciones › Ingresos del día (día 24 de Diciembre)",
+    "updated_by": "Andrea Ortiz",
+    "created_at": "2026-12-26T11:23:53.237733+00:00"
+  },
+  {
+    "id": 8286,
+    "resumen": "Andrea Ortiz cargó 10 en Internaciones › Ingresos del día (día 25 de Diciembre)",
+    "updated_by": "Andrea Ortiz",
+    "created_at": "2026-12-26T11:29:14.278374+00:00"
+  },
+  {
+    "id": 8287,
+    "resumen": "Andrea Ortiz cambió de 10 a 19 (+9) en Internaciones › Ingresos del día (día 25 de Diciembre)",
+    "updated_by": "Andrea Ortiz",
+    "created_at": "2026-12-26T11:31:22.935542+00:00"
+  },
+  {
+    "id": 8288,
+    "resumen": "Andrea Ortiz cargó 4 en Internaciones › Ingresos del día (día 26 de Diciembre)",
+    "updated_by": "Andrea Ortiz",
+    "created_at": "2026-12-26T11:31:56.921248+00:00"
+  },
+  {
+    "id": 8289,
+    "resumen": "Andrea Ortiz cambió de 6 a 8 (+2) en Programas Especiales › Ingresos del día (día 24 de Diciembre)",
+    "updated_by": "Andrea Ortiz",
+    "created_at": "2026-12-26T11:35:57.609162+00:00"
+  },
+  {
+    "id": 8290,
+    "resumen": "Andrea Ortiz cambió de 6 a 7 (+1) en Ambulatorio › Ingresos del día (día 24 de Diciembre)",
+    "updated_by": "Andrea Ortiz",
+    "created_at": "2026-12-26T11:36:17.352695+00:00"
+  },
+  {
+    "id": 8291,
+    "resumen": "Andrea Ortiz cambió de 4 a 5 (+1) en Ambulatorio › Ingresos del día (día 25 de Diciembre)",
+    "updated_by": "Andrea Ortiz",
+    "created_at": "2026-12-26T11:36:32.164854+00:00"
+  },
+  {
+    "id": 8292,
+    "resumen": "Andrea Ortiz cargó 1 en Programas Especiales › Ingresos del día (día 25 de Diciembre)",
+    "updated_by": "Andrea Ortiz",
+    "created_at": "2026-12-26T11:36:37.78839+00:00"
+  },
+  {
+    "id": 8293,
+    "resumen": "Andrea Ortiz cargó 1 en Programas Especiales › Ingresos del día (día 26 de Diciembre)",
+    "updated_by": "Andrea Ortiz",
+    "created_at": "2026-12-26T11:36:45.347526+00:00"
+  },
+  {
+    "id": 8294,
+    "resumen": "Valentina cambió de 44 a 69 (+25) en General › Ingresos del día (día 24 de Diciembre)",
+    "updated_by": "Valentina",
+    "created_at": "2026-12-26T12:57:23.612094+00:00"
+  },
+  {
+    "id": 8295,
+    "resumen": "Valentina cambió de 8 a 9 (+1) en Farmacia › Ingresos del día (día 24 de Diciembre)",
+    "updated_by": "Valentina",
+    "created_at": "2026-12-26T12:57:38.658412+00:00"
+  },
+  {
+    "id": 8296,
+    "resumen": "Valentina cambió de 49 a 68 (+19) en Prestadores › Ingresos del día (día 24 de Diciembre)",
+    "updated_by": "Valentina",
+    "created_at": "2026-12-26T12:57:48.342931+00:00"
+  },
+  {
+    "id": 8297,
+    "resumen": "Valentina cambió de 4 a 23 (+19) en Reintegros › Ingresos del día (día 24 de Diciembre)",
+    "updated_by": "Valentina",
+    "created_at": "2026-12-26T12:57:56.191795+00:00"
+  },
+  {
+    "id": 8298,
+    "resumen": "Valentina cambió de 7 a 8 (+1) en Ambulatorio › Ingresos del día (día 24 de Diciembre)",
+    "updated_by": "Valentina",
+    "created_at": "2026-12-26T12:58:25.154261+00:00"
+  },
+  {
+    "id": 8299,
+    "resumen": "Valentina cambió de 8 a 14 (+6) en Programas Especiales › Ingresos del día (día 24 de Diciembre)",
+    "updated_by": "Valentina",
+    "created_at": "2026-12-26T12:58:43.298549+00:00"
+  },
+  {
+    "id": 8300,
+    "resumen": "Valentina cambió de 5 a 6 (+1) en Ambulatorio › Ingresos del día (día 25 de Diciembre)",
+    "updated_by": "Valentina",
+    "created_at": "2026-12-26T12:59:39.710106+00:00"
+  },
+  {
+    "id": 8301,
+    "resumen": "Valentina cambió de 1 a 2 (+1) en Programas Especiales › Ingresos del día (día 25 de Diciembre)",
+    "updated_by": "Valentina",
+    "created_at": "2026-12-26T12:59:55.798989+00:00"
+  },
+  {
+    "id": 8302,
+    "resumen": "Valentina cargó 17 en General › Ingresos del día (día 25 de Diciembre)",
+    "updated_by": "Valentina",
+    "created_at": "2026-12-26T13:00:08.5292+00:00"
+  },
+  {
+    "id": 8303,
+    "resumen": "Valentina cargó 6 en Farmacia › Ingresos del día (día 25 de Diciembre)",
+    "updated_by": "Valentina",
+    "created_at": "2026-12-26T13:00:17.682539+00:00"
+  },
+  {
+    "id": 8304,
+    "resumen": "Valentina cargó 5 en Prestadores › Ingresos del día (día 25 de Diciembre)",
+    "updated_by": "Valentina",
+    "created_at": "2026-12-26T13:00:25.699541+00:00"
+  },
+  {
+    "id": 8305,
+    "resumen": "Valentina cargó 16 en General › Derivaciones del día (día 24 de Diciembre)",
+    "updated_by": "Valentina",
+    "created_at": "2026-12-26T13:00:52.497659+00:00"
+  },
+  {
+    "id": 8306,
+    "resumen": "Valentina cambió de 9 a 11 (+2) en Farmacia › Ingresos del día (día 24 de Diciembre)",
+    "updated_by": "Valentina",
+    "created_at": "2026-12-26T13:01:13.071911+00:00"
+  },
+  {
+    "id": 8307,
+    "resumen": "Valentina cargó 1 en Farmacia › Derivaciones del día (día 24 de Diciembre)",
+    "updated_by": "Valentina",
+    "created_at": "2026-12-26T13:01:21.512295+00:00"
+  },
+  {
+    "id": 8308,
+    "resumen": "Valentina cargó 21 en Prestadores › Derivaciones del día (día 24 de Diciembre)",
+    "updated_by": "Valentina",
+    "created_at": "2026-12-26T13:01:44.817002+00:00"
+  },
+  {
+    "id": 8309,
+    "resumen": "Valentina cargó 1 en Reintegros › Derivaciones del día (día 24 de Diciembre)",
+    "updated_by": "Valentina",
+    "created_at": "2026-12-26T13:02:00.250713+00:00"
+  },
+  {
+    "id": 8310,
+    "resumen": "Valentina cargó 28 para Redigonda, Macarena en Carga de Solicitudes (día 26 de Diciembre)",
+    "updated_by": "Valentina",
+    "created_at": "2026-12-26T13:15:33.536822+00:00"
+  },
+  {
+    "id": 8311,
+    "resumen": "Valentina cambió de 14 a 15 (+1) en Programas Especiales › Ingresos del día (día 24 de Diciembre)",
+    "updated_by": "Valentina",
+    "created_at": "2026-12-26T13:22:58.572728+00:00"
+  },
+  {
+    "id": 8312,
+    "resumen": "Valentina cargó 12 para Schmidt, Flavia en Mails Gestionados (día 26 de Diciembre)",
+    "updated_by": "Valentina",
+    "created_at": "2026-12-26T13:26:10.66387+00:00"
+  },
+  {
+    "id": 8313,
+    "resumen": "Valentina cambió de 28 a 35 (+7) para Redigonda, Macarena en Carga de Solicitudes (día 26 de Diciembre)",
+    "updated_by": "Valentina",
+    "created_at": "2026-12-26T13:45:59.780868+00:00"
+  },
+  {
+    "id": 8314,
+    "resumen": "Valentina cargó 8 para Laperchia, Solana en Soporte Eventual (día 26 de Diciembre)",
+    "updated_by": "Valentina",
+    "created_at": "2026-12-26T14:06:39.327567+00:00"
+  },
+  {
+    "id": 8315,
+    "resumen": "Valentina cargó 9 para Muga, Florencia en Mails Gestionados (día 26 de Diciembre)",
+    "updated_by": "Valentina",
+    "created_at": "2026-12-26T14:09:09.360217+00:00"
+  },
+  {
+    "id": 8316,
+    "resumen": "Valentina cargó 14 para Khoury, Maximiliano en Soporte Eventual (día 26 de Diciembre)",
+    "updated_by": "Valentina",
+    "created_at": "2026-12-26T14:10:24.155133+00:00"
+  },
+  {
+    "id": 8317,
+    "resumen": "Valentina cargó 7 para Ravelo, Facundo en Soporte Eventual (día 26 de Diciembre)",
+    "updated_by": "Valentina",
+    "created_at": "2026-12-26T14:10:35.154138+00:00"
+  },
+  {
+    "id": 8318,
+    "resumen": "Valentina cargó 4 para Zappacosta, Antonela en Soporte Eventual (día 26 de Diciembre)",
+    "updated_by": "Valentina",
+    "created_at": "2026-12-26T14:11:29.975577+00:00"
+  },
+  {
+    "id": 8319,
+    "resumen": "Valentina cambió de 12 a 15 (+3) para Schmidt, Flavia en Mails Gestionados (día 26 de Diciembre)",
+    "updated_by": "Valentina",
+    "created_at": "2026-12-26T14:12:57.427997+00:00"
+  },
+  {
+    "id": 8320,
+    "resumen": "Valentina cambió de 35 a 46 (+11) para Redigonda, Macarena en Carga de Solicitudes (día 26 de Diciembre)",
+    "updated_by": "Valentina",
+    "created_at": "2026-12-26T14:16:27.01545+00:00"
+  },
+  {
+    "id": 8321,
+    "resumen": "Valentina cargó 8 para Montero, Iara en Soporte Eventual (día 26 de Diciembre)",
+    "updated_by": "Valentina",
+    "created_at": "2026-12-26T14:23:26.095837+00:00"
+  },
+  {
+    "id": 8322,
+    "resumen": "Valentina cambió de 8 a 14 (+6) para Laperchia, Solana en Soporte Eventual (día 26 de Diciembre)",
+    "updated_by": "Valentina",
+    "created_at": "2026-12-26T14:24:11.634957+00:00"
+  },
+  {
+    "id": 8323,
+    "resumen": "Valentina cambió de 46 a 50 (+4) para Redigonda, Macarena en Carga de Solicitudes (día 26 de Diciembre)",
+    "updated_by": "Valentina",
+    "created_at": "2026-12-26T14:28:43.838399+00:00"
+  },
+  {
+    "id": 8324,
+    "resumen": "Valentina cambió de 14 a 18 (+4) para Khoury, Maximiliano en Soporte Eventual (día 26 de Diciembre)",
+    "updated_by": "Valentina",
+    "created_at": "2026-12-26T14:34:12.923456+00:00"
+  },
+  {
+    "id": 8325,
+    "resumen": "Valentina cambió de 50 a 54 (+4) para Redigonda, Macarena en Carga de Solicitudes (día 26 de Diciembre)",
+    "updated_by": "Valentina",
+    "created_at": "2026-12-26T14:38:38.868472+00:00"
+  },
+  {
+    "id": 8326,
+    "resumen": "Valentina cambió de 54 a 56 (+2) para Redigonda, Macarena en Carga de Solicitudes (día 26 de Diciembre)",
+    "updated_by": "Valentina",
+    "created_at": "2026-12-26T14:47:27.214583+00:00"
+  },
+  {
+    "id": 8327,
+    "resumen": "Valentina cargó 11 para Ravelo, Facundo en Carga de Solicitudes (día 26 de Diciembre)",
+    "updated_by": "Valentina",
+    "created_at": "2026-12-26T14:48:42.148357+00:00"
+  },
+  {
+    "id": 8328,
+    "resumen": "Valentina cambió de 9 a 12 (+3) para Muga, Florencia en Mails Gestionados (día 26 de Diciembre)",
+    "updated_by": "Valentina",
+    "created_at": "2026-12-26T14:53:24.118168+00:00"
+  },
+  {
+    "id": 8329,
+    "resumen": "Valentina cambió de 15 a 22 (+7) para Schmidt, Flavia en Mails Gestionados (día 26 de Diciembre)",
+    "updated_by": "Valentina",
+    "created_at": "2026-12-26T14:54:58.068073+00:00"
+  },
+  {
+    "id": 8330,
+    "resumen": "Valentina cargó 10 para Muga, Florencia en Redes Respondidos (día 26 de Diciembre)",
+    "updated_by": "Valentina",
+    "created_at": "2026-12-26T14:55:50.611982+00:00"
+  },
+  {
+    "id": 8331,
+    "resumen": "Valentina cambió de 8 a 10 (+2) para Montero, Iara en Soporte Eventual (día 26 de Diciembre)",
+    "updated_by": "Valentina",
+    "created_at": "2026-12-26T14:57:24.8527+00:00"
+  },
+  {
+    "id": 8332,
+    "resumen": "Valentina cambió de 14 a 18 (+4) para Laperchia, Solana en Soporte Eventual (día 26 de Diciembre)",
+    "updated_by": "Valentina",
+    "created_at": "2026-12-26T14:58:03.293076+00:00"
+  },
+  {
+    "id": 8333,
+    "resumen": "Valentina cambió de 4 a 10 (+6) para Zappacosta, Antonela en Soporte Eventual (día 26 de Diciembre)",
+    "updated_by": "Valentina",
+    "created_at": "2026-12-26T14:58:33.712713+00:00"
+  },
+  {
+    "id": 8334,
+    "resumen": "Valentina cargó 10 en General › Ingresos del día (día 26 de Diciembre)",
+    "updated_by": "Valentina",
+    "created_at": "2026-12-26T15:00:19.897151+00:00"
+  },
+  {
+    "id": 8335,
+    "resumen": "Valentina cargó 8 en Farmacia › Ingresos del día (día 26 de Diciembre)",
+    "updated_by": "Valentina",
+    "created_at": "2026-12-26T15:00:32.258102+00:00"
+  },
+  {
+    "id": 8336,
+    "resumen": "Valentina cargó 14 en Prestadores › Ingresos del día (día 26 de Diciembre)",
+    "updated_by": "Valentina",
+    "created_at": "2026-12-26T15:00:44.614822+00:00"
+  },
+  {
+    "id": 8337,
+    "resumen": "Valentina cargó 1 en Reintegros › Ingresos del día (día 26 de Diciembre)",
+    "updated_by": "Valentina",
+    "created_at": "2026-12-26T15:00:50.336172+00:00"
+  },
+  {
+    "id": 8338,
+    "resumen": "Valentina cambió de 1 a 7 (+6) en Programas Especiales › Ingresos del día (día 26 de Diciembre)",
+    "updated_by": "Valentina",
+    "created_at": "2026-12-26T15:01:06.258228+00:00"
+  },
+  {
+    "id": 8339,
+    "resumen": "Valentina cargó 2 en Ambulatorio › Ingresos del día (día 26 de Diciembre)",
+    "updated_by": "Valentina",
+    "created_at": "2026-12-26T15:01:14.8678+00:00"
+  },
+  {
+    "id": 8340,
+    "resumen": "Valentina cambió de 4 a 29 (+25) en Internaciones › Ingresos del día (día 26 de Diciembre)",
+    "updated_by": "Valentina",
+    "created_at": "2026-12-26T15:01:38.698876+00:00"
   }
 ]

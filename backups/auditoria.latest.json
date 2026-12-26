@@ -67145,5 +67145,1258 @@
       "updated_by": "Maira"
     },
     "hecho_por": "Maira"
+  },
+  {
+    "id": 3113,
+    "created_at": "2026-12-26T11:23:25.907551+00:00",
+    "tabla": "campanas_diario",
+    "operacion": "UPDATE",
+    "antes": {
+      "day": 23,
+      "year": 2026,
+      "month": 11,
+      "valor": 124,
+      "row_key": "wa_internaciones_ing",
+      "updated_at": "2026-12-24T10:44:53.572184+00:00",
+      "updated_by": "Maira"
+    },
+    "despues": {
+      "day": 23,
+      "year": 2026,
+      "month": 11,
+      "valor": 131,
+      "row_key": "wa_internaciones_ing",
+      "updated_at": "2026-12-26T11:23:25.907551+00:00",
+      "updated_by": "Andrea Ortiz"
+    },
+    "hecho_por": "Andrea Ortiz"
+  },
+  {
+    "id": 3114,
+    "created_at": "2026-12-26T11:23:53.001363+00:00",
+    "tabla": "campanas_diario",
+    "operacion": "UPDATE",
+    "antes": {
+      "day": 24,
+      "year": 2026,
+      "month": 11,
+      "valor": 39,
+      "row_key": "wa_internaciones_ing",
+      "updated_at": "2026-12-24T15:58:32.077308+00:00",
+      "updated_by": "Maira"
+    },
+    "despues": {
+      "day": 24,
+      "year": 2026,
+      "month": 11,
+      "valor": 46,
+      "row_key": "wa_internaciones_ing",
+      "updated_at": "2026-12-26T11:23:53.001363+00:00",
+      "updated_by": "Andrea Ortiz"
+    },
+    "hecho_por": "Andrea Ortiz"
+  },
+  {
+    "id": 3115,
+    "created_at": "2026-12-26T11:29:14.003079+00:00",
+    "tabla": "campanas_diario",
+    "operacion": "INSERT",
+    "antes": null,
+    "despues": {
+      "day": 25,
+      "year": 2026,
+      "month": 11,
+      "valor": 10,
+      "row_key": "wa_internaciones_ing",
+      "updated_at": "2026-12-26T11:29:14.003079+00:00",
+      "updated_by": "Andrea Ortiz"
+    },
+    "hecho_por": "Andrea Ortiz"
+  },
+  {
+    "id": 3116,
+    "created_at": "2026-12-26T11:31:22.702148+00:00",
+    "tabla": "campanas_diario",
+    "operacion": "UPDATE",
+    "antes": {
+      "day": 25,
+      "year": 2026,
+      "month": 11,
+      "valor": 10,
+      "row_key": "wa_internaciones_ing",
+      "updated_at": "2026-12-26T11:29:14.003079+00:00",
+      "updated_by": "Andrea Ortiz"
+    },
+    "despues": {
+      "day": 25,
+      "year": 2026,
+      "month": 11,
+      "valor": 19,
+      "row_key": "wa_internaciones_ing",
+      "updated_at": "2026-12-26T11:31:22.702148+00:00",
+      "updated_by": "Andrea Ortiz"
+    },
+    "hecho_por": "Andrea Ortiz"
+  },
+  {
+    "id": 3117,
+    "created_at": "2026-12-26T11:31:56.717681+00:00",
+    "tabla": "campanas_diario",
+    "operacion": "INSERT",
+    "antes": null,
+    "despues": {
+      "day": 26,
+      "year": 2026,
+      "month": 11,
+      "valor": 4,
+      "row_key": "wa_internaciones_ing",
+      "updated_at": "2026-12-26T11:31:56.717681+00:00",
+      "updated_by": "Andrea Ortiz"
+    },
+    "hecho_por": "Andrea Ortiz"
+  },
+  {
+    "id": 3118,
+    "created_at": "2026-12-26T11:35:57.363757+00:00",
+    "tabla": "campanas_diario",
+    "operacion": "UPDATE",
+    "antes": {
+      "day": 24,
+      "year": 2026,
+      "month": 11,
+      "valor": 6,
+      "row_key": "wa_programas_especiales_ing",
+      "updated_at": "2026-12-24T15:58:52.622274+00:00",
+      "updated_by": "Maira"
+    },
+    "despues": {
+      "day": 24,
+      "year": 2026,
+      "month": 11,
+      "valor": 8,
+      "row_key": "wa_programas_especiales_ing",
+      "updated_at": "2026-12-26T11:35:57.363757+00:00",
+      "updated_by": "Andrea Ortiz"
+    },
+    "hecho_por": "Andrea Ortiz"
+  },
+  {
+    "id": 3119,
+    "created_at": "2026-12-26T11:36:17.099118+00:00",
+    "tabla": "campanas_diario",
+    "operacion": "UPDATE",
+    "antes": {
+      "day": 24,
+      "year": 2026,
+      "month": 11,
+      "valor": 6,
+      "row_key": "wa_ambulatorio_ing",
+      "updated_at": "2026-12-24T15:21:35.936785+00:00",
+      "updated_by": "florencia"
+    },
+    "despues": {
+      "day": 24,
+      "year": 2026,
+      "month": 11,
+      "valor": 7,
+      "row_key": "wa_ambulatorio_ing",
+      "updated_at": "2026-12-26T11:36:17.099118+00:00",
+      "updated_by": "Andrea Ortiz"
+    },
+    "hecho_por": "Andrea Ortiz"
+  },
+  {
+    "id": 3120,
+    "created_at": "2026-12-26T11:36:31.936212+00:00",
+    "tabla": "campanas_diario",
+    "operacion": "UPDATE",
+    "antes": {
+      "day": 25,
+      "year": 2026,
+      "month": 11,
+      "valor": 4,
+      "row_key": "wa_ambulatorio_ing",
+      "updated_at": "2026-12-24T15:58:10.45026+00:00",
+      "updated_by": "Maira"
+    },
+    "despues": {
+      "day": 25,
+      "year": 2026,
+      "month": 11,
+      "valor": 5,
+      "row_key": "wa_ambulatorio_ing",
+      "updated_at": "2026-12-26T11:36:31.936212+00:00",
+      "updated_by": "Andrea Ortiz"
+    },
+    "hecho_por": "Andrea Ortiz"
+  },
+  {
+    "id": 3121,
+    "created_at": "2026-12-26T11:36:37.499389+00:00",
+    "tabla": "campanas_diario",
+    "operacion": "INSERT",
+    "antes": null,
+    "despues": {
+      "day": 25,
+      "year": 2026,
+      "month": 11,
+      "valor": 1,
+      "row_key": "wa_programas_especiales_ing",
+      "updated_at": "2026-12-26T11:36:37.499389+00:00",
+      "updated_by": "Andrea Ortiz"
+    },
+    "hecho_por": "Andrea Ortiz"
+  },
+  {
+    "id": 3122,
+    "created_at": "2026-12-26T11:36:45.086187+00:00",
+    "tabla": "campanas_diario",
+    "operacion": "INSERT",
+    "antes": null,
+    "despues": {
+      "day": 26,
+      "year": 2026,
+      "month": 11,
+      "valor": 1,
+      "row_key": "wa_programas_especiales_ing",
+      "updated_at": "2026-12-26T11:36:45.086187+00:00",
+      "updated_by": "Andrea Ortiz"
+    },
+    "hecho_por": "Andrea Ortiz"
+  },
+  {
+    "id": 3123,
+    "created_at": "2026-12-26T12:57:23.24428+00:00",
+    "tabla": "campanas_diario",
+    "operacion": "UPDATE",
+    "antes": {
+      "day": 24,
+      "year": 2026,
+      "month": 11,
+      "valor": 44,
+      "row_key": "general_ing",
+      "updated_at": "2026-12-24T15:56:39.934424+00:00",
+      "updated_by": "Maira"
+    },
+    "despues": {
+      "day": 24,
+      "year": 2026,
+      "month": 11,
+      "valor": 69,
+      "row_key": "general_ing",
+      "updated_at": "2026-12-26T12:57:23.24428+00:00",
+      "updated_by": "Valentina"
+    },
+    "hecho_por": "Valentina"
+  },
+  {
+    "id": 3124,
+    "created_at": "2026-12-26T12:57:38.400303+00:00",
+    "tabla": "campanas_diario",
+    "operacion": "UPDATE",
+    "antes": {
+      "day": 24,
+      "year": 2026,
+      "month": 11,
+      "valor": 8,
+      "row_key": "farmacia_ing",
+      "updated_at": "2026-12-24T15:56:59.001581+00:00",
+      "updated_by": "Maira"
+    },
+    "despues": {
+      "day": 24,
+      "year": 2026,
+      "month": 11,
+      "valor": 9,
+      "row_key": "farmacia_ing",
+      "updated_at": "2026-12-26T12:57:38.400303+00:00",
+      "updated_by": "Valentina"
+    },
+    "hecho_por": "Valentina"
+  },
+  {
+    "id": 3125,
+    "created_at": "2026-12-26T12:57:48.119337+00:00",
+    "tabla": "campanas_diario",
+    "operacion": "UPDATE",
+    "antes": {
+      "day": 24,
+      "year": 2026,
+      "month": 11,
+      "valor": 49,
+      "row_key": "prestadores_ing",
+      "updated_at": "2026-12-24T15:57:31.449408+00:00",
+      "updated_by": "Maira"
+    },
+    "despues": {
+      "day": 24,
+      "year": 2026,
+      "month": 11,
+      "valor": 68,
+      "row_key": "prestadores_ing",
+      "updated_at": "2026-12-26T12:57:48.119337+00:00",
+      "updated_by": "Valentina"
+    },
+    "hecho_por": "Valentina"
+  },
+  {
+    "id": 3126,
+    "created_at": "2026-12-26T12:57:55.976745+00:00",
+    "tabla": "campanas_diario",
+    "operacion": "UPDATE",
+    "antes": {
+      "day": 24,
+      "year": 2026,
+      "month": 11,
+      "valor": 4,
+      "row_key": "reintegros_ing",
+      "updated_at": "2026-12-24T15:57:53.788615+00:00",
+      "updated_by": "Maira"
+    },
+    "despues": {
+      "day": 24,
+      "year": 2026,
+      "month": 11,
+      "valor": 23,
+      "row_key": "reintegros_ing",
+      "updated_at": "2026-12-26T12:57:55.976745+00:00",
+      "updated_by": "Valentina"
+    },
+    "hecho_por": "Valentina"
+  },
+  {
+    "id": 3127,
+    "created_at": "2026-12-26T12:58:24.922647+00:00",
+    "tabla": "campanas_diario",
+    "operacion": "UPDATE",
+    "antes": {
+      "day": 24,
+      "year": 2026,
+      "month": 11,
+      "valor": 7,
+      "row_key": "wa_ambulatorio_ing",
+      "updated_at": "2026-12-26T11:36:17.099118+00:00",
+      "updated_by": "Andrea Ortiz"
+    },
+    "despues": {
+      "day": 24,
+      "year": 2026,
+      "month": 11,
+      "valor": 8,
+      "row_key": "wa_ambulatorio_ing",
+      "updated_at": "2026-12-26T12:58:24.922647+00:00",
+      "updated_by": "Valentina"
+    },
+    "hecho_por": "Valentina"
+  },
+  {
+    "id": 3128,
+    "created_at": "2026-12-26T12:58:43.071341+00:00",
+    "tabla": "campanas_diario",
+    "operacion": "UPDATE",
+    "antes": {
+      "day": 24,
+      "year": 2026,
+      "month": 11,
+      "valor": 8,
+      "row_key": "wa_programas_especiales_ing",
+      "updated_at": "2026-12-26T11:35:57.363757+00:00",
+      "updated_by": "Andrea Ortiz"
+    },
+    "despues": {
+      "day": 24,
+      "year": 2026,
+      "month": 11,
+      "valor": 14,
+      "row_key": "wa_programas_especiales_ing",
+      "updated_at": "2026-12-26T12:58:43.071341+00:00",
+      "updated_by": "Valentina"
+    },
+    "hecho_por": "Valentina"
+  },
+  {
+    "id": 3129,
+    "created_at": "2026-12-26T12:59:39.456874+00:00",
+    "tabla": "campanas_diario",
+    "operacion": "UPDATE",
+    "antes": {
+      "day": 25,
+      "year": 2026,
+      "month": 11,
+      "valor": 5,
+      "row_key": "wa_ambulatorio_ing",
+      "updated_at": "2026-12-26T11:36:31.936212+00:00",
+      "updated_by": "Andrea Ortiz"
+    },
+    "despues": {
+      "day": 25,
+      "year": 2026,
+      "month": 11,
+      "valor": 6,
+      "row_key": "wa_ambulatorio_ing",
+      "updated_at": "2026-12-26T12:59:39.456874+00:00",
+      "updated_by": "Valentina"
+    },
+    "hecho_por": "Valentina"
+  },
+  {
+    "id": 3130,
+    "created_at": "2026-12-26T12:59:55.576132+00:00",
+    "tabla": "campanas_diario",
+    "operacion": "UPDATE",
+    "antes": {
+      "day": 25,
+      "year": 2026,
+      "month": 11,
+      "valor": 1,
+      "row_key": "wa_programas_especiales_ing",
+      "updated_at": "2026-12-26T11:36:37.499389+00:00",
+      "updated_by": "Andrea Ortiz"
+    },
+    "despues": {
+      "day": 25,
+      "year": 2026,
+      "month": 11,
+      "valor": 2,
+      "row_key": "wa_programas_especiales_ing",
+      "updated_at": "2026-12-26T12:59:55.576132+00:00",
+      "updated_by": "Valentina"
+    },
+    "hecho_por": "Valentina"
+  },
+  {
+    "id": 3131,
+    "created_at": "2026-12-26T13:00:08.31579+00:00",
+    "tabla": "campanas_diario",
+    "operacion": "INSERT",
+    "antes": null,
+    "despues": {
+      "day": 25,
+      "year": 2026,
+      "month": 11,
+      "valor": 17,
+      "row_key": "general_ing",
+      "updated_at": "2026-12-26T13:00:08.31579+00:00",
+      "updated_by": "Valentina"
+    },
+    "hecho_por": "Valentina"
+  },
+  {
+    "id": 3132,
+    "created_at": "2026-12-26T13:00:17.476859+00:00",
+    "tabla": "campanas_diario",
+    "operacion": "INSERT",
+    "antes": null,
+    "despues": {
+      "day": 25,
+      "year": 2026,
+      "month": 11,
+      "valor": 6,
+      "row_key": "farmacia_ing",
+      "updated_at": "2026-12-26T13:00:17.476859+00:00",
+      "updated_by": "Valentina"
+    },
+    "hecho_por": "Valentina"
+  },
+  {
+    "id": 3133,
+    "created_at": "2026-12-26T13:00:25.467139+00:00",
+    "tabla": "campanas_diario",
+    "operacion": "INSERT",
+    "antes": null,
+    "despues": {
+      "day": 25,
+      "year": 2026,
+      "month": 11,
+      "valor": 5,
+      "row_key": "prestadores_ing",
+      "updated_at": "2026-12-26T13:00:25.467139+00:00",
+      "updated_by": "Valentina"
+    },
+    "hecho_por": "Valentina"
+  },
+  {
+    "id": 3134,
+    "created_at": "2026-12-26T13:00:52.276721+00:00",
+    "tabla": "campanas_diario",
+    "operacion": "INSERT",
+    "antes": null,
+    "despues": {
+      "day": 24,
+      "year": 2026,
+      "month": 11,
+      "valor": 16,
+      "row_key": "general_der",
+      "updated_at": "2026-12-26T13:00:52.276721+00:00",
+      "updated_by": "Valentina"
+    },
+    "hecho_por": "Valentina"
+  },
+  {
+    "id": 3135,
+    "created_at": "2026-12-26T13:01:12.839089+00:00",
+    "tabla": "campanas_diario",
+    "operacion": "UPDATE",
+    "antes": {
+      "day": 24,
+      "year": 2026,
+      "month": 11,
+      "valor": 9,
+      "row_key": "farmacia_ing",
+      "updated_at": "2026-12-26T12:57:38.400303+00:00",
+      "updated_by": "Valentina"
+    },
+    "despues": {
+      "day": 24,
+      "year": 2026,
+      "month": 11,
+      "valor": 11,
+      "row_key": "farmacia_ing",
+      "updated_at": "2026-12-26T13:01:12.839089+00:00",
+      "updated_by": "Valentina"
+    },
+    "hecho_por": "Valentina"
+  },
+  {
+    "id": 3136,
+    "created_at": "2026-12-26T13:01:21.28913+00:00",
+    "tabla": "campanas_diario",
+    "operacion": "INSERT",
+    "antes": null,
+    "despues": {
+      "day": 24,
+      "year": 2026,
+      "month": 11,
+      "valor": 1,
+      "row_key": "farmacia_der",
+      "updated_at": "2026-12-26T13:01:21.28913+00:00",
+      "updated_by": "Valentina"
+    },
+    "hecho_por": "Valentina"
+  },
+  {
+    "id": 3137,
+    "created_at": "2026-12-26T13:01:44.574505+00:00",
+    "tabla": "campanas_diario",
+    "operacion": "INSERT",
+    "antes": null,
+    "despues": {
+      "day": 24,
+      "year": 2026,
+      "month": 11,
+      "valor": 21,
+      "row_key": "prestadores_der",
+      "updated_at": "2026-12-26T13:01:44.574505+00:00",
+      "updated_by": "Valentina"
+    },
+    "hecho_por": "Valentina"
+  },
+  {
+    "id": 3138,
+    "created_at": "2026-12-26T13:02:00.021602+00:00",
+    "tabla": "campanas_diario",
+    "operacion": "INSERT",
+    "antes": null,
+    "despues": {
+      "day": 24,
+      "year": 2026,
+      "month": 11,
+      "valor": 1,
+      "row_key": "reintegros_der",
+      "updated_at": "2026-12-26T13:02:00.021602+00:00",
+      "updated_by": "Valentina"
+    },
+    "hecho_por": "Valentina"
+  },
+  {
+    "id": 3139,
+    "created_at": "2026-12-26T13:15:33.244437+00:00",
+    "tabla": "aux_diario",
+    "operacion": "INSERT",
+    "antes": null,
+    "despues": {
+      "day": 26,
+      "year": 2026,
+      "month": 11,
+      "valor": 28,
+      "auxiliar": "Redigonda, Macarena",
+      "categoria": "carga",
+      "updated_at": "2026-12-26T13:15:33.244437+00:00",
+      "updated_by": "Valentina"
+    },
+    "hecho_por": "Valentina"
+  },
+  {
+    "id": 3140,
+    "created_at": "2026-12-26T13:22:58.319203+00:00",
+    "tabla": "campanas_diario",
+    "operacion": "UPDATE",
+    "antes": {
+      "day": 24,
+      "year": 2026,
+      "month": 11,
+      "valor": 14,
+      "row_key": "wa_programas_especiales_ing",
+      "updated_at": "2026-12-26T12:58:43.071341+00:00",
+      "updated_by": "Valentina"
+    },
+    "despues": {
+      "day": 24,
+      "year": 2026,
+      "month": 11,
+      "valor": 15,
+      "row_key": "wa_programas_especiales_ing",
+      "updated_at": "2026-12-26T13:22:58.319203+00:00",
+      "updated_by": "Valentina"
+    },
+    "hecho_por": "Valentina"
+  },
+  {
+    "id": 3141,
+    "created_at": "2026-12-26T13:26:10.41091+00:00",
+    "tabla": "aux_diario",
+    "operacion": "INSERT",
+    "antes": null,
+    "despues": {
+      "day": 26,
+      "year": 2026,
+      "month": 11,
+      "valor": 12,
+      "auxiliar": "Schmidt, Flavia",
+      "categoria": "mails",
+      "updated_at": "2026-12-26T13:26:10.41091+00:00",
+      "updated_by": "Valentina"
+    },
+    "hecho_por": "Valentina"
+  },
+  {
+    "id": 3142,
+    "created_at": "2026-12-26T13:45:59.54761+00:00",
+    "tabla": "aux_diario",
+    "operacion": "UPDATE",
+    "antes": {
+      "day": 26,
+      "year": 2026,
+      "month": 11,
+      "valor": 28,
+      "auxiliar": "Redigonda, Macarena",
+      "categoria": "carga",
+      "updated_at": "2026-12-26T13:15:33.244437+00:00",
+      "updated_by": "Valentina"
+    },
+    "despues": {
+      "day": 26,
+      "year": 2026,
+      "month": 11,
+      "valor": 35,
+      "auxiliar": "Redigonda, Macarena",
+      "categoria": "carga",
+      "updated_at": "2026-12-26T13:45:59.54761+00:00",
+      "updated_by": "Valentina"
+    },
+    "hecho_por": "Valentina"
+  },
+  {
+    "id": 3143,
+    "created_at": "2026-12-26T14:06:39.029064+00:00",
+    "tabla": "aux_diario",
+    "operacion": "INSERT",
+    "antes": null,
+    "despues": {
+      "day": 26,
+      "year": 2026,
+      "month": 11,
+      "valor": 8,
+      "auxiliar": "Laperchia, Solana",
+      "categoria": "brigadas",
+      "updated_at": "2026-12-26T14:06:39.029064+00:00",
+      "updated_by": "Valentina"
+    },
+    "hecho_por": "Valentina"
+  },
+  {
+    "id": 3144,
+    "created_at": "2026-12-26T14:09:09.1426+00:00",
+    "tabla": "aux_diario",
+    "operacion": "INSERT",
+    "antes": null,
+    "despues": {
+      "day": 26,
+      "year": 2026,
+      "month": 11,
+      "valor": 9,
+      "auxiliar": "Muga, Florencia",
+      "categoria": "mails",
+      "updated_at": "2026-12-26T14:09:09.1426+00:00",
+      "updated_by": "Valentina"
+    },
+    "hecho_por": "Valentina"
+  },
+  {
+    "id": 3145,
+    "created_at": "2026-12-26T14:10:23.96179+00:00",
+    "tabla": "aux_diario",
+    "operacion": "INSERT",
+    "antes": null,
+    "despues": {
+      "day": 26,
+      "year": 2026,
+      "month": 11,
+      "valor": 14,
+      "auxiliar": "Khoury, Maximiliano",
+      "categoria": "brigadas",
+      "updated_at": "2026-12-26T14:10:23.96179+00:00",
+      "updated_by": "Valentina"
+    },
+    "hecho_por": "Valentina"
+  },
+  {
+    "id": 3146,
+    "created_at": "2026-12-26T14:10:34.956827+00:00",
+    "tabla": "aux_diario",
+    "operacion": "INSERT",
+    "antes": null,
+    "despues": {
+      "day": 26,
+      "year": 2026,
+      "month": 11,
+      "valor": 7,
+      "auxiliar": "Ravelo, Facundo",
+      "categoria": "brigadas",
+      "updated_at": "2026-12-26T14:10:34.956827+00:00",
+      "updated_by": "Valentina"
+    },
+    "hecho_por": "Valentina"
+  },
+  {
+    "id": 3147,
+    "created_at": "2026-12-26T14:11:29.747168+00:00",
+    "tabla": "aux_diario",
+    "operacion": "INSERT",
+    "antes": null,
+    "despues": {
+      "day": 26,
+      "year": 2026,
+      "month": 11,
+      "valor": 4,
+      "auxiliar": "Zappacosta, Antonela",
+      "categoria": "brigadas",
+      "updated_at": "2026-12-26T14:11:29.747168+00:00",
+      "updated_by": "Valentina"
+    },
+    "hecho_por": "Valentina"
+  },
+  {
+    "id": 3148,
+    "created_at": "2026-12-26T14:12:57.173776+00:00",
+    "tabla": "aux_diario",
+    "operacion": "UPDATE",
+    "antes": {
+      "day": 26,
+      "year": 2026,
+      "month": 11,
+      "valor": 12,
+      "auxiliar": "Schmidt, Flavia",
+      "categoria": "mails",
+      "updated_at": "2026-12-26T13:26:10.41091+00:00",
+      "updated_by": "Valentina"
+    },
+    "despues": {
+      "day": 26,
+      "year": 2026,
+      "month": 11,
+      "valor": 15,
+      "auxiliar": "Schmidt, Flavia",
+      "categoria": "mails",
+      "updated_at": "2026-12-26T14:12:57.173776+00:00",
+      "updated_by": "Valentina"
+    },
+    "hecho_por": "Valentina"
+  },
+  {
+    "id": 3149,
+    "created_at": "2026-12-26T14:16:26.758591+00:00",
+    "tabla": "aux_diario",
+    "operacion": "UPDATE",
+    "antes": {
+      "day": 26,
+      "year": 2026,
+      "month": 11,
+      "valor": 35,
+      "auxiliar": "Redigonda, Macarena",
+      "categoria": "carga",
+      "updated_at": "2026-12-26T13:45:59.54761+00:00",
+      "updated_by": "Valentina"
+    },
+    "despues": {
+      "day": 26,
+      "year": 2026,
+      "month": 11,
+      "valor": 46,
+      "auxiliar": "Redigonda, Macarena",
+      "categoria": "carga",
+      "updated_at": "2026-12-26T14:16:26.758591+00:00",
+      "updated_by": "Valentina"
+    },
+    "hecho_por": "Valentina"
+  },
+  {
+    "id": 3150,
+    "created_at": "2026-12-26T14:23:25.847675+00:00",
+    "tabla": "aux_diario",
+    "operacion": "INSERT",
+    "antes": null,
+    "despues": {
+      "day": 26,
+      "year": 2026,
+      "month": 11,
+      "valor": 8,
+      "auxiliar": "Montero, Iara",
+      "categoria": "brigadas",
+      "updated_at": "2026-12-26T14:23:25.847675+00:00",
+      "updated_by": "Valentina"
+    },
+    "hecho_por": "Valentina"
+  },
+  {
+    "id": 3151,
+    "created_at": "2026-12-26T14:24:11.436715+00:00",
+    "tabla": "aux_diario",
+    "operacion": "UPDATE",
+    "antes": {
+      "day": 26,
+      "year": 2026,
+      "month": 11,
+      "valor": 8,
+      "auxiliar": "Laperchia, Solana",
+      "categoria": "brigadas",
+      "updated_at": "2026-12-26T14:06:39.029064+00:00",
+      "updated_by": "Valentina"
+    },
+    "despues": {
+      "day": 26,
+      "year": 2026,
+      "month": 11,
+      "valor": 14,
+      "auxiliar": "Laperchia, Solana",
+      "categoria": "brigadas",
+      "updated_at": "2026-12-26T14:24:11.436715+00:00",
+      "updated_by": "Valentina"
+    },
+    "hecho_por": "Valentina"
+  },
+  {
+    "id": 3152,
+    "created_at": "2026-12-26T14:28:43.593236+00:00",
+    "tabla": "aux_diario",
+    "operacion": "UPDATE",
+    "antes": {
+      "day": 26,
+      "year": 2026,
+      "month": 11,
+      "valor": 46,
+      "auxiliar": "Redigonda, Macarena",
+      "categoria": "carga",
+      "updated_at": "2026-12-26T14:16:26.758591+00:00",
+      "updated_by": "Valentina"
+    },
+    "despues": {
+      "day": 26,
+      "year": 2026,
+      "month": 11,
+      "valor": 50,
+      "auxiliar": "Redigonda, Macarena",
+      "categoria": "carga",
+      "updated_at": "2026-12-26T14:28:43.593236+00:00",
+      "updated_by": "Valentina"
+    },
+    "hecho_por": "Valentina"
+  },
+  {
+    "id": 3153,
+    "created_at": "2026-12-26T14:34:12.645243+00:00",
+    "tabla": "aux_diario",
+    "operacion": "UPDATE",
+    "antes": {
+      "day": 26,
+      "year": 2026,
+      "month": 11,
+      "valor": 14,
+      "auxiliar": "Khoury, Maximiliano",
+      "categoria": "brigadas",
+      "updated_at": "2026-12-26T14:10:23.96179+00:00",
+      "updated_by": "Valentina"
+    },
+    "despues": {
+      "day": 26,
+      "year": 2026,
+      "month": 11,
+      "valor": 18,
+      "auxiliar": "Khoury, Maximiliano",
+      "categoria": "brigadas",
+      "updated_at": "2026-12-26T14:34:12.645243+00:00",
+      "updated_by": "Valentina"
+    },
+    "hecho_por": "Valentina"
+  },
+  {
+    "id": 3154,
+    "created_at": "2026-12-26T14:38:38.59455+00:00",
+    "tabla": "aux_diario",
+    "operacion": "UPDATE",
+    "antes": {
+      "day": 26,
+      "year": 2026,
+      "month": 11,
+      "valor": 50,
+      "auxiliar": "Redigonda, Macarena",
+      "categoria": "carga",
+      "updated_at": "2026-12-26T14:28:43.593236+00:00",
+      "updated_by": "Valentina"
+    },
+    "despues": {
+      "day": 26,
+      "year": 2026,
+      "month": 11,
+      "valor": 54,
+      "auxiliar": "Redigonda, Macarena",
+      "categoria": "carga",
+      "updated_at": "2026-12-26T14:38:38.59455+00:00",
+      "updated_by": "Valentina"
+    },
+    "hecho_por": "Valentina"
+  },
+  {
+    "id": 3155,
+    "created_at": "2026-12-26T14:47:26.887888+00:00",
+    "tabla": "aux_diario",
+    "operacion": "UPDATE",
+    "antes": {
+      "day": 26,
+      "year": 2026,
+      "month": 11,
+      "valor": 54,
+      "auxiliar": "Redigonda, Macarena",
+      "categoria": "carga",
+      "updated_at": "2026-12-26T14:38:38.59455+00:00",
+      "updated_by": "Valentina"
+    },
+    "despues": {
+      "day": 26,
+      "year": 2026,
+      "month": 11,
+      "valor": 56,
+      "auxiliar": "Redigonda, Macarena",
+      "categoria": "carga",
+      "updated_at": "2026-12-26T14:47:26.887888+00:00",
+      "updated_by": "Valentina"
+    },
+    "hecho_por": "Valentina"
+  },
+  {
+    "id": 3156,
+    "created_at": "2026-12-26T14:48:41.870298+00:00",
+    "tabla": "aux_diario",
+    "operacion": "INSERT",
+    "antes": null,
+    "despues": {
+      "day": 26,
+      "year": 2026,
+      "month": 11,
+      "valor": 11,
+      "auxiliar": "Ravelo, Facundo",
+      "categoria": "carga",
+      "updated_at": "2026-12-26T14:48:41.870298+00:00",
+      "updated_by": "Valentina"
+    },
+    "hecho_por": "Valentina"
+  },
+  {
+    "id": 3157,
+    "created_at": "2026-12-26T14:53:23.867896+00:00",
+    "tabla": "aux_diario",
+    "operacion": "UPDATE",
+    "antes": {
+      "day": 26,
+      "year": 2026,
+      "month": 11,
+      "valor": 9,
+      "auxiliar": "Muga, Florencia",
+      "categoria": "mails",
+      "updated_at": "2026-12-26T14:09:09.1426+00:00",
+      "updated_by": "Valentina"
+    },
+    "despues": {
+      "day": 26,
+      "year": 2026,
+      "month": 11,
+      "valor": 12,
+      "auxiliar": "Muga, Florencia",
+      "categoria": "mails",
+      "updated_at": "2026-12-26T14:53:23.867896+00:00",
+      "updated_by": "Valentina"
+    },
+    "hecho_por": "Valentina"
+  },
+  {
+    "id": 3158,
+    "created_at": "2026-12-26T14:54:57.830731+00:00",
+    "tabla": "aux_diario",
+    "operacion": "UPDATE",
+    "antes": {
+      "day": 26,
+      "year": 2026,
+      "month": 11,
+      "valor": 15,
+      "auxiliar": "Schmidt, Flavia",
+      "categoria": "mails",
+      "updated_at": "2026-12-26T14:12:57.173776+00:00",
+      "updated_by": "Valentina"
+    },
+    "despues": {
+      "day": 26,
+      "year": 2026,
+      "month": 11,
+      "valor": 22,
+      "auxiliar": "Schmidt, Flavia",
+      "categoria": "mails",
+      "updated_at": "2026-12-26T14:54:57.830731+00:00",
+      "updated_by": "Valentina"
+    },
+    "hecho_por": "Valentina"
+  },
+  {
+    "id": 3159,
+    "created_at": "2026-12-26T14:55:50.388574+00:00",
+    "tabla": "aux_diario",
+    "operacion": "INSERT",
+    "antes": null,
+    "despues": {
+      "day": 26,
+      "year": 2026,
+      "month": 11,
+      "valor": 10,
+      "auxiliar": "Muga, Florencia",
+      "categoria": "redes",
+      "updated_at": "2026-12-26T14:55:50.388574+00:00",
+      "updated_by": "Valentina"
+    },
+    "hecho_por": "Valentina"
+  },
+  {
+    "id": 3160,
+    "created_at": "2026-12-26T14:57:24.570544+00:00",
+    "tabla": "aux_diario",
+    "operacion": "UPDATE",
+    "antes": {
+      "day": 26,
+      "year": 2026,
+      "month": 11,
+      "valor": 8,
+      "auxiliar": "Montero, Iara",
+      "categoria": "brigadas",
+      "updated_at": "2026-12-26T14:23:25.847675+00:00",
+      "updated_by": "Valentina"
+    },
+    "despues": {
+      "day": 26,
+      "year": 2026,
+      "month": 11,
+      "valor": 10,
+      "auxiliar": "Montero, Iara",
+      "categoria": "brigadas",
+      "updated_at": "2026-12-26T14:57:24.570544+00:00",
+      "updated_by": "Valentina"
+    },
+    "hecho_por": "Valentina"
+  },
+  {
+    "id": 3161,
+    "created_at": "2026-12-26T14:58:03.069797+00:00",
+    "tabla": "aux_diario",
+    "operacion": "UPDATE",
+    "antes": {
+      "day": 26,
+      "year": 2026,
+      "month": 11,
+      "valor": 14,
+      "auxiliar": "Laperchia, Solana",
+      "categoria": "brigadas",
+      "updated_at": "2026-12-26T14:24:11.436715+00:00",
+      "updated_by": "Valentina"
+    },
+    "despues": {
+      "day": 26,
+      "year": 2026,
+      "month": 11,
+      "valor": 18,
+      "auxiliar": "Laperchia, Solana",
+      "categoria": "brigadas",
+      "updated_at": "2026-12-26T14:58:03.069797+00:00",
+      "updated_by": "Valentina"
+    },
+    "hecho_por": "Valentina"
+  },
+  {
+    "id": 3162,
+    "created_at": "2026-12-26T14:58:33.484755+00:00",
+    "tabla": "aux_diario",
+    "operacion": "UPDATE",
+    "antes": {
+      "day": 26,
+      "year": 2026,
+      "month": 11,
+      "valor": 4,
+      "auxiliar": "Zappacosta, Antonela",
+      "categoria": "brigadas",
+      "updated_at": "2026-12-26T14:11:29.747168+00:00",
+      "updated_by": "Valentina"
+    },
+    "despues": {
+      "day": 26,
+      "year": 2026,
+      "month": 11,
+      "valor": 10,
+      "auxiliar": "Zappacosta, Antonela",
+      "categoria": "brigadas",
+      "updated_at": "2026-12-26T14:58:33.484755+00:00",
+      "updated_by": "Valentina"
+    },
+    "hecho_por": "Valentina"
+  },
+  {
+    "id": 3163,
+    "created_at": "2026-12-26T15:00:19.673052+00:00",
+    "tabla": "campanas_diario",
+    "operacion": "INSERT",
+    "antes": null,
+    "despues": {
+      "day": 26,
+      "year": 2026,
+      "month": 11,
+      "valor": 10,
+      "row_key": "general_ing",
+      "updated_at": "2026-12-26T15:00:19.673052+00:00",
+      "updated_by": "Valentina"
+    },
+    "hecho_por": "Valentina"
+  },
+  {
+    "id": 3164,
+    "created_at": "2026-12-26T15:00:32.014595+00:00",
+    "tabla": "campanas_diario",
+    "operacion": "INSERT",
+    "antes": null,
+    "despues": {
+      "day": 26,
+      "year": 2026,
+      "month": 11,
+      "valor": 8,
+      "row_key": "farmacia_ing",
+      "updated_at": "2026-12-26T15:00:32.014595+00:00",
+      "updated_by": "Valentina"
+    },
+    "hecho_por": "Valentina"
+  },
+  {
+    "id": 3165,
+    "created_at": "2026-12-26T15:00:44.393039+00:00",
+    "tabla": "campanas_diario",
+    "operacion": "INSERT",
+    "antes": null,
+    "despues": {
+      "day": 26,
+      "year": 2026,
+      "month": 11,
+      "valor": 14,
+      "row_key": "prestadores_ing",
+      "updated_at": "2026-12-26T15:00:44.393039+00:00",
+      "updated_by": "Valentina"
+    },
+    "hecho_por": "Valentina"
+  },
+  {
+    "id": 3166,
+    "created_at": "2026-12-26T15:00:50.019565+00:00",
+    "tabla": "campanas_diario",
+    "operacion": "INSERT",
+    "antes": null,
+    "despues": {
+      "day": 26,
+      "year": 2026,
+      "month": 11,
+      "valor": 1,
+      "row_key": "reintegros_ing",
+      "updated_at": "2026-12-26T15:00:50.019565+00:00",
+      "updated_by": "Valentina"
+    },
+    "hecho_por": "Valentina"
+  },
+  {
+    "id": 3167,
+    "created_at": "2026-12-26T15:01:06.032958+00:00",
+    "tabla": "campanas_diario",
+    "operacion": "UPDATE",
+    "antes": {
+      "day": 26,
+      "year": 2026,
+      "month": 11,
+      "valor": 1,
+      "row_key": "wa_programas_especiales_ing",
+      "updated_at": "2026-12-26T11:36:45.086187+00:00",
+      "updated_by": "Andrea Ortiz"
+    },
+    "despues": {
+      "day": 26,
+      "year": 2026,
+      "month": 11,
+      "valor": 7,
+      "row_key": "wa_programas_especiales_ing",
+      "updated_at": "2026-12-26T15:01:06.032958+00:00",
+      "updated_by": "Valentina"
+    },
+    "hecho_por": "Valentina"
+  },
+  {
+    "id": 3168,
+    "created_at": "2026-12-26T15:01:14.602182+00:00",
+    "tabla": "campanas_diario",
+    "operacion": "INSERT",
+    "antes": null,
+    "despues": {
+      "day": 26,
+      "year": 2026,
+      "month": 11,
+      "valor": 2,
+      "row_key": "wa_ambulatorio_ing",
+      "updated_at": "2026-12-26T15:01:14.602182+00:00",
+      "updated_by": "Valentina"
+    },
+    "hecho_por": "Valentina"
+  },
+  {
+    "id": 3169,
+    "created_at": "2026-12-26T15:01:38.453854+00:00",
+    "tabla": "campanas_diario",
+    "operacion": "UPDATE",
+    "antes": {
+      "day": 26,
+      "year": 2026,
+      "month": 11,
+      "valor": 4,
+      "row_key": "wa_internaciones_ing",
+      "updated_at": "2026-12-26T11:31:56.717681+00:00",
+      "updated_by": "Andrea Ortiz"
+    },
+    "despues": {
+      "day": 26,
+      "year": 2026,
+      "month": 11,
+      "valor": 29,
+      "row_key": "wa_internaciones_ing",
+      "updated_at": "2026-12-26T15:01:38.453854+00:00",
+      "updated_by": "Valentina"
+    },
+    "hecho_por": "Valentina"
   }
 ]
