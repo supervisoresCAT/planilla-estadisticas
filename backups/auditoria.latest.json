@@ -68398,5 +68398,64 @@
       "updated_by": "Valentina"
     },
     "hecho_por": "Valentina"
+  },
+  {
+    "id": 3170,
+    "created_at": "2026-12-28T10:07:57.069224+00:00",
+    "tabla": "campanas_diario",
+    "operacion": "UPDATE",
+    "antes": {
+      "day": 26,
+      "year": 2026,
+      "month": 11,
+      "valor": 29,
+      "row_key": "wa_internaciones_ing",
+      "updated_at": "2026-12-26T15:01:38.453854+00:00",
+      "updated_by": "Valentina"
+    },
+    "despues": {
+      "day": 26,
+      "year": 2026,
+      "month": 11,
+      "valor": 41,
+      "row_key": "wa_internaciones_ing",
+      "updated_at": "2026-12-28T10:07:57.069224+00:00",
+      "updated_by": "Franco"
+    },
+    "hecho_por": "Franco"
+  },
+  {
+    "id": 3171,
+    "created_at": "2026-12-28T10:11:35.202236+00:00",
+    "tabla": "campanas_diario",
+    "operacion": "INSERT",
+    "antes": null,
+    "despues": {
+      "day": 27,
+      "year": 2026,
+      "month": 11,
+      "valor": 21,
+      "row_key": "wa_internaciones_ing",
+      "updated_at": "2026-12-28T10:11:35.202236+00:00",
+      "updated_by": "Franco"
+    },
+    "hecho_por": "Franco"
+  },
+  {
+    "id": 3172,
+    "created_at": "2026-12-28T10:12:59.043923+00:00",
+    "tabla": "campanas_diario",
+    "operacion": "INSERT",
+    "antes": null,
+    "despues": {
+      "day": 28,
+      "year": 2026,
+      "month": 11,
+      "valor": 5,
+      "row_key": "wa_internaciones_ing",
+      "updated_at": "2026-12-28T10:12:59.043923+00:00",
+      "updated_by": "Franco"
+    },
+    "hecho_por": "Franco"
   }
 ]

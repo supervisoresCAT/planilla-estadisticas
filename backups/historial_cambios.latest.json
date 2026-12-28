@@ -49612,5 +49612,23 @@
     "resumen": "Valentina cambió de 4 a 29 (+25) en Internaciones › Ingresos del día (día 26 de Diciembre)",
     "updated_by": "Valentina",
     "created_at": "2026-12-26T15:01:38.698876+00:00"
+  },
+  {
+    "id": 8341,
+    "resumen": "Franco cambió de 29 a 41 (+12) en Internaciones › Ingresos del día (día 26 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-28T10:07:57.347122+00:00"
+  },
+  {
+    "id": 8342,
+    "resumen": "Franco cargó 21 en Internaciones › Ingresos del día (día 27 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-28T10:11:35.427821+00:00"
+  },
+  {
+    "id": 8343,
+    "resumen": "Franco cargó 5 en Internaciones › Ingresos del día (día 28 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-28T10:12:59.270926+00:00"
   }
 ]
