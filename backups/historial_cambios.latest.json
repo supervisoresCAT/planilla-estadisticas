@@ -50644,5 +50644,1205 @@
     "resumen": "Maira cambió de 10 a 16 (+6) para Menotti, Aranda Giuliana en Línea 7075 (día 28 de Diciembre)",
     "updated_by": "Maira",
     "created_at": "2026-12-28T22:03:02.82222+00:00"
+  },
+  {
+    "id": 8513,
+    "resumen": "Franco cambió de 57 a 60 (+3) en Ambulatorio › Ingresos del día (día 28 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-29T10:06:15.630516+00:00"
+  },
+  {
+    "id": 8514,
+    "resumen": "Franco cargó 3 en Ambulatorio › Ingresos del día (día 29 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-29T10:10:20.074096+00:00"
+  },
+  {
+    "id": 8515,
+    "resumen": "Franco cargó 3 en Programas Especiales › Ingresos del día (día 29 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-29T10:10:23.932888+00:00"
+  },
+  {
+    "id": 8516,
+    "resumen": "Franco cambió de 147 a 159 (+12) en Internaciones › Ingresos del día (día 28 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-29T10:12:21.229667+00:00"
+  },
+  {
+    "id": 8517,
+    "resumen": "Franco cargó 8 en Internaciones › Ingresos del día (día 29 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-29T10:15:22.78463+00:00"
+  },
+  {
+    "id": 8518,
+    "resumen": "Franco cambió de 66 a 68 (+2) en Programas Especiales › Ingresos del día (día 28 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-29T10:26:30.638657+00:00"
+  },
+  {
+    "id": 8519,
+    "resumen": "Franco cambió de 60 a 61 (+1) en Ambulatorio › Ingresos del día (día 28 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-29T10:26:32.853526+00:00"
+  },
+  {
+    "id": 8520,
+    "resumen": "Franco cambió de 3 a 6 (+3) en Programas Especiales › Ingresos del día (día 29 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-29T10:26:37.608987+00:00"
+  },
+  {
+    "id": 8521,
+    "resumen": "Franco cambió de 10 a 57 (+47) en Reintegros › Ingresos del día (día 28 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-29T10:47:22.886095+00:00"
+  },
+  {
+    "id": 8522,
+    "resumen": "Franco cambió de 45 a 55 (+10) en Farmacia › Ingresos del día (día 28 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-29T10:48:09.004439+00:00"
+  },
+  {
+    "id": 8523,
+    "resumen": "Franco cambió de 46 a 3 (−43) en Reintegros › Derivaciones del día (día 28 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-29T10:48:32.14605+00:00"
+  },
+  {
+    "id": 8524,
+    "resumen": "Franco cargó 5 en Farmacia › Derivaciones del día (día 28 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-29T10:49:08.846806+00:00"
+  },
+  {
+    "id": 8525,
+    "resumen": "Franco cargó 28 en General › Derivaciones del día (día 28 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-29T10:49:55.591353+00:00"
+  },
+  {
+    "id": 8526,
+    "resumen": "Franco cambió de 15 a 167 (+152) en General › Ingresos del día (día 28 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-29T10:50:12.320313+00:00"
+  },
+  {
+    "id": 8527,
+    "resumen": "Franco cambió de 15 a 25 (+10) en Prestadores › Ingresos del día (día 28 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-29T11:05:11.28788+00:00"
+  },
+  {
+    "id": 8528,
+    "resumen": "Franco cambió de 25 a 165 (+140) en Prestadores › Ingresos del día (día 28 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-29T11:27:31.287557+00:00"
+  },
+  {
+    "id": 8529,
+    "resumen": "Franco cargó 90 en Prestadores › Derivaciones del día (día 28 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-29T11:27:47.74847+00:00"
+  },
+  {
+    "id": 8530,
+    "resumen": "Franco cambió de 68 a 78 (+10) en Programas Especiales › Ingresos del día (día 28 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-29T11:36:11.593238+00:00"
+  },
+  {
+    "id": 8531,
+    "resumen": "Franco cargó 5 para Riquelme, Sebastian en Soporte Eventual (día 29 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-29T11:53:09.488366+00:00"
+  },
+  {
+    "id": 8532,
+    "resumen": "Franco cargó 16 para Laperchia, Solana en Soporte Eventual (día 29 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-29T12:55:32.73203+00:00"
+  },
+  {
+    "id": 8533,
+    "resumen": "Franco cargó 5 para Perri, Lumila en Soporte Eventual (día 29 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-29T12:58:29.808346+00:00"
+  },
+  {
+    "id": 8534,
+    "resumen": "Franco cargó 5 para Perri, German en Soporte Eventual (día 29 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-29T12:58:35.304839+00:00"
+  },
+  {
+    "id": 8535,
+    "resumen": "Franco borró 5 para Perri, Lumila en Soporte Eventual (día 29 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-29T12:58:42.665269+00:00"
+  },
+  {
+    "id": 8536,
+    "resumen": "Franco cargó 10 para Ocanto, Mateo en Soporte Eventual (día 29 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-29T12:59:28.066131+00:00"
+  },
+  {
+    "id": 8537,
+    "resumen": "Franco cargó 3 para Lanteri, Santiago en Soporte Eventual (día 29 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-29T13:00:05.338509+00:00"
+  },
+  {
+    "id": 8538,
+    "resumen": "florencia cargó 1 en Auditoría de Farmacia › Ingresos del día (día 29 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-29T13:08:31.574799+00:00"
+  },
+  {
+    "id": 8539,
+    "resumen": "florencia cambió de 1 a 2 (+1) en Auditoría de Farmacia › Ingresos del día (día 29 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-29T13:13:45.726206+00:00"
+  },
+  {
+    "id": 8540,
+    "resumen": "florencia cambió de 8 a 9 (+1) en Internaciones › Ingresos del día (día 29 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-29T13:53:06.4066+00:00"
+  },
+  {
+    "id": 8541,
+    "resumen": "florencia cargó 11 para Zini, Ayelen en Línea 7075 (día 29 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-29T14:30:55.347225+00:00"
+  },
+  {
+    "id": 8542,
+    "resumen": "florencia cargó 4 para Armua, Gonzalo en Línea 7075 (día 29 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-29T14:31:25.46737+00:00"
+  },
+  {
+    "id": 8543,
+    "resumen": "florencia cargó 12 para Alvado, Gisela en Línea 7075 (día 29 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-29T14:31:59.548957+00:00"
+  },
+  {
+    "id": 8544,
+    "resumen": "florencia cargó 9 para Viñas, Julieta Sofia en Línea 7075 (día 29 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-29T14:32:43.962984+00:00"
+  },
+  {
+    "id": 8545,
+    "resumen": "florencia cargó 12 en Farmacia › Ingresos del día (día 29 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-29T14:37:11.575527+00:00"
+  },
+  {
+    "id": 8546,
+    "resumen": "florencia cargó 2 para Di Napoli, Evelina en Equipo de Apoyo (día 29 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-29T14:39:58.063222+00:00"
+  },
+  {
+    "id": 8547,
+    "resumen": "Maira cambió de 44 a 45 (+1) para Sarina, Gaston en Carga de Solicitudes (día 28 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-29T15:38:35.93818+00:00"
+  },
+  {
+    "id": 8548,
+    "resumen": "florencia cambió de 12 a 13 (+1) en Farmacia › Ingresos del día (día 29 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-29T16:03:00.202881+00:00"
+  },
+  {
+    "id": 8549,
+    "resumen": "Franco cargó 40 para Riquelme, Sebastian en Carga de Solicitudes (día 29 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-29T16:18:23.831141+00:00"
+  },
+  {
+    "id": 8550,
+    "resumen": "Franco cargó 28 para Unno, Catalina en Carga de Solicitudes (día 29 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-29T16:20:36.919532+00:00"
+  },
+  {
+    "id": 8551,
+    "resumen": "Franco cambió de 3 a 19 (+16) en Ambulatorio › Ingresos del día (día 29 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-29T16:26:31.327568+00:00"
+  },
+  {
+    "id": 8552,
+    "resumen": "Franco cambió de 6 a 12 (+6) en Programas Especiales › Ingresos del día (día 29 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-29T16:26:44.144459+00:00"
+  },
+  {
+    "id": 8553,
+    "resumen": "Franco cambió de 9 a 65 (+56) en Internaciones › Ingresos del día (día 29 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-29T16:26:54.393986+00:00"
+  },
+  {
+    "id": 8554,
+    "resumen": "Franco cargó 11 en Reintegros › Ingresos del día (día 29 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-29T16:27:02.376216+00:00"
+  },
+  {
+    "id": 8555,
+    "resumen": "Franco cargó 1 en Prestadores › Ingresos del día (día 29 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-29T16:27:06.6512+00:00"
+  },
+  {
+    "id": 8556,
+    "resumen": "Maira cargó 37 para Capaldi, Camila en Mails Gestionados (día 29 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-29T16:32:25.350109+00:00"
+  },
+  {
+    "id": 8557,
+    "resumen": "Maira cargó 1 para Redigonda, Macarena en Soporte Eventual (día 29 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-29T16:35:35.196235+00:00"
+  },
+  {
+    "id": 8558,
+    "resumen": "Franco cambió de 65 a 70 (+5) en Internaciones › Ingresos del día (día 29 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-29T16:35:58.817471+00:00"
+  },
+  {
+    "id": 8559,
+    "resumen": "Franco cambió de 19 a 28 (+9) en Ambulatorio › Ingresos del día (día 29 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-29T16:36:04.693614+00:00"
+  },
+  {
+    "id": 8560,
+    "resumen": "Franco cambió de 12 a 20 (+8) en Programas Especiales › Ingresos del día (día 29 de Diciembre)",
+    "updated_by": "Franco",
+    "created_at": "2026-12-29T16:36:11.012563+00:00"
+  },
+  {
+    "id": 8561,
+    "resumen": "Maira cargó 14 para Ravelo, Facundo en Carga de Solicitudes (día 29 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-29T16:44:40.48271+00:00"
+  },
+  {
+    "id": 8562,
+    "resumen": "Maira cargó 12 para Sarina, Gaston en Carga de Solicitudes (día 29 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-29T16:45:36.925908+00:00"
+  },
+  {
+    "id": 8563,
+    "resumen": "Maira cambió de 12 a 13 (+1) para Sarina, Gaston en Carga de Solicitudes (día 29 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-29T16:46:40.438526+00:00"
+  },
+  {
+    "id": 8564,
+    "resumen": "florencia cambió de 12 a 24 (+12) para Alvado, Gisela en Línea 7075 (día 29 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-29T17:12:48.2252+00:00"
+  },
+  {
+    "id": 8565,
+    "resumen": "florencia cambió de 9 a 19 (+10) para Viñas, Julieta Sofia en Línea 7075 (día 29 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-29T17:13:17.516521+00:00"
+  },
+  {
+    "id": 8566,
+    "resumen": "florencia cargó 8 para Culcuy, Yenit en Línea 7075 (día 29 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-29T17:13:57.171863+00:00"
+  },
+  {
+    "id": 8567,
+    "resumen": "florencia cargó 13 para Eguiazu, Agustina en Equipo de Apoyo (día 29 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-29T17:18:27.861959+00:00"
+  },
+  {
+    "id": 8568,
+    "resumen": "Marcos cargó 290 en Whatsapp › General (día 28 de Diciembre)",
+    "updated_by": "Marcos",
+    "created_at": "2026-12-29T17:34:00.057355+00:00"
+  },
+  {
+    "id": 8569,
+    "resumen": "Maira cargó 6 para Capaldi, Camila en Redes Respondidos (día 29 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-29T17:34:15.095194+00:00"
+  },
+  {
+    "id": 8570,
+    "resumen": "Marcos cargó 290 en Whatsapp › Autorizaciones (día 28 de Diciembre)",
+    "updated_by": "Marcos",
+    "created_at": "2026-12-29T17:41:36.624617+00:00"
+  },
+  {
+    "id": 8571,
+    "resumen": "Marcos cambió de 290 a 661 (+371) en Whatsapp › General (día 28 de Diciembre)",
+    "updated_by": "Marcos",
+    "created_at": "2026-12-29T17:41:45.309203+00:00"
+  },
+  {
+    "id": 8572,
+    "resumen": "Maira cambió de 40 a 49 (+9) para Riquelme, Sebastian en Carga de Solicitudes (día 29 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-29T17:41:47.861331+00:00"
+  },
+  {
+    "id": 8573,
+    "resumen": "florencia cambió de 49 a 58 (+9) para Riquelme, Sebastian en Carga de Solicitudes (día 29 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-29T17:42:07.815118+00:00"
+  },
+  {
+    "id": 8574,
+    "resumen": "Maira cargó 9 para Redigonda, Macarena en Carga de Solicitudes (día 29 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-29T17:43:24.317005+00:00"
+  },
+  {
+    "id": 8575,
+    "resumen": "Marcos cargó 38 para Almiron, Agostina en Atención WhatsApp (día 28 de Diciembre)",
+    "updated_by": "Marcos",
+    "created_at": "2026-12-29T17:45:05.899985+00:00"
+  },
+  {
+    "id": 8576,
+    "resumen": "Marcos cargó 3 para Zini, Ayelen en Atención WhatsApp (día 28 de Diciembre)",
+    "updated_by": "Marcos",
+    "created_at": "2026-12-29T17:45:26.326705+00:00"
+  },
+  {
+    "id": 8577,
+    "resumen": "Marcos cargó 78 para Schiavetti, Alejandro en Atención WhatsApp (día 28 de Diciembre)",
+    "updated_by": "Marcos",
+    "created_at": "2026-12-29T17:45:33.285857+00:00"
+  },
+  {
+    "id": 8578,
+    "resumen": "Marcos cargó 58 para Zappacosta, Antonela en Atención WhatsApp (día 28 de Diciembre)",
+    "updated_by": "Marcos",
+    "created_at": "2026-12-29T17:45:43.798067+00:00"
+  },
+  {
+    "id": 8579,
+    "resumen": "florencia cambió de 37 a 38 (+1) para Capaldi, Camila en Mails Gestionados (día 29 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-29T17:45:57.877546+00:00"
+  },
+  {
+    "id": 8580,
+    "resumen": "Marcos cargó 34 para Regazzoni, Bruno en Atención WhatsApp (día 28 de Diciembre)",
+    "updated_by": "Marcos",
+    "created_at": "2026-12-29T17:46:18.146732+00:00"
+  },
+  {
+    "id": 8581,
+    "resumen": "Marcos cargó 54 para Romagnoli, Brisa en Atención WhatsApp (día 28 de Diciembre)",
+    "updated_by": "Marcos",
+    "created_at": "2026-12-29T17:46:29.35151+00:00"
+  },
+  {
+    "id": 8582,
+    "resumen": "Marcos cargó 38 para Prieto, Bruno Rene en Atención WhatsApp (día 28 de Diciembre)",
+    "updated_by": "Marcos",
+    "created_at": "2026-12-29T17:46:48.293418+00:00"
+  },
+  {
+    "id": 8583,
+    "resumen": "Marcos cargó 52 para Ayala, Carolina en Atención WhatsApp (día 28 de Diciembre)",
+    "updated_by": "Marcos",
+    "created_at": "2026-12-29T17:46:58.472682+00:00"
+  },
+  {
+    "id": 8584,
+    "resumen": "Marcos cargó 31 para D'andrea, Caterina en Atención WhatsApp (día 28 de Diciembre)",
+    "updated_by": "Marcos",
+    "created_at": "2026-12-29T17:47:15.910997+00:00"
+  },
+  {
+    "id": 8585,
+    "resumen": "Marcos cargó 47 para Pierini, Clementina en Atención WhatsApp (día 28 de Diciembre)",
+    "updated_by": "Marcos",
+    "created_at": "2026-12-29T17:47:28.428363+00:00"
+  },
+  {
+    "id": 8586,
+    "resumen": "Marcos cargó 54 para Dayer, Federico en Atención WhatsApp (día 28 de Diciembre)",
+    "updated_by": "Marcos",
+    "created_at": "2026-12-29T17:47:52.888847+00:00"
+  },
+  {
+    "id": 8587,
+    "resumen": "Marcos cargó 40 para Jaure, Florencia en Atención WhatsApp (día 28 de Diciembre)",
+    "updated_by": "Marcos",
+    "created_at": "2026-12-29T17:48:18.500245+00:00"
+  },
+  {
+    "id": 8588,
+    "resumen": "Marcos cargó 47 para Sovrano, Gerónimo en Atención WhatsApp (día 28 de Diciembre)",
+    "updated_by": "Marcos",
+    "created_at": "2026-12-29T17:48:38.346119+00:00"
+  },
+  {
+    "id": 8589,
+    "resumen": "Marcos cargó 11 para Khoury, Maximiliano en Atención WhatsApp (día 28 de Diciembre)",
+    "updated_by": "Marcos",
+    "created_at": "2026-12-29T17:48:55.287323+00:00"
+  },
+  {
+    "id": 8590,
+    "resumen": "Marcos cargó 36 para Gonzalez, Ma. De los Angeles en Atención WhatsApp (día 28 de Diciembre)",
+    "updated_by": "Marcos",
+    "created_at": "2026-12-29T17:49:11.112135+00:00"
+  },
+  {
+    "id": 8591,
+    "resumen": "Marcos cargó 58 para Muga, Florencia en Atención WhatsApp (día 28 de Diciembre)",
+    "updated_by": "Marcos",
+    "created_at": "2026-12-29T17:49:29.214574+00:00"
+  },
+  {
+    "id": 8592,
+    "resumen": "Marcos cargó 46 para Fazzino, Melisa en Atención WhatsApp (día 28 de Diciembre)",
+    "updated_by": "Marcos",
+    "created_at": "2026-12-29T17:49:40.073274+00:00"
+  },
+  {
+    "id": 8593,
+    "resumen": "Marcos cargó 5 para Scattolini, Melisa en Atención WhatsApp (día 28 de Diciembre)",
+    "updated_by": "Marcos",
+    "created_at": "2026-12-29T17:49:50.500557+00:00"
+  },
+  {
+    "id": 8594,
+    "resumen": "Marcos cargó 10 para Carpenzano, Micaela en Atención WhatsApp (día 28 de Diciembre)",
+    "updated_by": "Marcos",
+    "created_at": "2026-12-29T17:50:00.985526+00:00"
+  },
+  {
+    "id": 8595,
+    "resumen": "Marcos cargó 1 para Galvez, Maria en Atención WhatsApp (día 28 de Diciembre)",
+    "updated_by": "Marcos",
+    "created_at": "2026-12-29T17:50:09.24833+00:00"
+  },
+  {
+    "id": 8596,
+    "resumen": "Marcos cargó 63 para Martinez, Nahuel en Atención WhatsApp (día 28 de Diciembre)",
+    "updated_by": "Marcos",
+    "created_at": "2026-12-29T17:50:25.448952+00:00"
+  },
+  {
+    "id": 8597,
+    "resumen": "Marcos cargó 44 para Pascuale, Paula en Atención WhatsApp (día 28 de Diciembre)",
+    "updated_by": "Marcos",
+    "created_at": "2026-12-29T17:50:36.698832+00:00"
+  },
+  {
+    "id": 8598,
+    "resumen": "Marcos cargó 46 para Carpensano, Paula en Atención WhatsApp (día 28 de Diciembre)",
+    "updated_by": "Marcos",
+    "created_at": "2026-12-29T17:50:44.746458+00:00"
+  },
+  {
+    "id": 8599,
+    "resumen": "Marcos cargó 47 para Faccioli, Sofia en Atención WhatsApp (día 28 de Diciembre)",
+    "updated_by": "Marcos",
+    "created_at": "2026-12-29T17:50:51.534393+00:00"
+  },
+  {
+    "id": 8600,
+    "resumen": "Marcos cargó 39 para Antonini, Tatiana en Atención WhatsApp (día 28 de Diciembre)",
+    "updated_by": "Marcos",
+    "created_at": "2026-12-29T17:51:01.21577+00:00"
+  },
+  {
+    "id": 8601,
+    "resumen": "Marcos cargó 10 para Clausen, Valeria en Atención WhatsApp (día 28 de Diciembre)",
+    "updated_by": "Marcos",
+    "created_at": "2026-12-29T17:51:11.091209+00:00"
+  },
+  {
+    "id": 8602,
+    "resumen": "Marcos cargó 10 para Romero, Ximena en Atención WhatsApp (día 28 de Diciembre)",
+    "updated_by": "Marcos",
+    "created_at": "2026-12-29T17:51:20.638247+00:00"
+  },
+  {
+    "id": 8603,
+    "resumen": "florencia cambió de 2 a 5 (+3) para Di Napoli, Evelina en Equipo de Apoyo (día 29 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-29T18:04:27.258761+00:00"
+  },
+  {
+    "id": 8604,
+    "resumen": "Maira cambió de 14 a 23 (+9) para Ravelo, Facundo en Carga de Solicitudes (día 29 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-29T18:13:35.23527+00:00"
+  },
+  {
+    "id": 8605,
+    "resumen": "Maira cambió de 28 a 31 (+3) para Unno, Catalina en Carga de Solicitudes (día 29 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-29T18:14:56.405574+00:00"
+  },
+  {
+    "id": 8606,
+    "resumen": "Maira cambió de 13 a 16 (+3) para Sarina, Gaston en Carga de Solicitudes (día 29 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-29T18:21:50.119428+00:00"
+  },
+  {
+    "id": 8607,
+    "resumen": "Maira cambió de 16 a 17 (+1) para Sarina, Gaston en Carga de Solicitudes (día 29 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-29T18:22:06.719078+00:00"
+  },
+  {
+    "id": 8608,
+    "resumen": "Maira cargó 5 para Cosimano, Ivana en Equipo de Apoyo (día 29 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-29T18:28:21.120052+00:00"
+  },
+  {
+    "id": 8609,
+    "resumen": "Maira cargó 13 para Tallafer, Abril en Equipo de Apoyo (día 29 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-29T18:29:49.612077+00:00"
+  },
+  {
+    "id": 8610,
+    "resumen": "gisela cargó 370 en Whatsapp › General (día 23 de Diciembre)",
+    "updated_by": "gisela",
+    "created_at": "2026-12-29T18:40:25.709535+00:00"
+  },
+  {
+    "id": 8611,
+    "resumen": "gisela cargó 103 en Whatsapp › General (día 24 de Diciembre)",
+    "updated_by": "gisela",
+    "created_at": "2026-12-29T18:40:41.10408+00:00"
+  },
+  {
+    "id": 8612,
+    "resumen": "gisela cargó 214 en Whatsapp › Autorizaciones (día 23 de Diciembre)",
+    "updated_by": "gisela",
+    "created_at": "2026-12-29T18:40:51.689776+00:00"
+  },
+  {
+    "id": 8613,
+    "resumen": "gisela cargó 54 en Whatsapp › Autorizaciones (día 24 de Diciembre)",
+    "updated_by": "gisela",
+    "created_at": "2026-12-29T18:41:19.954686+00:00"
+  },
+  {
+    "id": 8614,
+    "resumen": "Maira cambió de 9 a 23 (+14) para Redigonda, Macarena en Carga de Solicitudes (día 29 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-29T18:46:36.480469+00:00"
+  },
+  {
+    "id": 8615,
+    "resumen": "Maira cambió de 17 a 23 (+6) para Sarina, Gaston en Carga de Solicitudes (día 29 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-29T18:52:33.361125+00:00"
+  },
+  {
+    "id": 8616,
+    "resumen": "Maira cambió de 23 a 29 (+6) para Ravelo, Facundo en Carga de Solicitudes (día 29 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-29T18:53:15.524703+00:00"
+  },
+  {
+    "id": 8617,
+    "resumen": "Maira cambió de 19 a 28 (+9) para Viñas, Julieta Sofia en Línea 7075 (día 29 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-29T18:57:51.214143+00:00"
+  },
+  {
+    "id": 8618,
+    "resumen": "Maira cambió de 8 a 12 (+4) para Culcuy, Yenit en Línea 7075 (día 29 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-29T18:58:51.608984+00:00"
+  },
+  {
+    "id": 8619,
+    "resumen": "Maira cargó 10 para Khoury, Maximiliano en Línea 7075 (día 29 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-29T18:59:47.570853+00:00"
+  },
+  {
+    "id": 8620,
+    "resumen": "Maira cambió de 31 a 37 (+6) para Unno, Catalina en Carga de Solicitudes (día 29 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-29T19:01:18.777097+00:00"
+  },
+  {
+    "id": 8621,
+    "resumen": "Maira cargó 5 para D'andrea, Caterina en Soporte Eventual (día 29 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-29T19:05:57.773596+00:00"
+  },
+  {
+    "id": 8622,
+    "resumen": "Maira cargó 11 para Menotti, Aranda Giuliana en Línea 7075 (día 29 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-29T19:08:31.192659+00:00"
+  },
+  {
+    "id": 8623,
+    "resumen": "gisela cargó 31 para Schiavetti, Alejandro en Atención WhatsApp (día 23 de Diciembre)",
+    "updated_by": "gisela",
+    "created_at": "2026-12-29T19:10:13.003032+00:00"
+  },
+  {
+    "id": 8624,
+    "resumen": "gisela cargó 33 para Zappacosta, Antonela en Atención WhatsApp (día 23 de Diciembre)",
+    "updated_by": "gisela",
+    "created_at": "2026-12-29T19:10:21.361449+00:00"
+  },
+  {
+    "id": 8625,
+    "resumen": "gisela cargó 30 para Romagnoli, Brisa en Atención WhatsApp (día 23 de Diciembre)",
+    "updated_by": "gisela",
+    "created_at": "2026-12-29T19:10:30.852206+00:00"
+  },
+  {
+    "id": 8626,
+    "resumen": "gisela borró 30 para Romagnoli, Brisa en Atención WhatsApp (día 23 de Diciembre)",
+    "updated_by": "gisela",
+    "created_at": "2026-12-29T19:11:03.717762+00:00"
+  },
+  {
+    "id": 8627,
+    "resumen": "gisela cargó 41 para Romagnoli, Brisa en Atención WhatsApp (día 23 de Diciembre)",
+    "updated_by": "gisela",
+    "created_at": "2026-12-29T19:11:11.776519+00:00"
+  },
+  {
+    "id": 8628,
+    "resumen": "gisela cargó 30 para Regazzoni, Bruno en Atención WhatsApp (día 23 de Diciembre)",
+    "updated_by": "gisela",
+    "created_at": "2026-12-29T19:11:20.580247+00:00"
+  },
+  {
+    "id": 8629,
+    "resumen": "gisela cargó 33 para Prieto, Bruno Rene en Atención WhatsApp (día 23 de Diciembre)",
+    "updated_by": "gisela",
+    "created_at": "2026-12-29T19:11:32.307582+00:00"
+  },
+  {
+    "id": 8630,
+    "resumen": "gisela cargó 27 para Aguilar, Cecilia en Atención WhatsApp (día 23 de Diciembre)",
+    "updated_by": "gisela",
+    "created_at": "2026-12-29T19:11:47.952845+00:00"
+  },
+  {
+    "id": 8631,
+    "resumen": "gisela cargó 30 para Ayala, Carolina en Atención WhatsApp (día 23 de Diciembre)",
+    "updated_by": "gisela",
+    "created_at": "2026-12-29T19:11:58.324466+00:00"
+  },
+  {
+    "id": 8632,
+    "resumen": "gisela cargó 24 para Pierini, Clementina en Atención WhatsApp (día 23 de Diciembre)",
+    "updated_by": "gisela",
+    "created_at": "2026-12-29T19:12:08.165643+00:00"
+  },
+  {
+    "id": 8633,
+    "resumen": "gisela cargó 23 para Dayer, Federico en Atención WhatsApp (día 23 de Diciembre)",
+    "updated_by": "gisela",
+    "created_at": "2026-12-29T19:15:19.65162+00:00"
+  },
+  {
+    "id": 8634,
+    "resumen": "gisela cargó 22 para Jaure, Florencia en Atención WhatsApp (día 23 de Diciembre)",
+    "updated_by": "gisela",
+    "created_at": "2026-12-29T19:15:28.174632+00:00"
+  },
+  {
+    "id": 8635,
+    "resumen": "gisela cargó 25 para Sovrano, Gerónimo en Atención WhatsApp (día 23 de Diciembre)",
+    "updated_by": "gisela",
+    "created_at": "2026-12-29T19:15:48.019746+00:00"
+  },
+  {
+    "id": 8636,
+    "resumen": "gisela cargó 7 para Montero, Iara en Atención WhatsApp (día 23 de Diciembre)",
+    "updated_by": "gisela",
+    "created_at": "2026-12-29T19:15:57.528168+00:00"
+  },
+  {
+    "id": 8637,
+    "resumen": "gisela cargó 28 para Khoury, Maximiliano en Atención WhatsApp (día 23 de Diciembre)",
+    "updated_by": "gisela",
+    "created_at": "2026-12-29T19:16:24.979011+00:00"
+  },
+  {
+    "id": 8638,
+    "resumen": "gisela cargó 30 para Gonzalez, Ma. De los Angeles en Atención WhatsApp (día 23 de Diciembre)",
+    "updated_by": "gisela",
+    "created_at": "2026-12-29T19:16:36.587921+00:00"
+  },
+  {
+    "id": 8639,
+    "resumen": "gisela cargó 27 para Muga, Florencia en Atención WhatsApp (día 23 de Diciembre)",
+    "updated_by": "gisela",
+    "created_at": "2026-12-29T19:16:45.270056+00:00"
+  },
+  {
+    "id": 8640,
+    "resumen": "Maira cargó 8 para Carello, Belen en Equipo de Apoyo (día 29 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-29T19:17:29.341273+00:00"
+  },
+  {
+    "id": 8641,
+    "resumen": "gisela cargó 35 para Fazzino, Melisa en Atención WhatsApp (día 23 de Diciembre)",
+    "updated_by": "gisela",
+    "created_at": "2026-12-29T19:31:45.755483+00:00"
+  },
+  {
+    "id": 8642,
+    "resumen": "gisela cargó 1 para Scattolini, Melisa en Atención WhatsApp (día 23 de Diciembre)",
+    "updated_by": "gisela",
+    "created_at": "2026-12-29T19:31:54.57118+00:00"
+  },
+  {
+    "id": 8643,
+    "resumen": "gisela cargó 1 para Carpenzano, Micaela en Atención WhatsApp (día 23 de Diciembre)",
+    "updated_by": "gisela",
+    "created_at": "2026-12-29T19:32:10.957999+00:00"
+  },
+  {
+    "id": 8644,
+    "resumen": "gisela cargó 1 para Galvez, Maria en Atención WhatsApp (día 23 de Diciembre)",
+    "updated_by": "gisela",
+    "created_at": "2026-12-29T19:32:18.567171+00:00"
+  },
+  {
+    "id": 8645,
+    "resumen": "gisela cargó 38 para Martinez, Nahuel en Atención WhatsApp (día 23 de Diciembre)",
+    "updated_by": "gisela",
+    "created_at": "2026-12-29T19:32:28.739317+00:00"
+  },
+  {
+    "id": 8646,
+    "resumen": "gisela cargó 35 para Carpensano, Paula en Atención WhatsApp (día 23 de Diciembre)",
+    "updated_by": "gisela",
+    "created_at": "2026-12-29T19:32:45.172318+00:00"
+  },
+  {
+    "id": 8647,
+    "resumen": "gisela cargó 42 para Faccioli, Sofia en Atención WhatsApp (día 23 de Diciembre)",
+    "updated_by": "gisela",
+    "created_at": "2026-12-29T19:32:58.708536+00:00"
+  },
+  {
+    "id": 8648,
+    "resumen": "Maira cambió de 29 a 42 (+13) para Ravelo, Facundo en Carga de Solicitudes (día 29 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-29T19:39:42.092911+00:00"
+  },
+  {
+    "id": 8649,
+    "resumen": "Maira cambió de 23 a 32 (+9) para Sarina, Gaston en Carga de Solicitudes (día 29 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-29T19:49:34.427462+00:00"
+  },
+  {
+    "id": 8650,
+    "resumen": "Maira cargó 13 para Schneider, Astrid en Mails Gestionados (día 29 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-29T19:53:55.381241+00:00"
+  },
+  {
+    "id": 8651,
+    "resumen": "gisela cargó 6 para Schiavetti, Alejandro en Atención WhatsApp (día 24 de Diciembre)",
+    "updated_by": "gisela",
+    "created_at": "2026-12-29T20:00:30.128246+00:00"
+  },
+  {
+    "id": 8652,
+    "resumen": "gisela cargó 8 para Zappacosta, Antonela en Atención WhatsApp (día 24 de Diciembre)",
+    "updated_by": "gisela",
+    "created_at": "2026-12-29T20:00:39.073857+00:00"
+  },
+  {
+    "id": 8653,
+    "resumen": "gisela cargó 6 para Regazzoni, Bruno en Atención WhatsApp (día 24 de Diciembre)",
+    "updated_by": "gisela",
+    "created_at": "2026-12-29T20:00:49.660328+00:00"
+  },
+  {
+    "id": 8654,
+    "resumen": "gisela cargó 16 para Prieto, Bruno Rene en Atención WhatsApp (día 24 de Diciembre)",
+    "updated_by": "gisela",
+    "created_at": "2026-12-29T20:01:07.513241+00:00"
+  },
+  {
+    "id": 8655,
+    "resumen": "gisela cargó 9 para Romagnoli, Brisa en Atención WhatsApp (día 24 de Diciembre)",
+    "updated_by": "gisela",
+    "created_at": "2026-12-29T20:01:16.963162+00:00"
+  },
+  {
+    "id": 8656,
+    "resumen": "gisela cargó 8 para Aguilar, Cecilia en Atención WhatsApp (día 24 de Diciembre)",
+    "updated_by": "gisela",
+    "created_at": "2026-12-29T20:01:24.265539+00:00"
+  },
+  {
+    "id": 8657,
+    "resumen": "gisela cargó 8 para Ayala, Carolina en Atención WhatsApp (día 24 de Diciembre)",
+    "updated_by": "gisela",
+    "created_at": "2026-12-29T20:08:22.098703+00:00"
+  },
+  {
+    "id": 8658,
+    "resumen": "gisela cargó 10 para Pierini, Clementina en Atención WhatsApp (día 24 de Diciembre)",
+    "updated_by": "gisela",
+    "created_at": "2026-12-29T20:08:36.723773+00:00"
+  },
+  {
+    "id": 8659,
+    "resumen": "gisela cargó 8 para Dayer, Federico en Atención WhatsApp (día 24 de Diciembre)",
+    "updated_by": "gisela",
+    "created_at": "2026-12-29T20:08:45.694644+00:00"
+  },
+  {
+    "id": 8660,
+    "resumen": "gisela cargó 6 para Jaure, Florencia en Atención WhatsApp (día 24 de Diciembre)",
+    "updated_by": "gisela",
+    "created_at": "2026-12-29T20:08:58.737718+00:00"
+  },
+  {
+    "id": 8661,
+    "resumen": "gisela cargó 9 para Sovrano, Gerónimo en Atención WhatsApp (día 24 de Diciembre)",
+    "updated_by": "gisela",
+    "created_at": "2026-12-29T20:09:06.462043+00:00"
+  },
+  {
+    "id": 8662,
+    "resumen": "gisela cargó 9 para Khoury, Maximiliano en Atención WhatsApp (día 24 de Diciembre)",
+    "updated_by": "gisela",
+    "created_at": "2026-12-29T20:09:14.912318+00:00"
+  },
+  {
+    "id": 8663,
+    "resumen": "gisela cambió de 9 a 10 (+1) para Khoury, Maximiliano en Atención WhatsApp (día 24 de Diciembre)",
+    "updated_by": "gisela",
+    "created_at": "2026-12-29T20:09:20.113891+00:00"
+  },
+  {
+    "id": 8664,
+    "resumen": "gisela cargó 9 para Gonzalez, Ma. De los Angeles en Atención WhatsApp (día 24 de Diciembre)",
+    "updated_by": "gisela",
+    "created_at": "2026-12-29T20:09:37.493275+00:00"
+  },
+  {
+    "id": 8665,
+    "resumen": "gisela cargó 8 para Muga, Florencia en Atención WhatsApp (día 24 de Diciembre)",
+    "updated_by": "gisela",
+    "created_at": "2026-12-29T20:09:46.152178+00:00"
+  },
+  {
+    "id": 8666,
+    "resumen": "gisela cargó 11 para Fazzino, Melisa en Atención WhatsApp (día 24 de Diciembre)",
+    "updated_by": "gisela",
+    "created_at": "2026-12-29T20:09:52.947292+00:00"
+  },
+  {
+    "id": 8667,
+    "resumen": "gisela cargó 1 para Scattolini, Melisa en Atención WhatsApp (día 24 de Diciembre)",
+    "updated_by": "gisela",
+    "created_at": "2026-12-29T20:10:05.50427+00:00"
+  },
+  {
+    "id": 8668,
+    "resumen": "gisela cargó 5 para Martinez, Nahuel en Atención WhatsApp (día 24 de Diciembre)",
+    "updated_by": "gisela",
+    "created_at": "2026-12-29T20:10:28.99729+00:00"
+  },
+  {
+    "id": 8669,
+    "resumen": "gisela cargó 11 para Carpensano, Paula en Atención WhatsApp (día 24 de Diciembre)",
+    "updated_by": "gisela",
+    "created_at": "2026-12-29T20:12:35.909785+00:00"
+  },
+  {
+    "id": 8670,
+    "resumen": "gisela cargó 1 para Macaudiere, Rocio en Atención WhatsApp (día 24 de Diciembre)",
+    "updated_by": "gisela",
+    "created_at": "2026-12-29T20:12:47.993598+00:00"
+  },
+  {
+    "id": 8671,
+    "resumen": "gisela cargó 8 para Faccioli, Sofia en Atención WhatsApp (día 24 de Diciembre)",
+    "updated_by": "gisela",
+    "created_at": "2026-12-29T20:12:56.011672+00:00"
+  },
+  {
+    "id": 8672,
+    "resumen": "gisela cargó 10 para Antonini, Tatiana en Atención WhatsApp (día 24 de Diciembre)",
+    "updated_by": "gisela",
+    "created_at": "2026-12-29T20:13:34.677372+00:00"
+  },
+  {
+    "id": 8673,
+    "resumen": "Maira cambió de 42 a 51 (+9) para Ravelo, Facundo en Carga de Solicitudes (día 29 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-29T20:13:46.018551+00:00"
+  },
+  {
+    "id": 8674,
+    "resumen": "Maira cambió de 23 a 41 (+18) para Redigonda, Macarena en Carga de Solicitudes (día 29 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-29T20:14:53.608123+00:00"
+  },
+  {
+    "id": 8675,
+    "resumen": "Maira cargó 7 para Romero, Ximena en Soporte Eventual (día 29 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-29T20:32:04.498603+00:00"
+  },
+  {
+    "id": 8676,
+    "resumen": "Maira cambió de 10 a 23 (+13) para Ocanto, Mateo en Soporte Eventual (día 29 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-29T20:33:06.988057+00:00"
+  },
+  {
+    "id": 8677,
+    "resumen": "Maira cargó 7 para Galvez, Maria en Soporte Eventual (día 29 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-29T20:34:29.907876+00:00"
+  },
+  {
+    "id": 8678,
+    "resumen": "Maira cambió de 51 a 59 (+8) para Ravelo, Facundo en Carga de Solicitudes (día 29 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-29T20:49:03.169587+00:00"
+  },
+  {
+    "id": 8679,
+    "resumen": "Maira cambió de 32 a 43 (+11) para Sarina, Gaston en Carga de Solicitudes (día 29 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-29T20:50:52.627229+00:00"
+  },
+  {
+    "id": 8680,
+    "resumen": "Maira cambió de 41 a 47 (+6) para Redigonda, Macarena en Carga de Solicitudes (día 29 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-29T20:51:57.639909+00:00"
+  },
+  {
+    "id": 8681,
+    "resumen": "Maira cambió de 47 a 49 (+2) para Redigonda, Macarena en Carga de Solicitudes (día 29 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-29T20:52:53.924487+00:00"
+  },
+  {
+    "id": 8682,
+    "resumen": "Maira cambió de 13 a 20 (+7) para Tallafer, Abril en Equipo de Apoyo (día 29 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-29T20:58:29.555981+00:00"
+  },
+  {
+    "id": 8683,
+    "resumen": "Maira cambió de 23 a 28 (+5) para Ocanto, Mateo en Soporte Eventual (día 29 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-29T21:01:03.599059+00:00"
+  },
+  {
+    "id": 8684,
+    "resumen": "Maira cargó 4 para Sarina, Gaston en Mails Gestionados (día 29 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-29T21:17:31.139676+00:00"
+  },
+  {
+    "id": 8685,
+    "resumen": "Maira cambió de 7 a 10 (+3) para Romero, Ximena en Soporte Eventual (día 29 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-29T21:18:38.505756+00:00"
+  },
+  {
+    "id": 8686,
+    "resumen": "Maira cambió de 11 a 22 (+11) para Menotti, Aranda Giuliana en Línea 7075 (día 29 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-29T21:21:09.578431+00:00"
+  },
+  {
+    "id": 8687,
+    "resumen": "Maira cambió de 12 a 16 (+4) para Culcuy, Yenit en Línea 7075 (día 29 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-29T21:26:15.477353+00:00"
+  },
+  {
+    "id": 8688,
+    "resumen": "Maira cambió de 10 a 15 (+5) para Khoury, Maximiliano en Línea 7075 (día 29 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-29T21:27:16.376546+00:00"
+  },
+  {
+    "id": 8689,
+    "resumen": "Maira cambió de 59 a 68 (+9) para Ravelo, Facundo en Carga de Solicitudes (día 29 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-29T21:30:50.50857+00:00"
+  },
+  {
+    "id": 8690,
+    "resumen": "Maira cambió de 4 a 6 (+2) para Sarina, Gaston en Mails Gestionados (día 29 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-29T21:33:16.498479+00:00"
+  },
+  {
+    "id": 8691,
+    "resumen": "Maira cambió de 22 a 25 (+3) para Menotti, Aranda Giuliana en Línea 7075 (día 29 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-29T21:34:54.667289+00:00"
+  },
+  {
+    "id": 8692,
+    "resumen": "Maira cambió de 15 a 17 (+2) para Khoury, Maximiliano en Línea 7075 (día 29 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-29T21:36:15.493878+00:00"
+  },
+  {
+    "id": 8693,
+    "resumen": "Maira cambió de 20 a 23 (+3) para Tallafer, Abril en Equipo de Apoyo (día 29 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-29T21:37:09.511737+00:00"
+  },
+  {
+    "id": 8694,
+    "resumen": "Maira cambió de 10 a 12 (+2) para Romero, Ximena en Soporte Eventual (día 29 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-29T21:37:56.618654+00:00"
+  },
+  {
+    "id": 8695,
+    "resumen": "Maira cambió de 1 a 5 (+4) para Redigonda, Macarena en Soporte Eventual (día 29 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-29T21:38:50.991864+00:00"
+  },
+  {
+    "id": 8696,
+    "resumen": "Maira cambió de 7 a 10 (+3) para Galvez, Maria en Soporte Eventual (día 29 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-29T21:39:46.691881+00:00"
+  },
+  {
+    "id": 8697,
+    "resumen": "Maira cambió de 68 a 70 (+2) para Ravelo, Facundo en Carga de Solicitudes (día 29 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-29T21:41:01.812851+00:00"
+  },
+  {
+    "id": 8698,
+    "resumen": "Maira cambió de 13 a 18 (+5) en Farmacia › Ingresos del día (día 29 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-29T21:44:39.204035+00:00"
+  },
+  {
+    "id": 8699,
+    "resumen": "Maira cambió de 1 a 19 (+18) en Prestadores › Ingresos del día (día 29 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-29T21:44:50.81577+00:00"
+  },
+  {
+    "id": 8700,
+    "resumen": "Maira cambió de 11 a 40 (+29) en Reintegros › Ingresos del día (día 29 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-29T21:45:04.005114+00:00"
+  },
+  {
+    "id": 8701,
+    "resumen": "Maira cambió de 28 a 70 (+42) en Ambulatorio › Ingresos del día (día 29 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-29T21:45:46.028946+00:00"
+  },
+  {
+    "id": 8702,
+    "resumen": "Maira cambió de 20 a 37 (+17) en Programas Especiales › Ingresos del día (día 29 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-29T21:46:10.353439+00:00"
+  },
+  {
+    "id": 8703,
+    "resumen": "Maira cambió de 70 a 124 (+54) en Internaciones › Ingresos del día (día 29 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-29T21:46:42.471793+00:00"
+  },
+  {
+    "id": 8704,
+    "resumen": "Maira cambió de 6 a 8 (+2) para Sarina, Gaston en Mails Gestionados (día 29 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-29T21:48:08.384994+00:00"
+  },
+  {
+    "id": 8705,
+    "resumen": "Maira cambió de 37 a 39 (+2) en Programas Especiales › Ingresos del día (día 29 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-29T21:49:37.686549+00:00"
+  },
+  {
+    "id": 8706,
+    "resumen": "Maira cambió de 124 a 125 (+1) en Internaciones › Ingresos del día (día 29 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-29T21:50:25.416704+00:00"
+  },
+  {
+    "id": 8707,
+    "resumen": "Maira cambió de 43 a 44 (+1) para Sarina, Gaston en Carga de Solicitudes (día 29 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-29T21:50:39.028194+00:00"
+  },
+  {
+    "id": 8708,
+    "resumen": "Maira cambió de 70 a 72 (+2) para Ravelo, Facundo en Carga de Solicitudes (día 29 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-29T21:50:54.615605+00:00"
+  },
+  {
+    "id": 8709,
+    "resumen": "Maira cambió de 13 a 17 (+4) para Schneider, Astrid en Mails Gestionados (día 29 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-29T21:52:39.158357+00:00"
+  },
+  {
+    "id": 8710,
+    "resumen": "Maira cambió de 18 a 36 (+18) en Farmacia › Ingresos del día (día 29 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-29T21:54:37.246339+00:00"
+  },
+  {
+    "id": 8711,
+    "resumen": "Maira cambió de 5 a 7 (+2) para Redigonda, Macarena en Soporte Eventual (día 29 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-29T21:55:19.032429+00:00"
+  },
+  {
+    "id": 8712,
+    "resumen": "Maira cambió de 10 a 11 (+1) para Galvez, Maria en Soporte Eventual (día 29 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-29T21:56:15.235141+00:00"
   }
 ]
