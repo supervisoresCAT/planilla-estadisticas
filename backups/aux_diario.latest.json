@@ -144173,6 +144173,16 @@
     "year": 2026,
     "month": 11,
     "categoria": "apoyo",
+    "auxiliar": "Carello, Belen",
+    "day": 30,
+    "valor": 19,
+    "updated_by": "Maira",
+    "updated_at": "2026-12-30T20:41:21.833105+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "categoria": "apoyo",
     "auxiliar": "Cosimano, Ivana",
     "day": 10,
     "valor": 6,
@@ -144293,6 +144303,16 @@
     "year": 2026,
     "month": 11,
     "categoria": "apoyo",
+    "auxiliar": "Cosimano, Ivana",
+    "day": 30,
+    "valor": 9,
+    "updated_by": "Maira",
+    "updated_at": "2026-12-30T20:49:05.821134+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "categoria": "apoyo",
     "auxiliar": "Di Napoli, Evelina",
     "day": 10,
     "valor": 4,
@@ -144378,6 +144398,16 @@
     "valor": 5,
     "updated_by": "florencia",
     "updated_at": "2026-12-29T18:04:26.98301+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "categoria": "apoyo",
+    "auxiliar": "Di Napoli, Evelina",
+    "day": 30,
+    "valor": 13,
+    "updated_by": "Maira",
+    "updated_at": "2026-12-30T20:25:16.736192+00:00"
   },
   {
     "year": 2026,
@@ -144533,6 +144563,16 @@
     "year": 2026,
     "month": 11,
     "categoria": "apoyo",
+    "auxiliar": "Eguiazu, Agustina",
+    "day": 30,
+    "valor": 46,
+    "updated_by": "florencia",
+    "updated_at": "2026-12-30T17:32:41.665728+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "categoria": "apoyo",
     "auxiliar": "Faccioli, Sofia",
     "day": 1,
     "valor": 32,
@@ -144608,6 +144648,16 @@
     "valor": 11,
     "updated_by": "Franco",
     "updated_at": "2026-12-24T15:27:37.704666+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "categoria": "apoyo",
+    "auxiliar": "Redigonda, Macarena",
+    "day": 30,
+    "valor": 11,
+    "updated_by": "Maira",
+    "updated_at": "2026-12-30T18:10:52.243789+00:00"
   },
   {
     "year": 2026,
@@ -144815,9 +144865,19 @@
     "categoria": "apoyo",
     "auxiliar": "Tallafer, Abril",
     "day": 29,
-    "valor": 23,
+    "valor": 27,
+    "updated_by": "florencia",
+    "updated_at": "2026-12-30T12:53:39.05915+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "categoria": "apoyo",
+    "auxiliar": "Tallafer, Abril",
+    "day": 30,
+    "valor": 22,
     "updated_by": "Maira",
-    "updated_at": "2026-12-29T21:37:09.204021+00:00"
+    "updated_at": "2026-12-30T20:50:35.111213+00:00"
   },
   {
     "year": 2026,
@@ -145208,6 +145268,16 @@
     "valor": 39,
     "updated_by": "Maira",
     "updated_at": "2026-12-23T22:04:32.255986+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "categoria": "brigadas",
+    "auxiliar": "Benelli, Romina",
+    "day": 30,
+    "valor": 21,
+    "updated_by": "Maira",
+    "updated_at": "2026-12-30T20:21:44.387125+00:00"
   },
   {
     "year": 2026,
@@ -145733,6 +145803,16 @@
     "year": 2026,
     "month": 11,
     "categoria": "brigadas",
+    "auxiliar": "Fernandez, Juan Pablo",
+    "day": 30,
+    "valor": 1,
+    "updated_by": "Maira",
+    "updated_at": "2026-12-30T16:29:08.549275+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "categoria": "brigadas",
     "auxiliar": "Fernandez, Nicolas",
     "day": 24,
     "valor": 10,
@@ -145878,6 +145958,16 @@
     "valor": 11,
     "updated_by": "Maira",
     "updated_at": "2026-12-29T21:56:14.961191+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "categoria": "brigadas",
+    "auxiliar": "Galvez, Maria",
+    "day": 30,
+    "valor": 1,
+    "updated_by": "Maira",
+    "updated_at": "2026-12-30T15:31:56.533063+00:00"
   },
   {
     "year": 2026,
@@ -146095,9 +146185,9 @@
     "categoria": "brigadas",
     "auxiliar": "Lanteri, Santiago",
     "day": 29,
-    "valor": 3,
-    "updated_by": "Franco",
-    "updated_at": "2026-12-29T13:00:05.139752+00:00"
+    "valor": 12,
+    "updated_by": "Maira",
+    "updated_at": "2026-12-30T18:39:47.340055+00:00"
   },
   {
     "year": 2026,
@@ -146198,6 +146288,16 @@
     "valor": 16,
     "updated_by": "Franco",
     "updated_at": "2026-12-29T12:55:32.442115+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "categoria": "brigadas",
+    "auxiliar": "Laperchia, Solana",
+    "day": 30,
+    "valor": 20,
+    "updated_by": "Maira",
+    "updated_at": "2026-12-30T20:22:40.692589+00:00"
   },
   {
     "year": 2026,
@@ -146673,6 +146773,16 @@
     "year": 2026,
     "month": 11,
     "categoria": "brigadas",
+    "auxiliar": "Ocanto, Mateo",
+    "day": 30,
+    "valor": 7,
+    "updated_by": "Maira",
+    "updated_at": "2026-12-30T16:29:57.273615+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "categoria": "brigadas",
     "auxiliar": "Pascuale, Paula",
     "day": 11,
     "valor": 25,
@@ -146888,6 +146998,16 @@
     "valor": 5,
     "updated_by": "Franco",
     "updated_at": "2026-12-29T12:58:35.031867+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "categoria": "brigadas",
+    "auxiliar": "Perri, German",
+    "day": 30,
+    "valor": 5,
+    "updated_by": "Maira",
+    "updated_at": "2026-12-30T16:31:32.781919+00:00"
   },
   {
     "year": 2026,
@@ -147523,6 +147643,16 @@
     "year": 2026,
     "month": 11,
     "categoria": "carga",
+    "auxiliar": "Benelli, Romina",
+    "day": 30,
+    "valor": 3,
+    "updated_by": "Maira",
+    "updated_at": "2026-12-30T21:55:03.014479+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "categoria": "carga",
     "auxiliar": "Benitez, Sebastian",
     "day": 16,
     "valor": 19,
@@ -147598,6 +147728,16 @@
     "valor": 9,
     "updated_by": "Maira",
     "updated_at": "2026-12-28T21:34:41.440862+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "categoria": "carga",
+    "auxiliar": "D'andrea, Caterina",
+    "day": 30,
+    "valor": 5,
+    "updated_by": "Maira",
+    "updated_at": "2026-12-30T21:56:31.242827+00:00"
   },
   {
     "year": 2026,
@@ -147933,6 +148073,16 @@
     "year": 2026,
     "month": 11,
     "categoria": "carga",
+    "auxiliar": "Ravelo, Facundo",
+    "day": 30,
+    "valor": 62,
+    "updated_by": "Maira",
+    "updated_at": "2026-12-30T21:57:58.795371+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "categoria": "carga",
     "auxiliar": "Redigonda, Macarena",
     "day": 1,
     "valor": 57,
@@ -148163,6 +148313,16 @@
     "year": 2026,
     "month": 11,
     "categoria": "carga",
+    "auxiliar": "Rodriguez, Valentina",
+    "day": 30,
+    "valor": 71,
+    "updated_by": "Maira",
+    "updated_at": "2026-12-30T18:04:27.542253+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "categoria": "carga",
     "auxiliar": "Sarina, Gaston",
     "day": 9,
     "valor": 26,
@@ -148298,6 +148458,16 @@
     "valor": 44,
     "updated_by": "Maira",
     "updated_at": "2026-12-29T21:50:38.767951+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "categoria": "carga",
+    "auxiliar": "Sarina, Gaston",
+    "day": 30,
+    "valor": 45,
+    "updated_by": "Maira",
+    "updated_at": "2026-12-30T21:53:31.243015+00:00"
   },
   {
     "year": 2026,
@@ -148673,6 +148843,16 @@
     "year": 2026,
     "month": 11,
     "categoria": "linea7075",
+    "auxiliar": "Alvado, Gisela",
+    "day": 30,
+    "valor": 20,
+    "updated_by": "florencia",
+    "updated_at": "2026-12-30T17:54:01.17307+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "categoria": "linea7075",
     "auxiliar": "Armua, Gonzalo",
     "day": 9,
     "valor": 3,
@@ -148768,6 +148948,16 @@
     "valor": 4,
     "updated_by": "florencia",
     "updated_at": "2026-12-29T14:31:25.204561+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "categoria": "linea7075",
+    "auxiliar": "Armua, Gonzalo",
+    "day": 30,
+    "valor": 4,
+    "updated_by": "florencia",
+    "updated_at": "2026-12-30T17:49:10.705979+00:00"
   },
   {
     "year": 2026,
@@ -148953,6 +149143,16 @@
     "year": 2026,
     "month": 11,
     "categoria": "linea7075",
+    "auxiliar": "Culcuy, Yenit",
+    "day": 30,
+    "valor": 14,
+    "updated_by": "Maira",
+    "updated_at": "2026-12-30T21:59:35.596361+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "categoria": "linea7075",
     "auxiliar": "Khoury, Maximiliano",
     "day": 28,
     "valor": 9,
@@ -148968,6 +149168,16 @@
     "valor": 17,
     "updated_by": "Maira",
     "updated_at": "2026-12-29T21:36:15.23628+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "categoria": "linea7075",
+    "auxiliar": "Khoury, Maximiliano",
+    "day": 30,
+    "valor": 3,
+    "updated_by": "Maira",
+    "updated_at": "2026-12-30T20:39:36.996321+00:00"
   },
   {
     "year": 2026,
@@ -149208,6 +149418,16 @@
     "valor": 11,
     "updated_by": "Franco",
     "updated_at": "2026-12-19T15:01:55.11651+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "categoria": "linea7075",
+    "auxiliar": "Perri, German",
+    "day": 30,
+    "valor": 4,
+    "updated_by": "Maira",
+    "updated_at": "2026-12-30T21:58:23.947205+00:00"
   },
   {
     "year": 2026,
@@ -149493,6 +149713,16 @@
     "year": 2026,
     "month": 11,
     "categoria": "linea7075",
+    "auxiliar": "Viñas, Julieta Sofia",
+    "day": 30,
+    "valor": 22,
+    "updated_by": "Maira",
+    "updated_at": "2026-12-30T18:43:53.560814+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "categoria": "linea7075",
     "auxiliar": "Zappacosta, Antonela",
     "day": 1,
     "valor": 27,
@@ -149638,6 +149868,16 @@
     "valor": 11,
     "updated_by": "florencia",
     "updated_at": "2026-12-29T14:30:55.062416+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "categoria": "linea7075",
+    "auxiliar": "Zini, Ayelen",
+    "day": 30,
+    "valor": 8,
+    "updated_by": "florencia",
+    "updated_at": "2026-12-30T14:25:57.641357+00:00"
   },
   {
     "year": 2026,
@@ -149788,6 +150028,16 @@
     "valor": 38,
     "updated_by": "florencia",
     "updated_at": "2026-12-29T17:45:57.625627+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "categoria": "mails",
+    "auxiliar": "Capaldi, Camila",
+    "day": 30,
+    "valor": 39,
+    "updated_by": "florencia",
+    "updated_at": "2026-12-30T17:56:19.391551+00:00"
   },
   {
     "year": 2026,
@@ -150543,6 +150793,16 @@
     "year": 2026,
     "month": 11,
     "categoria": "mails",
+    "auxiliar": "Unno, Catalina",
+    "day": 30,
+    "valor": 24,
+    "updated_by": "Maira",
+    "updated_at": "2026-12-30T20:31:42.388293+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "categoria": "mails",
     "auxiliar": "Venturino, Milagros",
     "day": 1,
     "valor": 43,
@@ -150708,6 +150968,16 @@
     "valor": 6,
     "updated_by": "Maira",
     "updated_at": "2026-12-29T17:34:14.894212+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "categoria": "redes",
+    "auxiliar": "Capaldi, Camila",
+    "day": 30,
+    "valor": 4,
+    "updated_by": "Maira",
+    "updated_at": "2026-12-30T17:31:24.750179+00:00"
   },
   {
     "year": 2026,
@@ -150888,6 +151158,16 @@
     "valor": 5,
     "updated_by": "Maira",
     "updated_at": "2026-12-28T22:01:16.615681+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "categoria": "redes",
+    "auxiliar": "Schneider, Astrid",
+    "day": 29,
+    "valor": 4,
+    "updated_by": "Maira",
+    "updated_at": "2026-12-30T15:11:57.266946+00:00"
   },
   {
     "year": 2026,
@@ -151103,6 +151383,16 @@
     "year": 2026,
     "month": 11,
     "categoria": "whatsapp",
+    "auxiliar": "Aguilar, Cecilia",
+    "day": 29,
+    "valor": 23,
+    "updated_by": "Sin",
+    "updated_at": "2026-12-30T12:07:17.69676+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "categoria": "whatsapp",
     "auxiliar": "Almiron, Agostina",
     "day": 3,
     "valor": 7,
@@ -151268,6 +151558,16 @@
     "valor": 39,
     "updated_by": "Marcos",
     "updated_at": "2026-12-29T17:51:00.997536+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "categoria": "whatsapp",
+    "auxiliar": "Antonini, Tatiana",
+    "day": 29,
+    "valor": 33,
+    "updated_by": "Sin",
+    "updated_at": "2026-12-30T12:07:39.828378+00:00"
   },
   {
     "year": 2026,
@@ -151543,6 +151843,16 @@
     "year": 2026,
     "month": 11,
     "categoria": "whatsapp",
+    "auxiliar": "Barduca, Flavia",
+    "day": 29,
+    "valor": 3,
+    "updated_by": "Sin",
+    "updated_at": "2026-12-30T12:08:01.573509+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "categoria": "whatsapp",
     "auxiliar": "Barroso, Valeria",
     "day": 1,
     "valor": 15,
@@ -151678,6 +151988,16 @@
     "valor": 37,
     "updated_by": "jesica",
     "updated_at": "2026-12-15T12:40:28.504176+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "categoria": "whatsapp",
+    "auxiliar": "Benitez, Sebastian",
+    "day": 29,
+    "valor": 26,
+    "updated_by": "Sin",
+    "updated_at": "2026-12-30T12:08:20.56407+00:00"
   },
   {
     "year": 2026,
@@ -151893,6 +152213,16 @@
     "year": 2026,
     "month": 11,
     "categoria": "whatsapp",
+    "auxiliar": "Carpensano, Paula",
+    "day": 29,
+    "valor": 46,
+    "updated_by": "Sin",
+    "updated_at": "2026-12-30T12:08:33.434012+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "categoria": "whatsapp",
     "auxiliar": "Carpenzano, Micaela",
     "day": 1,
     "valor": 2,
@@ -152028,6 +152358,16 @@
     "valor": 10,
     "updated_by": "Marcos",
     "updated_at": "2026-12-29T17:50:00.766858+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "categoria": "whatsapp",
+    "auxiliar": "Carpenzano, Micaela",
+    "day": 29,
+    "valor": 12,
+    "updated_by": "Sin",
+    "updated_at": "2026-12-30T12:08:48.694227+00:00"
   },
   {
     "year": 2026,
@@ -152373,6 +152713,36 @@
     "year": 2026,
     "month": 11,
     "categoria": "whatsapp",
+    "auxiliar": "Dayer, Federico",
+    "day": 29,
+    "valor": 43,
+    "updated_by": "Sin",
+    "updated_at": "2026-12-30T12:15:25.631843+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "categoria": "whatsapp",
+    "auxiliar": "Eguiazu, Agustina",
+    "day": 29,
+    "valor": 2,
+    "updated_by": "Sin",
+    "updated_at": "2026-12-30T12:09:12.019398+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "categoria": "whatsapp",
+    "auxiliar": "Eguiazu, Agustina",
+    "day": 30,
+    "valor": 0,
+    "updated_by": "florencia",
+    "updated_at": "2026-12-30T17:32:26.579697+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "categoria": "whatsapp",
     "auxiliar": "Faccioli, Sofia",
     "day": 9,
     "valor": 43,
@@ -152498,6 +152868,16 @@
     "valor": 47,
     "updated_by": "Marcos",
     "updated_at": "2026-12-29T17:50:51.307842+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "categoria": "whatsapp",
+    "auxiliar": "Faccioli, Sofia",
+    "day": 29,
+    "valor": 50,
+    "updated_by": "Sin",
+    "updated_at": "2026-12-30T12:09:24.485412+00:00"
   },
   {
     "year": 2026,
@@ -152673,6 +153053,16 @@
     "year": 2026,
     "month": 11,
     "categoria": "whatsapp",
+    "auxiliar": "Fazzino, Melisa",
+    "day": 29,
+    "valor": 39,
+    "updated_by": "Sin",
+    "updated_at": "2026-12-30T12:09:33.978608+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "categoria": "whatsapp",
     "auxiliar": "Fernandez, Juan Pablo",
     "day": 3,
     "valor": 13,
@@ -152808,6 +153198,16 @@
     "valor": 1,
     "updated_by": "Marcos",
     "updated_at": "2026-12-29T17:50:09.010436+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "categoria": "whatsapp",
+    "auxiliar": "Garamendi, Mario",
+    "day": 29,
+    "valor": 1,
+    "updated_by": "Sin",
+    "updated_at": "2026-12-30T12:10:03.327071+00:00"
   },
   {
     "year": 2026,
@@ -152953,6 +153353,16 @@
     "year": 2026,
     "month": 11,
     "categoria": "whatsapp",
+    "auxiliar": "Gonzalez, Ma. De los Angeles",
+    "day": 29,
+    "valor": 35,
+    "updated_by": "Sin",
+    "updated_at": "2026-12-30T12:10:17.713623+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "categoria": "whatsapp",
     "auxiliar": "Jaure, Florencia",
     "day": 1,
     "valor": 43,
@@ -153088,6 +153498,16 @@
     "valor": 40,
     "updated_by": "Marcos",
     "updated_at": "2026-12-29T17:48:18.303269+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "categoria": "whatsapp",
+    "auxiliar": "Jaure, Florencia",
+    "day": 29,
+    "valor": 29,
+    "updated_by": "Sin",
+    "updated_at": "2026-12-30T12:10:29.944985+00:00"
   },
   {
     "year": 2026,
@@ -153613,6 +154033,16 @@
     "year": 2026,
     "month": 11,
     "categoria": "whatsapp",
+    "auxiliar": "Martinez, Nahuel",
+    "day": 29,
+    "valor": 45,
+    "updated_by": "Sin",
+    "updated_at": "2026-12-30T12:10:52.704775+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "categoria": "whatsapp",
     "auxiliar": "Mazzolari, Fiorella",
     "day": 1,
     "valor": 16,
@@ -153823,6 +154253,16 @@
     "year": 2026,
     "month": 11,
     "categoria": "whatsapp",
+    "auxiliar": "Montero, Iara",
+    "day": 29,
+    "valor": 39,
+    "updated_by": "Sin",
+    "updated_at": "2026-12-30T12:11:28.923256+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "categoria": "whatsapp",
     "auxiliar": "Muga, Florencia",
     "day": 1,
     "valor": 28,
@@ -153993,6 +154433,16 @@
     "year": 2026,
     "month": 11,
     "categoria": "whatsapp",
+    "auxiliar": "Muga, Florencia",
+    "day": 29,
+    "valor": 50,
+    "updated_by": "Sin",
+    "updated_at": "2026-12-30T12:11:44.807888+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "categoria": "whatsapp",
     "auxiliar": "Pascuale, Paula",
     "day": 9,
     "valor": 10,
@@ -154008,6 +154458,16 @@
     "valor": 44,
     "updated_by": "Marcos",
     "updated_at": "2026-12-29T17:50:36.443521+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "categoria": "whatsapp",
+    "auxiliar": "Pascuale, Paula",
+    "day": 29,
+    "valor": 24,
+    "updated_by": "Sin",
+    "updated_at": "2026-12-30T12:11:57.478198+00:00"
   },
   {
     "year": 2026,
@@ -154078,6 +154538,16 @@
     "valor": 18,
     "updated_by": "sol",
     "updated_at": "2026-12-18T18:21:27.612406+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "categoria": "whatsapp",
+    "auxiliar": "Perez, Melina",
+    "day": 29,
+    "valor": 9,
+    "updated_by": "Sin",
+    "updated_at": "2026-12-30T12:12:08.783865+00:00"
   },
   {
     "year": 2026,
@@ -154253,6 +154723,16 @@
     "year": 2026,
     "month": 11,
     "categoria": "whatsapp",
+    "auxiliar": "Pierini, Clementina",
+    "day": 29,
+    "valor": 43,
+    "updated_by": "Sin",
+    "updated_at": "2026-12-30T12:12:22.815506+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "categoria": "whatsapp",
     "auxiliar": "Prieto, Bruno Rene",
     "day": 1,
     "valor": 31,
@@ -154408,6 +154888,16 @@
     "valor": 38,
     "updated_by": "Marcos",
     "updated_at": "2026-12-29T17:46:48.064142+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "categoria": "whatsapp",
+    "auxiliar": "Prieto, Bruno Rene",
+    "day": 29,
+    "valor": 31,
+    "updated_by": "Sin",
+    "updated_at": "2026-12-30T12:12:33.872219+00:00"
   },
   {
     "year": 2026,
@@ -154578,6 +155068,16 @@
     "valor": 34,
     "updated_by": "Marcos",
     "updated_at": "2026-12-29T17:46:17.945343+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "categoria": "whatsapp",
+    "auxiliar": "Regazzoni, Bruno",
+    "day": 29,
+    "valor": 32,
+    "updated_by": "Sin",
+    "updated_at": "2026-12-30T12:12:47.428733+00:00"
   },
   {
     "year": 2026,
@@ -154783,6 +155283,16 @@
     "year": 2026,
     "month": 11,
     "categoria": "whatsapp",
+    "auxiliar": "Romagnoli, Brisa",
+    "day": 29,
+    "valor": 49,
+    "updated_by": "Sin",
+    "updated_at": "2026-12-30T12:13:02.383388+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "categoria": "whatsapp",
     "auxiliar": "Romero, Priscila",
     "day": 9,
     "valor": 26,
@@ -154848,6 +155358,16 @@
     "valor": 10,
     "updated_by": "Marcos",
     "updated_at": "2026-12-29T17:51:20.39215+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "categoria": "whatsapp",
+    "auxiliar": "Romero, Ximena",
+    "day": 29,
+    "valor": 29,
+    "updated_by": "Sin",
+    "updated_at": "2026-12-30T12:13:12.210296+00:00"
   },
   {
     "year": 2026,
@@ -155063,6 +155583,16 @@
     "year": 2026,
     "month": 11,
     "categoria": "whatsapp",
+    "auxiliar": "Scattolini, Melisa",
+    "day": 29,
+    "valor": 12,
+    "updated_by": "Sin",
+    "updated_at": "2026-12-30T12:13:27.798642+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "categoria": "whatsapp",
     "auxiliar": "Schdmit, Flavia",
     "day": 2,
     "valor": 53,
@@ -155108,6 +155638,16 @@
     "valor": 38,
     "updated_by": "jesica",
     "updated_at": "2026-12-15T12:35:48.771251+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "categoria": "whatsapp",
+    "auxiliar": "Schdmit, Flavia",
+    "day": 29,
+    "valor": 45,
+    "updated_by": "Sin",
+    "updated_at": "2026-12-30T12:13:46.882721+00:00"
   },
   {
     "year": 2026,
@@ -155238,6 +155778,16 @@
     "valor": 78,
     "updated_by": "Marcos",
     "updated_at": "2026-12-29T17:45:33.059027+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "categoria": "whatsapp",
+    "auxiliar": "Schiavetti, Alejandro",
+    "day": 29,
+    "valor": 44,
+    "updated_by": "Sin",
+    "updated_at": "2026-12-30T12:14:38.851036+00:00"
   },
   {
     "year": 2026,
@@ -155428,6 +155978,16 @@
     "valor": 47,
     "updated_by": "Marcos",
     "updated_at": "2026-12-29T17:48:38.120675+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "categoria": "whatsapp",
+    "auxiliar": "Sovrano, Gerónimo",
+    "day": 29,
+    "valor": 45,
+    "updated_by": "Sin",
+    "updated_at": "2026-12-30T12:13:59.160425+00:00"
   },
   {
     "year": 2026,
@@ -155628,6 +156188,16 @@
     "valor": 58,
     "updated_by": "Marcos",
     "updated_at": "2026-12-29T17:45:43.604843+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "categoria": "whatsapp",
+    "auxiliar": "Zappacosta, Antonela",
+    "day": 29,
+    "valor": 33,
+    "updated_by": "Sin",
+    "updated_at": "2026-12-30T12:14:50.486681+00:00"
   },
   {
     "year": 2026,
